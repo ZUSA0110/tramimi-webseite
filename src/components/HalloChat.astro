@@ -1,0 +1,162 @@
+---
+/** „Hallo sagen“: die vier fertigen Sätze aus der App (Texte sayHello.quick) erscheinen nacheinander. */
+const saetze = [
+  'Hi! Ich hätte Lust auf {sport}. Hast du mal Zeit?',
+  'Hi! Ich bin neu hier und suche Leute für {sport}. Bist du dabei?',
+  'Hi! Lust auf eine lockere Runde {sport} am Wochenende?',
+  'Hi! Ich fange gerade erst mit {sport} an. Magst du mich mal mitnehmen?',
+];
+// Echte Sportarten aus der App
+const sports = ['Laufen', 'Yoga', 'Volleyball', 'Bouldern', 'Tennis', 'Schwimmen', 'Padel', 'Tischtennis'];
+const teile = (s: string) => s.split('{sport}');
+---
+
+<section class="hallo">
+  <div class="wrap raster">
+    <div class="text reveal">
+      <p class="titel">Hallo sagen</p>
+      <h2 class="woerter">Du musst nicht viel schreiben.</h2>
+      <p class="unter">Such dir einen Satz aus und tipp auf „Hallo schicken“. Sagt die andere Person zu, könnt ihr direkt chatten.</p>
+    </div>
+    <div class="karte" data-hallo data-sports={JSON.stringify(sports)}>
+      <p class="kopf">Such dir einen Satz aus</p>
+      {
+        saetze.map((s, i) => (
+          <div class="blase" style={`--i:${i}`}>
+            {teile(s)[0]}
+            <b data-sport>{sports[0]}</b>
+            {teile(s)[1]}
+          </div>
+        ))
+      }
+      <div class="knopf-app">Hallo schicken</div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hallo {
+    padding: clamp(80px, 12vw, 140px) 0;
+    background: var(--weiss);
+  }
+  .raster {
+    display: grid;
+    gap: 48px;
+    align-items: center;
+  }
+  @media (min-width: 860px) {
+    .raster {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .titel {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--salbei);
+  }
+  .unter {
+    color: var(--grau-text);
+    font-size: 1.1rem;
+    max-width: 460px;
+  }
+  .karte {
+    background: #f6f4ee;
+    border-radius: 28px;
+    padding: 24px;
+    display: grid;
+    gap: 10px;
+    box-shadow: 0 24px 60px rgba(27, 30, 28, 0.1);
+    max-width: 460px;
+    width: 100%;
+    justify-self: center;
+  }
+  .kopf {
+    margin: 0 0 6px;
+    font-family: var(--font-head);
+    font-weight: 600;
+  }
+  .blase {
+    background: #fff;
+    border-radius: 18px 18px 18px 6px;
+    padding: 14px 16px;
+    line-height: 1.45;
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+    transition:
+      opacity 0.5s ease,
+      transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+      box-shadow 0.3s ease;
+    transition-delay: calc(var(--i) * 0.45s);
+  }
+  .blase:first-of-type {
+    box-shadow: inset 0 0 0 2px var(--salbei);
+  }
+  .an .blase {
+    opacity: 1;
+    transform: none;
+  }
+  .blase b {
+    color: var(--salbei);
+    display: inline-block;
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease;
+  }
+  .blase b.weg {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  .knopf-app {
+    margin-top: 6px;
+    background: var(--salbei);
+    color: #fff;
+    text-align: center;
+    border-radius: 14px;
+    padding: 13px;
+    font-weight: 600;
+    opacity: 0;
+    transition: opacity 0.5s ease 2s;
+  }
+  .an .knopf-app {
+    opacity: 1;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .blase,
+    .knopf-app {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  const karte = document.querySelector<HTMLElement>('[data-hallo]');
+  if (karte) {
+    const sports: string[] = JSON.parse(karte.dataset.sports || '[]');
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    new IntersectionObserver(
+      (e, o) => {
+        if (e[0]?.isIntersecting) {
+          karte.classList.add('an');
+          o.disconnect();
+          if (reduce) return;
+          let i = 0;
+          setInterval(() => {
+            i = (i + 1) % sports.length;
+            karte.querySelectorAll<HTMLElement>('[data-sport]').forEach((b) => {
+              b.classList.add('weg');
+              setTimeout(() => {
+                b.textContent = sports[i]!;
+                b.classList.remove('weg');
+              }, 300);
+            });
+          }, 2600);
+        }
+      },
+      { threshold: 0.3 },
+    ).observe(karte);
+  }
+</script>

@@ -1,0 +1,74 @@
+---
+/** Endloses Band mit allen Sportarten aus der App (echte Liste und Farben, Stand 9.12.). */
+import sportarten from '../data/sportarten.json';
+const halb = Math.ceil(sportarten.length / 2);
+const reihen = [sportarten.slice(0, halb), sportarten.slice(halb)];
+---
+
+<section class="band" aria-label={`${sportarten.length} Sportarten in Tramimi`}>
+  {
+    reihen.map((r, i) => (
+      <div class:list={['reihe', { rueck: i === 1 }]} aria-hidden="true">
+        <div class="lauf">
+          {[...r, ...r].map((s) => (
+            <span class="chip" style={`--f:${s.farbe}`}>
+              <i />
+              {s.name}
+            </span>
+          ))}
+        </div>
+      </div>
+    ))
+  }
+</section>
+
+<style>
+  .band {
+    padding: 28px 0;
+    overflow: hidden;
+    display: grid;
+    gap: 12px;
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+  .lauf {
+    display: flex;
+    gap: 10px;
+    width: max-content;
+    animation: laufen 140s linear infinite;
+  }
+  .rueck .lauf {
+    animation-direction: reverse;
+    animation-duration: 160s;
+  }
+  .band:hover .lauf {
+    animation-play-state: paused;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--f) 10%, #fff);
+    color: var(--f);
+    font-weight: 600;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+  .chip i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--f);
+  }
+  @keyframes laufen {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .lauf {
+      animation: none;
+    }
+  }
+</style>

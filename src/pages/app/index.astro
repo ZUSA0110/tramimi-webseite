@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Seitenkopf from '../../components/Seitenkopf.astro';
 import Schritte from '../../components/Schritte.astro';
 import Laden from '../../components/Laden.astro';
+import SportBand from '../../components/SportBand.astro';
 
 const schritte = [
   { nr: '01', titel: 'Entdecken', text: 'Leute, Gruppen und Sportarten in deiner Nähe. „Passt zu dir“ zeigt dir, wer zu deinen Zeiten und deinem Niveau passt.', bild: '/app/entdecken.webp', alt: 'Entdecken in Tramimi' },
@@ -37,6 +38,7 @@ const leicht = [
       </div>
     </div>
   </section>
+  <SportBand />
   <Laden />
 </Base>
 

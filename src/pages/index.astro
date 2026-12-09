@@ -2,15 +2,29 @@
 import Base from '../layouts/Base.astro';
 import Phone from '../components/Phone.astro';
 import Bereich from '../components/Bereich.astro';
+import SportBand from '../components/SportBand.astro';
+import HalloChat from '../components/HalloChat.astro';
+import Faecher from '../components/Faecher.astro';
+import Kategorien from '../components/Kategorien.astro';
+import sportarten from '../data/sportarten.json';
 import { href } from '../lib/nav';
 
 // Nur echte Zahlen aus der App (Stand 9.12.2026).
 const zahlen = [
-  { wert: '112', text: 'Sportarten' },
-  { wert: '500+', text: 'Vereine und Studios in Schleswig-Holstein' },
-  { wert: '16+', text: 'Jugendliche und Erwachsene getrennt' },
-  { wert: '0', text: 'Werbe-Tracker' },
+  { zahl: sportarten.length, nach: '', text: 'Sportarten' },
+  { zahl: 500, nach: '+', text: 'Vereine und Studios in Schleswig-Holstein' },
+  { zahl: 16, nach: '+', text: 'Jugendliche und Erwachsene getrennt' },
+  { zahl: 0, nach: '', text: 'Werbe-Tracker' },
 ];
+const sicherheit = [
+  { titel: 'Getrennt nach Alter', text: 'Erwachsene und 16- und 17-Jährige sehen sich nicht und schreiben sich nicht.', pfad: 'M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z' },
+  { titel: 'Melden und Blockieren', text: 'Überall möglich. Unser Team schaut sich jede Meldung an.', pfad: 'M5 21V4h11l-1.5 4L16 12H5' },
+  { titel: 'Girls Mode', text: 'Auf Wunsch können dir nur Frauen schreiben und dich anfragen.', pfad: 'M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 0v8m-3-3h6' },
+];
+// Schwebende Sportblasen im Kopf (echte Sportarten und Farben aus der App)
+const blasen = ['Laufen', 'Yoga', 'Volleyball', 'Bouldern', 'Padel', 'Schwimmen']
+  .map((n) => sportarten.find((s) => s.name === n))
+  .filter((s): s is { name: string; farbe: string } => Boolean(s));
 ---
 
 <Base>
@@ -26,16 +40,26 @@ const zahlen = [
       </div>
       <div class="hero-bild">
         <Phone kippen bild="/app/entdecken.webp" alt="Tramimi, Bildschirm Entdecken" />
+        {
+          blasen.map((b, i) => (
+            <span class={`blase b${i}`} style={`--f:${b.farbe}`} aria-hidden="true">
+              {b.name}
+            </span>
+          ))
+        }
       </div>
     </div>
   </section>
 
-  <section class="zahlen">
+  <section class="zahlen dunkel">
     <div class="wrap zahlen-reihe">
       {
         zahlen.map((z) => (
           <div class="zahl reveal">
-            <strong>{z.wert}</strong>
+            <strong>
+              <span data-zahl={z.zahl}>{z.zahl}</span>
+              {z.nach}
+            </strong>
             <span>{z.text}</span>
           </div>
         ))
@@ -43,17 +67,47 @@ const zahlen = [
     </div>
   </section>
 
-  <section class="wachsen-block dunkel" data-wachsen>
-    <div class="wrap wachsen-innen">
-      <h2 class="woerter">Jeden Tag neue Leute, die zu dir passen.</h2>
-      <div class="wachsen"><Phone bild="/app/fuer-dich.webp" alt="Tramimi, Bildschirm Für dich" /></div>
+  <SportBand />
+
+  <Faecher satz="Jeden Tag neue Leute, die zu dir passen." />
+
+  <HalloChat />
+
+  <Kategorien />
+
+  <Bereich titel="Vereine und Firmen" satz="Dein Verein, da wo Leute nach Sport suchen." mehr="/vereine/" bild="/app/verein.webp" alt="Seite eines Sportvereins in Tramimi" dunkel gespiegelt />
+  <section class="sicher">
+    <div class="wrap">
+      <p class="klein-titel">Sicherheit</p>
+      <h2 class="woerter">Ab 16. Jugendliche und Erwachsene getrennt.</h2>
+      <div class="kacheln">
+        {
+          sicherheit.map((k, i) => (
+            <div class="kachel reveal" style={`--i:${i}`}>
+              <span class="ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d={k.pfad} />
+                </svg>
+              </span>
+              <h3>{k.titel}</h3>
+              <p>{k.text}</p>
+            </div>
+          ))
+        }
+      </div>
+      <a class="mehr" href={href('/sicherheit/')}>Mehr zur Sicherheit</a>
     </div>
   </section>
 
-  <Bereich titel="Die App" satz="Leute finden, dabei bleiben, dich messen, dich zeigen." mehr="/app/" bild="/app/matches.webp" alt="Tramimi, Matches" />
-  <Bereich titel="Vereine und Firmen" satz="Dein Verein, da wo Leute nach Sport suchen." mehr="/vereine/" bild="/app/verein.webp" alt="Seite eines Sportvereins in Tramimi" dunkel gespiegelt />
-  <Bereich titel="Sicherheit" satz="Ab 16. Jugendliche und Erwachsene getrennt." mehr="/sicherheit/" bild="/app/sicherheit.webp" alt="Privatsphäre in Tramimi" />
-  <Bereich titel="Tramimi Plus" satz="Mehr Möglichkeiten für alle, die viel vorhaben." mehr="/plus/" bild="/app/plus.webp" alt="Tramimi Plus" dunkel gespiegelt />
+  <section class="plus-band dunkel">
+    <div class="wrap plus-innen reveal">
+      <div>
+        <p class="klein-titel">Tramimi Plus</p>
+        <h2>Mehr Möglichkeiten für alle, die viel vorhaben.</h2>
+      </div>
+      <a class="mehr" href={href('/plus/')}>Was Plus kann</a>
+    </div>
+  </section>
 
   <section class="schluss" id="laden">
     <div class="wrap reveal">
@@ -96,6 +150,49 @@ const zahlen = [
     gap: 16px 28px;
     margin-top: 28px;
   }
+  .hero-bild {
+    position: relative;
+  }
+  .blase {
+    position: absolute;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--f);
+    font-weight: 600;
+    font-size: 0.92rem;
+    box-shadow: 0 12px 30px rgba(27, 30, 28, 0.12);
+    white-space: nowrap;
+    animation: schweben 6s ease-in-out infinite;
+    z-index: 2;
+  }
+  .blase::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--f);
+    margin-right: 8px;
+    vertical-align: 1px;
+  }
+  .b0 { top: 8%; left: 2%; animation-delay: 0s; }
+  .b1 { top: 22%; right: 0; animation-delay: -1.5s; }
+  .b2 { top: 48%; left: -4%; animation-delay: -3s; }
+  .b3 { top: 64%; right: -2%; animation-delay: -4.5s; }
+  .b4 { bottom: 10%; left: 8%; animation-delay: -2.2s; }
+  .b5 { top: -2%; right: 18%; animation-delay: -3.7s; }
+  @media (max-width: 600px) {
+    .blase { font-size: 0.8rem; padding: 7px 12px; }
+    .b2, .b5 { display: none; }
+  }
+  @keyframes schweben {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .blase { animation: none; }
+  }
   .zahlen {
     padding: clamp(56px, 8vw, 96px) 0;
   }
@@ -117,32 +214,102 @@ const zahlen = [
     line-height: 1;
     color: var(--salbei);
   }
-  .zahl span {
+  .zahl strong span {
+    display: inline;
+    margin: 0;
+    color: inherit;
+  }
+  .zahl > span {
     display: block;
     margin-top: 10px;
     color: var(--grau-text);
     max-width: 220px;
   }
-  .wachsen-block {
-    padding: clamp(80px, 12vw, 140px) 0 clamp(40px, 6vw, 80px);
-    overflow: hidden;
+  .klein-titel {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--salbei);
   }
-  .wachsen-innen {
-    text-align: center;
+  .sicher {
+    padding: clamp(80px, 12vw, 140px) 0;
   }
-  .wachsen-innen h2 {
-    max-width: 760px;
-    margin: 0 auto 48px;
+  .kacheln {
+    display: grid;
+    gap: 14px;
+    margin: 36px 0 28px;
   }
-  .wachsen {
-    transform: scale(calc(0.72 + 0.28 * var(--p, 1)));
-    transform-origin: 50% 0;
-    will-change: transform;
+  @media (min-width: 860px) {
+    .kacheln {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .kachel {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 28px;
+    transition-delay: calc(var(--i) * 90ms);
+  }
+  .kachel p {
+    color: var(--grau-text);
+    margin: 0;
+  }
+  .ring {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #dce7df;
+    margin-bottom: 18px;
+    position: relative;
+  }
+  .ring::after {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px solid #9cc3a9;
+    opacity: 0;
+    animation: puls 3s ease-out infinite;
+  }
+  .kachel:nth-child(2) .ring::after {
+    animation-delay: 1s;
+  }
+  .kachel:nth-child(3) .ring::after {
+    animation-delay: 2s;
+  }
+  @keyframes puls {
+    0% { opacity: 0.9; transform: scale(0.85); }
+    100% { opacity: 0; transform: scale(1.35); }
+  }
+  .ring svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: #3f5e4b;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .plus-band {
+    padding: clamp(64px, 9vw, 110px) 0;
+    background: linear-gradient(120deg, #e4ece6, #f6efe7) !important;
+  }
+  .plus-innen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .plus-innen h2 {
+    max-width: 640px;
+    margin: 0;
   }
   @media (prefers-reduced-motion: reduce) {
-    .wachsen {
-      transform: none;
-    }
+    .ring::after { animation: none; }
   }
   .schluss {
     text-align: center;

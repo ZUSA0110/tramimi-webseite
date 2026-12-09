@@ -1,0 +1,77 @@
+---
+/** Drei Handys, die sich beim Scrollen auffächern und größer werden (wie Oura und Apple). */
+import Phone from './Phone.astro';
+interface Props {
+  satz: string;
+}
+const { satz } = Astro.props;
+---
+
+<section class="faecher-block" data-wachsen>
+  <div class="wrap">
+    <h2 class="woerter">{satz}</h2>
+  </div>
+  <div class="faecher" aria-label="Drei Bildschirme der App: Profil, Für dich und Entdecken">
+    <div class="links"><Phone bild="/app/profil.webp" alt="" hinweis={false} /></div>
+    <div class="mitte"><Phone bild="/app/fuer-dich.webp" alt="" hinweis={false} /></div>
+    <div class="rechts"><Phone bild="/app/entdecken.webp" alt="" hinweis={false} /></div>
+  </div>
+  <p class="beispiel">Beispiel-Inhalte</p>
+</section>
+
+<style>
+  .faecher-block {
+    padding: clamp(80px, 12vw, 140px) 0 clamp(48px, 8vw, 96px);
+    overflow: hidden;
+    text-align: center;
+  }
+  h2 {
+    max-width: 760px;
+    margin: 0 auto 56px;
+  }
+  .faecher {
+    position: relative;
+    height: calc(min(270px, 56vw) * 2.17);
+    --b: min(270px, 56vw);
+  }
+  .faecher > div {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: var(--b);
+    margin-left: calc(var(--b) / -2);
+    transition: transform 0.08s linear;
+  }
+  .faecher :global(.phone) {
+    width: 100%;
+  }
+  .mitte {
+    z-index: 2;
+    transform: scale(calc(0.86 + 0.14 * var(--p, 1)));
+  }
+  .links {
+    transform: translateX(calc(-62% * var(--p, 1))) rotate(calc(-7deg * var(--p, 1))) scale(0.86);
+  }
+  .rechts {
+    transform: translateX(calc(62% * var(--p, 1))) rotate(calc(7deg * var(--p, 1))) scale(0.86);
+  }
+  @media (max-width: 600px) {
+    .links {
+      transform: translateX(calc(-38% * var(--p, 1))) rotate(calc(-6deg * var(--p, 1))) scale(0.8);
+    }
+    .rechts {
+      transform: translateX(calc(38% * var(--p, 1))) rotate(calc(6deg * var(--p, 1))) scale(0.8);
+    }
+  }
+  .beispiel {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    opacity: 0.55;
+    margin: 20px 0 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .faecher {
+      --p: 1;
+    }
+  }
+</style>

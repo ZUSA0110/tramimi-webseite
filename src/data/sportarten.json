@@ -1,0 +1,450 @@
+[
+{
+"name": "Laufen",
+"farbe": "#3E7F12"
+},
+{
+"name": "Trailrunning",
+"farbe": "#5A7A1E"
+},
+{
+"name": "Walking",
+"farbe": "#4C8A3A"
+},
+{
+"name": "Nordic Walking",
+"farbe": "#4C8A3A"
+},
+{
+"name": "Wandern",
+"farbe": "#6B6A1E"
+},
+{
+"name": "Radfahren",
+"farbe": "#22708A"
+},
+{
+"name": "Rennrad",
+"farbe": "#22708A"
+},
+{
+"name": "Mountainbike",
+"farbe": "#5B6B2A"
+},
+{
+"name": "Gravel",
+"farbe": "#7A6A3A"
+},
+{
+"name": "Indoor-Cycling",
+"farbe": "#22708A"
+},
+{
+"name": "Triathlon",
+"farbe": "#22708A"
+},
+{
+"name": "Inlineskaten",
+"farbe": "#22708A"
+},
+{
+"name": "Orientierungslauf",
+"farbe": "#5A7A1E"
+},
+{
+"name": "Krafttraining",
+"farbe": "#7A4AB0"
+},
+{
+"name": "Calisthenics",
+"farbe": "#7A4AB0"
+},
+{
+"name": "Functional Fitness",
+"farbe": "#7A4AB0"
+},
+{
+"name": "HIIT",
+"farbe": "#B5392F"
+},
+{
+"name": "Yoga",
+"farbe": "#127A75"
+},
+{
+"name": "Tai Chi & Qi Gong",
+"farbe": "#127A75"
+},
+{
+"name": "Pilates",
+"farbe": "#127A75"
+},
+{
+"name": "Rehasport",
+"farbe": "#127A75"
+},
+{
+"name": "Gymnastik",
+"farbe": "#7A4AB0"
+},
+{
+"name": "Rückengymnastik",
+"farbe": "#127A75"
+},
+{
+"name": "Fußball",
+"farbe": "#2E7D32"
+},
+{
+"name": "Basketball",
+"farbe": "#C2581E"
+},
+{
+"name": "Handball",
+"farbe": "#1F5FA8"
+},
+{
+"name": "Volleyball",
+"farbe": "#C28A12"
+},
+{
+"name": "Beachvolleyball",
+"farbe": "#C28A12"
+},
+{
+"name": "Hockey",
+"farbe": "#1F5FA8"
+},
+{
+"name": "Eishockey",
+"farbe": "#1F5FA8"
+},
+{
+"name": "American Football",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Rugby",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Ultimate Frisbee",
+"farbe": "#C2581E"
+},
+{
+"name": "Floorball",
+"farbe": "#1F5FA8"
+},
+{
+"name": "Tennis",
+"farbe": "#B07A12"
+},
+{
+"name": "Tischtennis",
+"farbe": "#B07A12"
+},
+{
+"name": "Badminton",
+"farbe": "#B07A12"
+},
+{
+"name": "Squash",
+"farbe": "#B07A12"
+},
+{
+"name": "Padel",
+"farbe": "#C2581E"
+},
+{
+"name": "Golf",
+"farbe": "#2E7D32"
+},
+{
+"name": "Leichtathletik",
+"farbe": "#3E7F12"
+},
+{
+"name": "Turnen",
+"farbe": "#B23A6B"
+},
+{
+"name": "Boxen",
+"farbe": "#A8322B"
+},
+{
+"name": "Kickboxen",
+"farbe": "#A8322B"
+},
+{
+"name": "Judo",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Aikido",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Karate",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Kung Fu",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Taekwondo",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Brazilian Jiu-Jitsu",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Ringen",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Mixed Martial Arts",
+"farbe": "#A8322B"
+},
+{
+"name": "Fechten",
+"farbe": "#5C5C7A"
+},
+{
+"name": "Schwimmen",
+"farbe": "#1F6FA8"
+},
+{
+"name": "Freiwasserschwimmen",
+"farbe": "#1F6FA8"
+},
+{
+"name": "Rudern",
+"farbe": "#2B5C86"
+},
+{
+"name": "Kanu & Kajak",
+"farbe": "#2B5C86"
+},
+{
+"name": "Stand-up-Paddling",
+"farbe": "#2B5C86"
+},
+{
+"name": "Surfen",
+"farbe": "#127A75"
+},
+{
+"name": "Windsurfen",
+"farbe": "#127A75"
+},
+{
+"name": "Kitesurfen",
+"farbe": "#127A75"
+},
+{
+"name": "Segeln",
+"farbe": "#2B5C86"
+},
+{
+"name": "Tauchen",
+"farbe": "#1F6FA8"
+},
+{
+"name": "Wasserball",
+"farbe": "#1F6FA8"
+},
+{
+"name": "Ski alpin",
+"farbe": "#3F6FA6"
+},
+{
+"name": "Skilanglauf",
+"farbe": "#3F6FA6"
+},
+{
+"name": "Skitouren",
+"farbe": "#3F6FA6"
+},
+{
+"name": "Snowboard",
+"farbe": "#3F6FA6"
+},
+{
+"name": "Eislaufen",
+"farbe": "#3F6FA6"
+},
+{
+"name": "Schneeschuhwandern",
+"farbe": "#6B6A1E"
+},
+{
+"name": "Standard & Latein",
+"farbe": "#B23A6B"
+},
+{
+"name": "Hip-Hop",
+"farbe": "#B23A6B"
+},
+{
+"name": "Ballett",
+"farbe": "#B23A6B"
+},
+{
+"name": "Fitness-Dance",
+"farbe": "#B23A6B"
+},
+{
+"name": "Contemporary",
+"farbe": "#B23A6B"
+},
+{
+"name": "Kartsport",
+"farbe": "#5C5C7A"
+},
+{
+"name": "Motocross",
+"farbe": "#5C5C7A"
+},
+{
+"name": "Dressur",
+"farbe": "#8A5A2B"
+},
+{
+"name": "Springreiten",
+"farbe": "#8A5A2B"
+},
+{
+"name": "Freizeitreiten",
+"farbe": "#8A5A2B"
+},
+{
+"name": "Klettern",
+"farbe": "#8A5A2B"
+},
+{
+"name": "Bouldern",
+"farbe": "#8A5A2B"
+},
+{
+"name": "Skateboarden",
+"farbe": "#5C5C7A"
+},
+{
+"name": "Parkour",
+"farbe": "#5C5C7A"
+},
+{
+"name": "Disc Golf",
+"farbe": "#2E7D32"
+},
+{
+"name": "Bogenschießen",
+"farbe": "#6B6A1E"
+},
+{
+"name": "Darts",
+"farbe": "#A8322B"
+},
+{
+"name": "Slackline",
+"farbe": "#127A75"
+},
+{
+"name": "Sportschießen",
+"farbe": "#6B6A1E"
+},
+{
+"name": "Angeln",
+"farbe": "#22708A"
+},
+{
+"name": "Schach",
+"farbe": "#5C5C7A"
+},
+{
+"name": "Bowling",
+"farbe": "#A8322B"
+},
+{
+"name": "Kegeln",
+"farbe": "#A8322B"
+},
+{
+"name": "Boule",
+"farbe": "#8A5A2B"
+},
+{
+"name": "Einradfahren",
+"farbe": "#22708A"
+},
+{
+"name": "Faustball",
+"farbe": "#C28A12"
+},
+{
+"name": "Prellball",
+"farbe": "#C28A12"
+},
+{
+"name": "Baseball",
+"farbe": "#1F5FA8"
+},
+{
+"name": "Inlinehockey",
+"farbe": "#1F5FA8"
+},
+{
+"name": "Line Dance",
+"farbe": "#B23A6B"
+},
+{
+"name": "Orientalischer Tanz",
+"farbe": "#B23A6B"
+},
+{
+"name": "Cheerleading",
+"farbe": "#B23A6B"
+},
+{
+"name": "Voltigieren",
+"farbe": "#8A5A2B"
+},
+{
+"name": "Trampolin",
+"farbe": "#B23A6B"
+},
+{
+"name": "Rhönrad",
+"farbe": "#B23A6B"
+},
+{
+"name": "Pickleball",
+"farbe": "#C2581E"
+},
+{
+"name": "Ju-Jutsu",
+"farbe": "#8A3A2B"
+},
+{
+"name": "Iaido",
+"farbe": "#5C5C7A"
+},
+{
+"name": "Unterwasserrugby",
+"farbe": "#1F6FA8"
+},
+{
+"name": "Apnoetauchen",
+"farbe": "#1F6FA8"
+},
+{
+"name": "Aqua-Fitness",
+"farbe": "#1F6FA8"
+},
+{
+"name": "Bauch-Beine-Po",
+"farbe": "#B23A6B"
+}
+]

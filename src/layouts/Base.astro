@@ -20,7 +20,15 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <meta name="description" content={description} />
     {import.meta.env.BASE_URL !== "/" && <meta name="robots" content="noindex" />}
     <link rel="icon" type="image/svg+xml" href={href('/favicon.svg')} />
-    <meta name="theme-color" content="#1b1e1c" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="apple-touch-icon" href={href('/apple-touch-icon.png')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:site_name" content="Tramimi" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(href('/vorschau.png'), Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <header class="kopf" data-kopf>
@@ -138,6 +146,29 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
       };
       lightWords();
       window.addEventListener('scroll', lightWords, { passive: true });
+
+      // Zahlen zählen hoch, sobald sie zu sehen sind
+      const zaehler = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (!e.isIntersecting) continue;
+            zaehler.unobserve(e.target);
+            const el = e.target as HTMLElement;
+            const ziel = Number(el.dataset.zahl);
+            if (!ziel || window.matchMedia('(prefers-reduced-motion: reduce)').matches) continue;
+            const start = performance.now();
+            const schritt = (t: number) => {
+              const k = Math.min(1, (t - start) / 1400);
+              el.textContent = String(Math.round(ziel * (1 - Math.pow(1 - k, 3))));
+              if (k < 1) requestAnimationFrame(schritt);
+            };
+            el.textContent = '0';
+            requestAnimationFrame(schritt);
+          }
+        },
+        { threshold: 0.6 },
+      );
+      document.querySelectorAll('[data-zahl]').forEach((el) => zaehler.observe(el));
 
       // Bild wächst beim Scrollen (wie Apple)
       const wachsen = [...document.querySelectorAll<HTMLElement>('[data-wachsen]')];

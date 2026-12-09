@@ -26,6 +26,7 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: /tramimi-webseite
+          SITE_URL: https://zusa0110.github.io
           ASTRO_TELEMETRY_DISABLED: 1
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -3,7 +3,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://tramimi.de',
+  site: process.env.SITE_URL || 'https://tramimi.de',
   base: process.env.BASE_PATH || '/',
   trailingSlash: 'always',
 });

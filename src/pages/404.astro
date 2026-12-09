@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/nav';
+---
+
+<Base title="Seite nicht gefunden">
+  <section class="leer">
+    <div class="wrap">
+      <p class="code">404</p>
+      <h1>Hier ist leider nichts.</h1>
+      <p class="unter">Vielleicht hat sich die Adresse geändert. Auf der Startseite findest du alles wieder.</p>
+      <a class="knopf" href={href('/')}>Zur Startseite</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .leer {
+    min-height: 80svh;
+    display: flex;
+    align-items: center;
+    padding: 140px 0 80px;
+    background: var(--weiss);
+  }
+  .code {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: clamp(4rem, 14vw, 8rem);
+    line-height: 1;
+    margin: 0 0 12px;
+    color: var(--salbei);
+  }
+  .unter {
+    color: var(--grau-text);
+    font-size: 1.1rem;
+    max-width: 520px;
+    margin-bottom: 28px;
+  }
+</style>
