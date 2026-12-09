@@ -26,7 +26,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <header class="kopf" data-kopf>
       <div class="kopf-innen">
         <a class="logo" data-start href={href("/")} aria-label="Tramimi Startseite">
-          <img src={href('/logo-dunkel.svg')} alt="tramimi" width="112" height="33" />
+          <img src={href('/logo-hell.svg')} alt="tramimi" width="112" height="33" />
         </a>
         <button class="burger" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen" data-burger>
           <span></span><span></span><span></span>
@@ -64,7 +64,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <footer class="fuss dunkel">
       <div class="wrap fuss-innen">
         <div>
-          <img src={href('/logo-dunkel.svg')} alt="tramimi" width="112" height="33" />
+          <img src={href('/logo-hell.svg')} alt="tramimi" width="112" height="33" />
           <p class="fuss-satz">Mit Sport anfangen, auch wenn du niemanden kennst.</p>
           <div class="stores">
             <span class="store">Bald im App Store</span>
@@ -175,7 +175,8 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
   }
   .kopf.gescrollt,
   .kopf.offen {
-    background: rgba(27, 30, 28, 0.92);
+    background: rgba(255, 255, 255, 0.86);
+    box-shadow: 0 1px 0 var(--linie);
     backdrop-filter: blur(12px);
   }
   .kopf-innen {
@@ -277,7 +278,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
   .menue-klein {
     margin-top: 28px !important;
     padding-top: 20px !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-top: 1px solid var(--linie);
   }
   .menue-klein a {
     color: var(--text-hell-2);
@@ -306,7 +307,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     gap: 10px;
   }
   .store {
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--linie);
     border-radius: var(--radius-knopf);
     padding: 10px 16px;
     font-size: 0.9rem;
@@ -331,7 +332,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
   .fuss-unten {
     margin-top: 48px;
     padding-top: 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid var(--linie);
     display: flex;
     flex-wrap: wrap;
     gap: 12px;

@@ -1,5 +1,8 @@
 /* Feste Farben, kein Hell/Dunkel-Umschalten (Auftraggeber, 8.12.).
-   Grundfarben Grau und Anthrazit, Salbei als Akzent, Warmorange nur ganz sparsam. */
+   Seit 9.12. hell und freundlich wie die Apple-Seite (Auftraggeber): Abschnitte wechseln
+   zwischen Hellgrau und Weiß. Die Klasse „dunkel“ heißt aus Gewohnheit noch so, ist aber
+   der weiße Abschnitt. Die Namen --anthrazit, --text-hell usw. gelten für diesen Abschnitt.
+   Salbei als Akzent, Warmorange nur ganz sparsam. Dunkel bleiben nur Handy-Rahmen und Store-Knöpfe (--schwarz). */
 @font-face {
   font-family: 'Sora';
   src: url('../assets/fonts/Sora_600SemiBold.ttf') format('truetype');
@@ -15,16 +18,18 @@
 
 :root {
   color-scheme: light;
-  --anthrazit: #1b1e1c;
-  --anthrazit-2: #262a27;
-  --grau-hell: #eeeeec;
+  --schwarz: #1b1e1c;
+  --anthrazit: #ffffff;
+  --anthrazit-2: #f4f4f1;
+  --grau-hell: #f4f4f1;
   --grau: #d9dad6;
   --grau-text: #5d625e;
   --text: #1b1e1c;
-  --text-hell: #eceeeb;
-  --text-hell-2: #a9afaa;
+  --text-hell: #1b1e1c;
+  --text-hell-2: #5d625e;
+  --linie: rgba(27, 30, 28, 0.1);
   --salbei: #4f6f5c;
-  --salbei-hell: #9cc3a9;
+  --salbei-hell: #4f6f5c;
   --warm: #c9784e;
   --weiss: #ffffff;
   --radius: 20px;
