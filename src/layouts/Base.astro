@@ -30,6 +30,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <meta property="og:site_name" content="Tramimi" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
     <meta property="og:image" content={new URL(href('/vorschau.png'), Astro.site).href} />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
