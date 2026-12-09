@@ -1,6 +1,6 @@
 # Baut die Webseite bei jeder Änderung und stellt sie auf GitHub Pages.
-# Solange tramimi.de noch nicht umgestellt ist, liegt sie im Unterordner /tramimi-webseite/
-# (BASE_PATH) und wird von Suchmaschinen nicht aufgenommen (noindex).
+# Seit der Umstellung läuft sie direkt unter https://tramimi.de (eigene Domain in den
+# GitHub-Einstellungen). Für eine Vorschau im Unterordner BASE_PATH setzen, dann gilt noindex.
 name: Webseite veröffentlichen
 on:
   push:
@@ -25,8 +25,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          BASE_PATH: /tramimi-webseite
-          SITE_URL: https://zusa0110.github.io
+          SITE_URL: https://tramimi.de
           ASTRO_TELEMETRY_DISABLED: 1
       - uses: actions/upload-pages-artifact@v3
         with:
