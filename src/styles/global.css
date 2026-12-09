@@ -76,6 +76,7 @@ h1 {
 /* Lange Wörter wie „Datenschutzerklärung“ nur auf schmalen Handys trennen */
 @media (max-width: 480px) {
   .textseite h1 {
+    -webkit-hyphens: auto;
     hyphens: auto;
     overflow-wrap: break-word;
   }
@@ -108,9 +109,7 @@ img {
 }
 
 .mehr {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4em;
+  display: inline;
   color: var(--salbei);
   font-weight: 600;
   text-decoration: none;
@@ -120,6 +119,8 @@ img {
 }
 .mehr::after {
   content: '→';
+  display: inline-block;
+  margin-left: 0.4em;
   transition: transform 0.25s ease;
 }
 .mehr:hover::after {
@@ -272,6 +273,7 @@ img {
 /* Rechtstexte: lange Wörter umbrechen, Tabellen auf dem Handy seitlich wischen */
 .recht {
   overflow-wrap: break-word;
+  -webkit-hyphens: auto;
   hyphens: auto;
 }
 .recht table {

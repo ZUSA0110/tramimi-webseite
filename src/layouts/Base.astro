@@ -208,7 +208,11 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
   .kopf.offen {
     background: rgba(255, 255, 255, 0.86);
     box-shadow: 0 1px 0 var(--linie);
+    -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px);
+  }
+  .kopf.offen {
+    background: #fff;
   }
   .kopf-innen {
     max-width: var(--breite);
@@ -265,6 +269,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
   }
   .offen .menue {
     grid-template-rows: 1fr;
+    height: calc(100vh - 76px);
     height: calc(100dvh - 76px);
   }
   .menue-innen {
