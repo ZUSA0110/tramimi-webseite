@@ -1,0 +1,38 @@
+---
+/** Schluss jeder Seite: Knöpfe zum Herunterladen (bis zum Store-Start „Bald“). */
+interface Props {
+  satz?: string;
+}
+const { satz = 'Dein nächstes Training wartet.' } = Astro.props;
+---
+
+<section class="laden" id="laden">
+  <div class="wrap reveal">
+    <h2>{satz}</h2>
+    <div class="stores">
+      <span class="store">Bald im App Store</span>
+      <span class="store">Bald bei Google Play</span>
+    </div>
+  </div>
+</section>
+
+<style>
+  .laden {
+    text-align: center;
+    padding: clamp(72px, 10vw, 120px) 0;
+  }
+  .stores {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .store {
+    background: var(--anthrazit);
+    color: var(--text-hell);
+    border-radius: var(--radius-knopf);
+    padding: 12px 18px;
+    font-size: 0.95rem;
+  }
+</style>

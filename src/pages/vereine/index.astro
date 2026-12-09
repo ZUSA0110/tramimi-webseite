@@ -1,7 +1,165 @@
 ---
-import Textseite from '../../layouts/Textseite.astro';
+import Base from '../../layouts/Base.astro';
+import Seitenkopf from '../../components/Seitenkopf.astro';
+import Phone from '../../components/Phone.astro';
+import Laden from '../../components/Laden.astro';
+import { href } from '../../lib/nav';
+
+// Werte wie in der App (src/features/orgs/api.ts und Texte orgs.partnerInfo), Stand 9.12.
+const pakete = [
+  { name: 'Start', preis: 'kostenlos', jahr: '', punkte: ['Eigene Seite mit Adresse, Zeiten und Sportarten', '2 Angebote, zum Beispiel ein Probetraining', '3 kommende Termine'] },
+  { name: 'Partner', preis: '19 € im Monat', jahr: 'oder 190 € im Jahr', punkte: ['Beliebig viele Angebote', 'Beliebig viele Termine und Schnuppertermine', 'Neuigkeiten im Feed eurer Interessierten'], hervor: true },
+  { name: 'Partner Plus', preis: '49 € im Monat', jahr: 'oder 490 € im Jahr', punkte: ['Alles aus Partner', 'In Entdecken oben, als Partner gekennzeichnet', 'Wie oft eure Seite angesehen wird', 'Zahlen je Termin: angezeigt, geöffnet, zugesagt'] },
+];
+const vorteile = [
+  { titel: 'Trainingszeiten', text: 'Je Sportart und Gruppe, damit jeder sofort sieht, wann es passt.' },
+  { titel: 'Probetraining', text: 'Interessierte ab 18 melden sich mit einem Tipp an. Ihr bekommt direkt Bescheid.' },
+  { titel: 'Neuigkeiten', text: 'Termine und Neues erreichen alle, die sich für euch interessieren.' },
+  { titel: 'Verwalter', text: 'Ladet weitere Leute aus eurem Team ein, die die Seite mitpflegen.' },
+];
 ---
 
-<Textseite title="Vereine und Firmen">
-  <p class="hinweis">Diese Seite ist im Aufbau. Hier kommen Trainingszeiten, Probetraining, die Pakete Start, Partner und Partner Plus und wie dein Verein in die App kommt.</p>
-</Textseite>
+<Base title="Vereine und Firmen" description="Dein Verein, da wo Leute nach Sport suchen. Seite anlegen, Trainingszeiten zeigen, Probetrainings bekommen.">
+  <Seitenkopf titel="Vereine und Firmen" satz="Dein Verein, da wo Leute nach Sport suchen." unter="Gerade Neue und Einsteiger suchen bei Tramimi nach Sport in ihrer Nähe. Zeigt ihnen, wann und wo sie bei euch anfangen können." />
+
+  <section class="block">
+    <div class="wrap raster">
+      <div>
+        <h2 class="woerter">Was eine Seite bei Tramimi bringt</h2>
+        <div class="vorteile">
+          {
+            vorteile.map((v) => (
+              <div class="reveal">
+                <h3>{v.titel}</h3>
+                <p>{v.text}</p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+      <div class="reveal"><Phone bild="/app/verein.webp" alt="Seite eines Sportvereins in Tramimi" /></div>
+    </div>
+  </section>
+
+  <section class="block dunkel">
+    <div class="wrap schmal reveal">
+      <h2>Ist euer Verein schon drin?</h2>
+      <p class="hell">Gut möglich. Über 500 Vereine und Studios aus Schleswig-Holstein stehen schon als öffentlicher Eintrag in der App, aus öffentlichen Quellen wie ihrer eigenen Webseite. Tippt in der App auf eurem Eintrag auf <strong>Seite übernehmen</strong>, dann pflegt ihr ihn selbst.</p>
+      <a class="mehr" href={href('/eintrag-entfernen/')}>Eintrag lieber entfernen lassen</a>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2 class="woerter">Drei Pakete. Start ist kostenlos.</h2>
+      <div class="pakete">
+        {
+          pakete.map((p) => (
+            <div class:list={['paket', 'reveal', { hervor: p.hervor }]}>
+              <h3>{p.name}</h3>
+              <p class="preis">{p.preis}</p>
+              <p class="jahr">{p.jahr}</p>
+              <ul>
+                {p.punkte.map((x) => (
+                  <li>{x}</li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+      <p class="klein">Eingetragene Sportvereine bekommen alles aus Partner kostenlos. Preise zzgl. MwSt. Bezahlt wird nicht in der App.</p>
+      <p class="klein">Gründungspartner in Kiel: Die ersten 15 Firmen bekommen 3 Monate kostenlos und danach ein Jahr zum halben Preis.</p>
+    </div>
+  </section>
+
+  <section class="block dunkel">
+    <div class="wrap schmal reveal">
+      <h2>Lust mitzumachen?</h2>
+      <p class="hell">Registriert euch in der App als <strong>geschäftlich</strong> und legt eure Seite in ein paar Minuten an. Fragen? Schreibt uns an <a href="mailto:info@tramimi.de">info@tramimi.de</a>.</p>
+    </div>
+  </section>
+  <Laden satz="Bald in den Stores." />
+</Base>
+
+<style>
+  .block {
+    padding: clamp(80px, 12vw, 140px) 0;
+  }
+  .raster {
+    display: grid;
+    gap: 56px;
+    align-items: center;
+  }
+  @media (min-width: 860px) {
+    .raster {
+      grid-template-columns: 1.2fr 1fr;
+    }
+  }
+  .vorteile {
+    display: grid;
+    gap: 8px 32px;
+    margin-top: 32px;
+  }
+  @media (min-width: 600px) {
+    .vorteile {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .vorteile p {
+    color: var(--grau-text);
+    margin-top: 0;
+  }
+  .schmal {
+    max-width: 780px;
+  }
+  .hell {
+    color: var(--text-hell-2);
+    font-size: 1.1rem;
+  }
+  .hell a {
+    color: var(--salbei-hell);
+  }
+  .pakete {
+    display: grid;
+    gap: 16px;
+    margin-top: 40px;
+  }
+  @media (min-width: 860px) {
+    .pakete {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .paket {
+    background: var(--weiss);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+  }
+  .paket.hervor {
+    box-shadow: inset 0 0 0 2px var(--salbei);
+  }
+  .preis {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1.6rem;
+    margin: 0;
+  }
+  .jahr {
+    color: var(--grau-text);
+    margin: 4px 0 16px;
+    min-height: 1.6em;
+  }
+  .paket ul {
+    padding-left: 1.1em;
+    margin: 0;
+    color: var(--grau-text);
+  }
+  .paket li {
+    margin-bottom: 8px;
+  }
+  .klein {
+    color: var(--grau-text);
+    font-size: 0.92rem;
+    margin: 16px 0 0;
+  }
+</style>

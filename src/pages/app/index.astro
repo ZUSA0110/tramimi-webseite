@@ -1,7 +1,69 @@
 ---
-import Textseite from '../../layouts/Textseite.astro';
+import Base from '../../layouts/Base.astro';
+import Seitenkopf from '../../components/Seitenkopf.astro';
+import Schritte from '../../components/Schritte.astro';
+import Laden from '../../components/Laden.astro';
+
+const schritte = [
+  { nr: '01', titel: 'Entdecken', text: 'Leute, Gruppen und Sportarten in deiner Nähe. „Passt zu dir“ zeigt dir, wer zu deinen Zeiten und deinem Niveau passt.', bild: '/app/entdecken.webp', alt: 'Entdecken in Tramimi' },
+  { nr: '02', titel: 'Für dich', text: 'Deine Gruppen, deine nächsten Termine und was Neues passiert ist. Damit du dabei bleibst.', bild: '/app/fuer-dich-2.webp', alt: 'Für dich in Tramimi' },
+  { nr: '03', titel: 'Matches', text: 'Gegner finden, Spiel ausmachen, Ergebnis eintragen. Beide bestätigen, fair bleibt fair.', bild: '/app/matches.webp', alt: 'Matches in Tramimi' },
+  { nr: '04', titel: 'Profil', text: 'Deine Sportarten, deine Trainings, deine Pinnwand. Zeig, was du machst.', bild: '/app/profil.webp', alt: 'Profil in Tramimi' },
+];
+const leicht = [
+  { titel: 'Hallo sagen', text: 'Mit fertigen Sätzen. Du musst nicht lange überlegen, was du schreibst.' },
+  { titel: 'Einsteiger willkommen', text: 'Du siehst vorher, wo Neue ausdrücklich gern gesehen sind.' },
+  { titel: 'Kleine Runde', text: 'Lieber zu dritt als zu zwanzigst? Kleine Gruppen erkennst du sofort.' },
+];
 ---
 
-<Textseite title="Die App">
-  <p class="hinweis">Diese Seite ist im Aufbau. Hier kommen die vier Bereiche Entdecken, Für dich, Matches und Profil mit echten Bildern aus der App.</p>
-</Textseite>
+<Base title="Die App" description="Leute finden, dabei bleiben, dich messen, dich zeigen. So funktioniert Tramimi.">
+  <Seitenkopf titel="Die App" satz="Leute finden, dabei bleiben, dich messen, dich zeigen." unter="Vier Bereiche, ein Ziel: dass du mit Sport anfängst, auch wenn du niemanden kennst." />
+  <section class="wrap">
+    <Schritte schritte={schritte} />
+  </section>
+  <section class="leicht dunkel">
+    <div class="wrap">
+      <h2 class="woerter reveal">Der erste Schritt, ganz leicht.</h2>
+      <div class="karten">
+        {
+          leicht.map((k) => (
+            <div class="karte reveal">
+              <h3>{k.titel}</h3>
+              <p>{k.text}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+  <Laden />
+</Base>
+
+<style>
+  .leicht {
+    padding: clamp(80px, 12vw, 140px) 0;
+  }
+  .karten {
+    display: grid;
+    gap: 16px;
+    margin-top: 40px;
+  }
+  @media (min-width: 760px) {
+    .karten {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .karte {
+    background: var(--anthrazit-2);
+    border-radius: var(--radius);
+    padding: 28px;
+  }
+  .karte h3 {
+    color: var(--salbei-hell);
+  }
+  .karte p {
+    color: var(--text-hell-2);
+    margin: 0;
+  }
+</style>

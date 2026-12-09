@@ -1,7 +1,126 @@
 ---
-import Textseite from '../../layouts/Textseite.astro';
+import Base from '../../layouts/Base.astro';
+import Seitenkopf from '../../components/Seitenkopf.astro';
+import Phone from '../../components/Phone.astro';
+import Laden from '../../components/Laden.astro';
+// Werte wie in der App (Texte plus.compare, Preise src/features/plus/plans.ts), Stand 9.12.
 ---
 
-<Textseite title="Tramimi Plus">
-  <p class="hinweis">Diese Seite ist im Aufbau. Hier kommt der Vergleich zwischen kostenlos und Plus, genau wie in der App.</p>
-</Textseite>
+<Base title="Tramimi Plus" description="Mehr Tramimi für alle, die viel vorhaben. Kostenlos kannst du alles, mit Plus mehr davon.">
+  <Seitenkopf titel="Tramimi Plus" satz="Mehr Tramimi. Für alle, die viel vorhaben." unter="Kostenlos kannst du alles. Mit Plus kannst du mehr davon und hast es bequemer." />
+
+  <section class="block">
+    <div class="wrap raster">
+      <div class="reveal">
+        <table class="vergleich">
+          <thead><tr><th></th><th>Kostenlos</th><th class="plus">Plus</th></tr></thead>
+          <tbody>
+        <tr class="gruppe"><th colspan="3">Leute finden</th></tr>
+        <tr><td>Vorschläge am Tag</td><td>3</td><td class="plus">10</td></tr>
+        <tr><td>Nach Uhrzeit filtern<span>Und mehrere Stadtteile auf einmal</span></td><td>–</td><td class="plus">✓</td></tr>
+        <tr><td>Andere Stadt ansehen<span>Vor einem Umzug oder Urlaub</span></td><td>–</td><td class="plus">✓</td></tr>
+        <tr><td>Leute und Gruppen merken</td><td>10</td><td class="plus">Ohne Grenze</td></tr>
+        <tr class="gruppe"><th colspan="3">Dabei bleiben</th></tr>
+        <tr><td>Gruppen, Termine und Matches<span>Dazu Gesuche und Umfragen</span></td><td>Nach Level</td><td class="plus">Doppelt</td></tr>
+        <tr><td>Werkzeuge zum Organisieren<span>Warteliste, Erinnerung, wer wie oft kommt</span></td><td>–</td><td class="plus">✓</td></tr>
+        <tr><td>Treffen im Handy-Kalender</td><td>–</td><td class="plus">✓</td></tr>
+        <tr class="gruppe"><th colspan="3">Dich messen</th></tr>
+        <tr><td>Ausführliche Bilanz<span>Verlauf und Kopf an Kopf</span></td><td>–</td><td class="plus">✓</td></tr>
+        <tr><td>Regeln als Vorlage<span>Mit Erinnerung an die Revanche</span></td><td>–</td><td class="plus">✓</td></tr>
+        <tr class="gruppe"><th colspan="3">Dich zeigen</th></tr>
+        <tr><td>Abzeichen im Profil</td><td>–</td><td class="plus">✓</td></tr>
+        <tr><td>Angepinnte Beiträge</td><td>1</td><td class="plus">3</td></tr>
+        <tr><td>Profilaufrufe<span>Wie oft, aber nie von wem</span></td><td>–</td><td class="plus">✓</td></tr>
+        <tr><td>Jahresrückblick</td><td>Kurz</td><td class="plus">Komplett</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="reveal haftend"><Phone bild="/app/plus.webp" alt="Tramimi Plus in der App" /></div>
+    </div>
+  </section>
+
+  <section class="block dunkel">
+    <div class="wrap preise">
+      <div class="reveal">
+        <h2>Preise</h2>
+        <p class="hell">3,99 € im Monat oder 29,99 € im Jahr. Die ersten 7 Tage sind kostenlos.</p>
+        <p class="hell">Founder: Für die ersten 300 gibt es Plus für 24,99 € im Jahr und ein eigenes Abzeichen.</p>
+        <p class="klein">Plus kommt kurz nach dem Start der App. Kaufen geht nur in der App und erst ab 18.</p>
+      </div>
+    </div>
+  </section>
+  <Laden />
+</Base>
+
+<style>
+  .block {
+    padding: clamp(80px, 12vw, 140px) 0;
+  }
+  .raster {
+    display: grid;
+    gap: 56px;
+    align-items: start;
+  }
+  @media (min-width: 860px) {
+    .raster {
+      grid-template-columns: 1.3fr 1fr;
+    }
+    .haftend {
+      position: sticky;
+      top: 120px;
+    }
+  }
+  .vergleich {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--weiss);
+    border-radius: var(--radius);
+    overflow: hidden;
+    font-size: 0.95rem;
+  }
+  .vergleich th,
+  .vergleich td {
+    padding: 14px 16px;
+    text-align: center;
+    border-bottom: 1px solid var(--grau-hell);
+  }
+  .vergleich td:first-child {
+    text-align: left;
+  }
+  .vergleich td span {
+    display: block;
+    color: var(--grau-text);
+    font-size: 0.82rem;
+  }
+  .vergleich thead th {
+    font-weight: 600;
+    color: var(--grau-text);
+  }
+  .vergleich .plus {
+    background: #e4ece6;
+    color: var(--salbei);
+    font-weight: 700;
+  }
+  @media (max-width: 600px) {
+    .vergleich {
+      font-size: 0.85rem;
+    }
+    .vergleich th,
+    .vergleich td {
+      padding: 10px 8px;
+    }
+  }
+  .gruppe th {
+    text-align: left !important;
+    font-family: var(--font-head);
+    padding-top: 24px !important;
+  }
+  .hell {
+    color: var(--text-hell-2);
+    font-size: 1.15rem;
+  }
+  .klein {
+    color: var(--text-hell-2);
+    font-size: 0.9rem;
+  }
+</style>

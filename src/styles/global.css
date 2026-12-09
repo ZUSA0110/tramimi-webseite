@@ -66,7 +66,14 @@ h3 {
   margin: 0 0 0.5em;
 }
 h1 {
-  font-size: clamp(2.2rem, 6vw, 4.2rem);
+  font-size: clamp(1.9rem, 6vw, 4.2rem);
+}
+/* Lange Wörter wie „Datenschutzerklärung“ nur auf schmalen Handys trennen */
+@media (max-width: 480px) {
+  .textseite h1 {
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
 }
 h2 {
   font-size: clamp(1.7rem, 4vw, 2.8rem);
@@ -180,4 +187,104 @@ img {
   border-radius: var(--radius);
   padding: 20px 24px;
   color: var(--grau-text);
+}
+
+.textseite h2 {
+  font-size: 1.35rem;
+  margin-top: 2em;
+}
+.textseite h3 {
+  margin-top: 1.8em;
+}
+.textseite a {
+  color: var(--salbei);
+}
+.faq details {
+  background: var(--weiss);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin-bottom: 12px;
+}
+.faq summary {
+  cursor: pointer;
+  font-family: var(--font-head);
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary::after {
+  content: '+';
+  color: var(--salbei);
+  transition: transform 0.25s ease;
+}
+.faq details[open] summary::after {
+  transform: rotate(45deg);
+}
+.faq details p {
+  margin: 12px 0 0;
+}
+
+/* Schwebender Knopf „App laden“ (wie acsono) */
+.schwebeknopf {
+  position: fixed;
+  right: var(--rand);
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 40;
+  background: var(--salbei);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 14px 22px;
+  border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+.schwebeknopf.an {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+.schwebeknopf:focus-visible {
+  outline: 3px solid var(--warm);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .schwebeknopf {
+    transition: none;
+  }
+}
+
+/* Rechtstexte: lange Wörter umbrechen, Tabellen auf dem Handy seitlich wischen */
+.recht {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.recht table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  margin: 16px 0 24px;
+}
+.recht th,
+.recht td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--grau);
+  min-width: 140px;
+}
+.recht th {
+  font-weight: 600;
 }

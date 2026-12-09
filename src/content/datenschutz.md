@@ -1,0 +1,111 @@
+### 1. Wer ist verantwortlich?
+
+Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel, E-Mail: info@tramimi.de. Fragen zum Datenschutz schickst du an diese Adresse.
+
+### 2. Das Wichtigste in Kürze
+
+- Wir verarbeiten nur, was die App zum Funktionieren braucht.
+- Keine Werbe-Tracker, keine Analyse-Werkzeuge, kein Verkauf von Daten.
+- Unsere Datenbank steht in Frankfurt am Main.
+- Dein Geburtsdatum, dein echter Name und dein genauer Wohnort sind nie für andere sichtbar.
+- Erwachsene und 16- und 17-Jährige sind in der App getrennt. Sie sehen sich nicht und können sich nicht schreiben.
+- Du kannst deine Daten jederzeit in der App herunterladen und dein Konto selbst löschen.
+
+### 3. Welche Daten wir verarbeiten und warum
+
+| Bereich | Welche Daten | Wofür | Rechtsgrundlage |
+|---|---|---|---|
+| Konto | E-Mail-Adresse, Passwort (nur verschlüsselt gespeichert), Anmeldezeiten | Anmeldung, Sicherheit, Passwort zurücksetzen | Vertrag (Art. 6 Abs. 1 b DSGVO) |
+| Alter | Geburtsdatum | Mindestalter 16 prüfen, Erwachsene und Jugendliche trennen. Andere sehen nur, was daraus folgt, nie das Datum. | Vertrag und Schutz Minderjähriger (Art. 6 Abs. 1 b und f) |
+| Echter Name | Vor- und Nachname | Sicherheit in einer App, in der sich Menschen treffen. Nur für dich und, bei einer Meldung, für unser Moderationsteam sichtbar. | Berechtigtes Interesse an Sicherheit (Art. 6 Abs. 1 f) |
+| Profil | Anzeigename, Profil- und Titelbild, Text über dich, Sportarten, Niveau, Zeiten, Geschlecht | Damit andere dich finden und einschätzen können. Beim Geschlecht kannst du „keine Angabe“ wählen. Es wird für den Girls Mode genutzt. | Vertrag |
+| Ort | Stadt und Stadtteil. Daraus ein Punkt, auf etwa 1 km gerundet. | Vorschläge in deiner Nähe. Andere sehen nur Stadt oder Stadtteil und eine ungefähre Entfernung. | Vertrag |
+| Genauer Ort (freiwillig) | GPS-Punkt deines Handys, nur wenn du es selbst einschaltest | Genauere Entfernung zu Vereinen und Angeboten. Nur für dich, nie für andere. Wird gelöscht, wenn du Stadt oder Stadtteil neu wählst. | Einwilligung (Art. 6 Abs. 1 a) |
+| Kontakte und Chats | Freundschaften, Anfragen, Nachrichten, Fotos im Chat, Reaktionen, Treffvorschläge | Miteinander schreiben und sich verabreden | Vertrag |
+| Gruppen und Events | Mitgliedschaften, Zusagen, Umfragen, Termine | Gemeinsam Sport machen | Vertrag |
+| Beiträge | Texte, Fotos, Kommentare, Likes, Pinnwand-Einträge | Dich zeigen und austauschen | Vertrag |
+| Trainings und Matches | eingetragene Trainings mit Sportart, Dauer, Ort und sportlichen Angaben, Spiele und Ergebnisse | Deine Übersicht, Matches, Punkte und Level | Vertrag |
+| Punkte und Level | Punkte-Ereignisse | Level und Grenzen in der App | Vertrag |
+| Mitteilungen | Mitteilungen in der App, Gerätekennung für Push-Mitteilungen, deine Einstellungen | Dich über Neues informieren. Push nur, wenn du es auf dem Handy erlaubst. | Vertrag |
+| Vorschläge | welche Vorschläge dir gezeigt wurden und welche du weggeklickt hast | Abwechslung bei „Heute für dich“ | Vertrag |
+| Profilaufrufe | wie oft dein Profil angesehen wurde | Zahl für Plus-Mitglieder. Es wird nur die Anzahl gezeigt, nie wer geschaut hat. | Vertrag |
+| Organisationen | Angaben der Seite, Verwalter, Übernahme-Anfragen, Anmeldungen zum Probetraining, Aufrufzahlen | Vereine und Firmen in der App. Organisationen sehen nur Summen, nie einzelne Personen. | Vertrag, für öffentliche Einträge berechtigtes Interesse |
+| Melden und Moderation | Meldungen, Entscheidungen mit Begründung, Widersprüche, Protokoll des Teams | Sicherheit, Pflichten aus dem Digital Services Act | Rechtliche Pflicht und berechtigtes Interesse (Art. 6 Abs. 1 c und f) |
+| Blockieren | wen du blockiert hast | Schutz vor Kontakt | Vertrag |
+| Datenexport | alle deine Daten als Datei, auf deinen Wunsch | dein Recht auf Auskunft und Mitnahme | Rechtliche Pflicht |
+
+Öffentliche Einträge von Vereinen und Firmen haben wir aus öffentlich zugänglichen Quellen übernommen, zum Beispiel von deren Webseiten. Wir übernehmen dabei keine Namen von Ansprechpersonen, keine privaten Kontaktdaten und keine Fotos. Organisationen können ihren Eintrag übernehmen oder entfernen lassen.
+
+### 4. Zugriffe auf deinem Handy
+
+Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den Einstellungen deines Handys wieder entziehen.
+
+- **Fotos und Kamera:** nur wenn du ein Bild hochlädst
+- **Standort:** nur wenn du deinen genauen Ort selbst einschaltest
+- **Mitteilungen:** nur wenn du Push-Mitteilungen erlaubst
+- **Kalender:** nur wenn du Termine in deinen Handy-Kalender übernimmst. Die Termine bleiben auf deinem Handy, wir lesen deinen Kalender nicht aus.
+
+### 5. Wer deine Daten bekommt
+
+**Andere Nutzerinnen und Nutzer** sehen nur, was du teilst, und nur so weit, wie deine Einstellungen es erlauben. Blockierte Personen sehen dich nicht.
+
+**Unsere Dienstleister** verarbeiten Daten nur in unserem Auftrag:
+
+| Dienst | Wofür | Wo |
+|---|---|---|
+| Supabase Inc. | Datenbank, Anmeldung, Bilder, Chat in Echtzeit | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
+| Expo (650 Industries, Inc.) | App-Updates und Versand von Push-Mitteilungen | USA |
+| Apple und Google | Zustellung von Push-Mitteilungen auf dein Handy | USA und weltweit |
+
+Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. Für Dienste aus den USA stützen wir die Übermittlung auf das EU-US Data Privacy Framework, soweit der Anbieter zertifiziert ist, sonst auf die Standardvertragsklauseln der EU-Kommission. [Vor dem Start prüfen und eintragen, was für jeden Dienst gilt.]
+
+Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
+
+### 6. Was wir nicht tun
+
+- Keine Werbe-Tracker, keine Analyse-Werkzeuge, keine Profile für Werbung
+- Keine Gesundheitsdaten wie Puls oder Herzfrequenz
+- Keine künstliche Intelligenz, die über dich entscheidet
+- Vorschläge machen wir nach einfachen Regeln: Sportart, Ort, Zeiten und Niveau. Das hat keine rechtliche Wirkung für dich (Art. 22 DSGVO).
+
+### 7. Wie lange wir Daten speichern
+
+- **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
+- **Mitteilungen** löschen wir automatisch nach 90 Tagen.
+- **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
+- **Sicherungskopien** werden nach 7 Tagen überschrieben.
+- Wenn ein Gesetz eine längere Aufbewahrung verlangt, zum Beispiel für Rechnungen, halten wir uns daran.
+
+### 8. Jugendliche ab 16
+
+Tramimi ist ab 16 Jahren. Wer jünger ist, kann kein Konto anlegen. Für 16- und 17-Jährige gelten strengere Voreinstellungen. Sie sind von Erwachsenen getrennt und sehen keine Kaufangebote.
+
+### 9. Sicherheit
+
+Die Verbindung zu unseren Servern ist verschlüsselt. Wer welche Daten sehen darf, regeln wir direkt in der Datenbank, nicht nur in der App. Sensible Angaben liegen in Bereichen, die von außen nicht erreichbar sind. Unser Moderationsteam hat nur die Rechte, die es für seine Aufgabe braucht, und jede Entscheidung wird protokolliert.
+
+### 10. Deine Rechte
+
+Du hast das Recht auf:
+- Auskunft über deine Daten (Art. 15), auch direkt in der App über „Daten herunterladen“
+- Berichtigung (Art. 16)
+- Löschung (Art. 17), auch direkt in der App über „Konto löschen“
+- Einschränkung der Verarbeitung (Art. 18)
+- Datenübertragbarkeit (Art. 20)
+- Widerspruch gegen Verarbeitungen aus berechtigtem Interesse (Art. 21)
+- Widerruf einer Einwilligung jederzeit für die Zukunft (Art. 7 Abs. 3), zum Beispiel beim genauen Ort
+
+Schreib uns dafür an info@tramimi.de.
+
+Du kannst dich auch bei einer Aufsichtsbehörde beschweren. Für uns zuständig ist das **Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD)**, Holstenstraße 98, 24103 Kiel.
+
+### 11. Änderungen
+
+Wenn sich die App ändert, passen wir diese Erklärung an. Bei wichtigen Änderungen sagen wir dir in der App vorher Bescheid.
+
+### 12. Diese Webseite
+
+- **Hosting:** Die Webseite liegt bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Webseite (Art. 6 Abs. 1 f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert.
+- **Keine Cookies, keine Tracker:** Wir setzen keine Cookies und keine Analyse- oder Werbedienste ein. Schriften und Bilder liegen auf unserer eigenen Seite, es werden keine fremden Dienste geladen.
+- **E-Mail:** Schreibst du uns an info@tramimi.de, nutzen wir deine Nachricht nur, um dir zu antworten.
+

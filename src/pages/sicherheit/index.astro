@@ -1,7 +1,102 @@
 ---
-import Textseite from '../../layouts/Textseite.astro';
+import Base from '../../layouts/Base.astro';
+import Seitenkopf from '../../components/Seitenkopf.astro';
+import Phone from '../../components/Phone.astro';
+import Laden from '../../components/Laden.astro';
+
+const punkte = [
+  { titel: 'Ab 16', text: 'Wer mitmacht, gibt sein Geburtsdatum an. Das sieht niemand, die App nutzt es nur für die Altersgruppe.' },
+  { titel: 'Getrennt', text: 'Erwachsene und 16- und 17-Jährige sehen sich nicht und schreiben sich nicht. Das regelt der Server, nicht nur die App.' },
+  { titel: 'Melden und Blockieren', text: 'Überall möglich. Unser Team schaut sich jede Meldung an, du bekommst eine Rückmeldung mit Begründung und kannst widersprechen.' },
+  { titel: 'Girls Mode', text: 'Auf Wunsch können dir nur Frauen schreiben, dich anfragen oder kommentieren. Bei der Partnersuche siehst du dann nur Frauen.' },
+  { titel: 'Dein Ort', text: 'Andere sehen nur deine Stadt oder deinen Stadtteil und eine ungefähre Entfernung. Nie deine Adresse.' },
+  { titel: 'Keine Werbung', text: 'Keine Werbe-Tracker, kein Verkauf deiner Daten. Deine Daten liegen auf Servern in Frankfurt.' },
+];
+const tipps = ['Trefft euch beim ersten Mal an einem öffentlichen Ort.', 'Sag jemandem Bescheid, wo du bist und mit wem.', 'Hör auf dein Bauchgefühl. Absagen ist immer okay.'];
 ---
 
-<Textseite title="Sicherheit">
-  <p class="hinweis">Diese Seite ist im Aufbau. Hier kommen Altersgrenze, Trennung von Jugendlichen und Erwachsenen, Melden und Blockieren, Girls Mode und Tipps fürs erste Treffen.</p>
-</Textseite>
+<Base title="Sicherheit" description="Ab 16, Jugendliche und Erwachsene getrennt, Melden und Blockieren überall, Girls Mode. So schützt Tramimi dich.">
+  <Seitenkopf titel="Sicherheit" satz="Sport mit Fremden. Sicher." unter="Neue Leute kennenlernen soll sich gut anfühlen. Deshalb ist Sicherheit bei uns kein Zusatz, sondern eingebaut." />
+
+  <section class="block">
+    <div class="wrap raster">
+      <div class="punkte">
+        {
+          punkte.map((p) => (
+            <div class="reveal">
+              <h3>{p.titel}</h3>
+              <p>{p.text}</p>
+            </div>
+          ))
+        }
+      </div>
+      <div class="reveal haftend"><Phone bild="/app/sicherheit.webp" alt="Privatsphäre und Sicherheit in Tramimi" /></div>
+    </div>
+  </section>
+
+  <section class="block dunkel">
+    <div class="wrap">
+      <h2 class="woerter">Tipps fürs erste Treffen</h2>
+      <ol class="tipps">
+        {
+          tipps.map((t, i) => (
+            <li class="reveal">
+              <span>{`0${i + 1}`}</span>
+              {t}
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+  <Laden />
+</Base>
+
+<style>
+  .block {
+    padding: clamp(80px, 12vw, 140px) 0;
+  }
+  .raster {
+    display: grid;
+    gap: 56px;
+    align-items: start;
+  }
+  @media (min-width: 860px) {
+    .raster {
+      grid-template-columns: 1.2fr 1fr;
+    }
+    .haftend {
+      position: sticky;
+      top: 120px;
+    }
+  }
+  .punkte {
+    display: grid;
+    gap: 8px;
+  }
+  .punkte p {
+    color: var(--grau-text);
+    margin-top: 0;
+  }
+  .tipps {
+    list-style: none;
+    padding: 0;
+    margin: 32px 0 0;
+    display: grid;
+    gap: 16px;
+  }
+  .tipps li {
+    background: var(--anthrazit-2);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    font-size: 1.15rem;
+    display: flex;
+    gap: 20px;
+    align-items: baseline;
+  }
+  .tipps span {
+    font-family: var(--font-head);
+    font-weight: 700;
+    color: var(--salbei-hell);
+  }
+</style>

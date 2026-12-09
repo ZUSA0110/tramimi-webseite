@@ -24,7 +24,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
   <body>
     <header class="kopf" data-kopf>
       <div class="kopf-innen">
-        <a class="logo" href={href('/')} aria-label="Tramimi Startseite">
+        <a class="logo" data-start href={href("/")} aria-label="Tramimi Startseite">
           <img src={href('/logo-dunkel.svg')} alt="tramimi" width="112" height="33" />
         </a>
         <button class="burger" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen" data-burger>
@@ -58,6 +58,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <main>
       <slot />
     </main>
+    <a class="schwebeknopf" data-schwebe href="#laden">App laden</a>
 
     <footer class="fuss dunkel">
       <div class="wrap fuss-innen">
@@ -136,6 +137,30 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
       };
       lightWords();
       window.addEventListener('scroll', lightWords, { passive: true });
+
+      // Bild wächst beim Scrollen (wie Apple)
+      const wachsen = [...document.querySelectorAll<HTMLElement>('[data-wachsen]')];
+      const grow = () => {
+        const h = window.innerHeight;
+        for (const b of wachsen) {
+          const r = b.getBoundingClientRect();
+          const p = Math.min(1, Math.max(0, (h - r.top) / (h * 0.9)));
+          b.style.setProperty('--p', p.toFixed(3));
+        }
+      };
+      grow();
+      window.addEventListener('scroll', grow, { passive: true });
+
+      // Schwebender Knopf „App laden“: erscheint nach dem Kopf, verschwindet am Seitenende
+      const schwebe = document.querySelector<HTMLAnchorElement>('[data-schwebe]')!;
+      const ziel = document.getElementById('laden');
+      if (!ziel) schwebe.href = document.querySelector<HTMLAnchorElement>('[data-start]')?.href.replace(/\/$/, '') + '/#laden';
+      const zeigeKnopf = () => {
+        const amEnde = ziel ? ziel.getBoundingClientRect().top < window.innerHeight : false;
+        schwebe.classList.toggle('an', window.scrollY > window.innerHeight * 0.7 && !amEnde && !kopf.classList.contains('offen'));
+      };
+      zeigeKnopf();
+      window.addEventListener('scroll', zeigeKnopf, { passive: true });
     </script>
   </body>
 </html>

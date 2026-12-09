@@ -1,0 +1,41 @@
+---
+/** Großer Kopf einer Modul-Seite auf Anthrazit. */
+interface Props {
+  titel: string;
+  satz: string;
+  unter?: string;
+}
+const { titel, satz, unter } = Astro.props;
+---
+
+<section class="seitenkopf dunkel">
+  <div class="wrap reveal sichtbar">
+    <p class="titel">{titel}</p>
+    <h1>{satz}</h1>
+    {unter && <p class="unter">{unter}</p>}
+    <slot />
+  </div>
+</section>
+
+<style>
+  .seitenkopf {
+    padding: 170px 0 96px;
+  }
+  .titel {
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--salbei-hell);
+    margin: 0 0 14px;
+  }
+  h1 {
+    max-width: 860px;
+  }
+  .unter {
+    color: var(--text-hell-2);
+    font-size: 1.15rem;
+    max-width: 620px;
+  }
+</style>

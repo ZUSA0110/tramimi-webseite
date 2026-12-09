@@ -1,0 +1,157 @@
+---
+import { href } from '../lib/nav';
+interface Schritt {
+  nr: string;
+  titel: string;
+  text: string;
+  bild: string;
+  alt: string;
+}
+interface Props {
+  schritte: Schritt[];
+}
+const { schritte } = Astro.props;
+---
+
+<div class="schritte" data-schritte>
+  <ol class="liste">
+    {
+      schritte.map((s, i) => (
+        <li class:list={['schritt', { aktiv: i === 0 }]} data-i={i}>
+          <span class="nr">{s.nr}</span>
+          <h2>{s.titel}</h2>
+          <p>{s.text}</p>
+          <img class="nur-handy" src={href(s.bild)} alt={s.alt} loading="lazy" />
+        </li>
+      ))
+    }
+  </ol>
+  <div class="buehne" aria-hidden="true">
+    <div class="phone">
+      {schritte.map((s, i) => <img class:list={['bild', { an: i === 0 }]} src={href(s.bild)} alt="" data-bild={i} />)}
+    </div>
+    <p class="beispiel">Beispiel-Inhalte</p>
+  </div>
+</div>
+
+<style>
+  .schritte {
+    display: grid;
+    gap: 40px;
+  }
+  .liste {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .schritt {
+    padding: 48px 0;
+    border-top: 1px solid var(--grau);
+    transition: opacity 0.4s ease;
+  }
+  .nr {
+    font-family: var(--font-head);
+    font-weight: 700;
+    color: var(--salbei);
+    font-size: 0.95rem;
+  }
+  .schritt h2 {
+    margin-top: 8px;
+  }
+  .schritt p {
+    color: var(--grau-text);
+    max-width: 460px;
+  }
+  .nur-handy {
+    width: min(280px, 70vw);
+    border-radius: 32px;
+    margin: 24px auto 0;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+  }
+  .buehne {
+    display: none;
+  }
+  @media (min-width: 860px) {
+    .schritte {
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+    }
+    .schritt {
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      opacity: 0.3;
+    }
+    .schritt.aktiv {
+      opacity: 1;
+    }
+    .nur-handy {
+      display: none;
+    }
+    .buehne {
+      display: block;
+      position: sticky;
+      top: 12vh;
+      height: 76vh;
+      align-self: start;
+    }
+    .phone {
+      position: relative;
+      height: calc(100% - 30px);
+      aspect-ratio: 9 / 19.5;
+      margin: 0 auto;
+      border-radius: 44px;
+      background: #0d0f0e;
+      padding: 10px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+    }
+    .bild {
+      position: absolute;
+      inset: 10px;
+      width: calc(100% - 20px);
+      height: calc(100% - 20px);
+      object-fit: cover;
+      border-radius: 34px;
+      opacity: 0;
+      transform: scale(0.98);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .bild.an {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .beispiel {
+    text-align: center;
+    font-size: 0.75rem;
+    opacity: 0.55;
+    margin: 12px 0 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .schritt,
+    .bild {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  // Der Schritt in der Bildschirmmitte leuchtet auf, das Handy zeigt seinen Bildschirm.
+  for (const box of document.querySelectorAll<HTMLElement>('[data-schritte]')) {
+    const steps = [...box.querySelectorAll<HTMLElement>('.schritt')];
+    const bilder = [...box.querySelectorAll<HTMLElement>('[data-bild]')];
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          const i = Number((e.target as HTMLElement).dataset.i);
+          steps.forEach((s, k) => s.classList.toggle('aktiv', k === i));
+          bilder.forEach((b, k) => b.classList.toggle('an', k === i));
+        }
+      },
+      { rootMargin: '-45% 0px -45% 0px' },
+    );
+    steps.forEach((s) => io.observe(s));
+  }
+</script>

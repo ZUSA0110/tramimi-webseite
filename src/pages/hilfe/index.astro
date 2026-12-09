@@ -1,7 +1,51 @@
 ---
 import Textseite from '../../layouts/Textseite.astro';
+import { href } from '../../lib/nav';
 ---
 
-<Textseite title="Hilfe">
-  <p class="hinweis">Diese Seite ist im Aufbau. Hier kommen Fragen und Antworten. Bis dahin erreichst du uns unter info@tramimi.de.</p>
+<Textseite title="Hilfe" description="Fragen und Antworten zu Tramimi.">
+  <div class="faq">
+    <details>
+      <summary>Was kostet Tramimi?</summary>
+      <p>Nichts. Alles Wichtige ist kostenlos. Später gibt es freiwillig Tramimi Plus mit Extras für alle, die viel vorhaben.</p>
+    </details>
+    <details>
+      <summary>Ab wann darf ich mitmachen?</summary>
+      <p>Ab 16 Jahren. 16- und 17-Jährige sind komplett von Erwachsenen getrennt. Sie sehen sich nicht und können sich nicht schreiben.</p>
+    </details>
+    <details>
+      <summary>Ist Tramimi eine Dating-App?</summary>
+      <p>Nein. Bei Tramimi geht es um Sport und gute Leute.</p>
+    </details>
+    <details>
+      <summary>Wer sieht meinen Wohnort?</summary>
+      <p>Niemand. Andere sehen nur deine Stadt oder deinen Stadtteil und eine ungefähre Entfernung. Wenn du deinen Ort genau per GPS bestimmst, siehst nur du ihn.</p>
+    </details>
+    <details>
+      <summary>Wie melde ich jemanden?</summary>
+      <p>Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.</p>
+    </details>
+    <details>
+      <summary>Wie blockiere ich jemanden?</summary>
+      <p>Auf dem Profil oder im Chat auf Blockieren tippen. Die Person sieht dich danach nirgends mehr und kann dir nicht schreiben.</p>
+    </details>
+    <details>
+      <summary>Was ist der Girls Mode?</summary>
+      <p>Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren. Bei der Partnersuche siehst du nur Frauen.</p>
+    </details>
+    <details>
+      <summary>Wie lösche ich mein Konto?</summary>
+      <p>In der App unter Zahnrad, Konto, Konto löschen. Ohne App geht es auch, siehe Konto löschen.</p>
+    </details>
+    <details>
+      <summary>Wie kommt mein Verein in die App?</summary>
+      <p>Viele Vereine sind schon als öffentlicher Eintrag drin. Dort auf Seite übernehmen tippen. Sonst einfach geschäftlich registrieren und die Seite neu anlegen.</p>
+    </details>
+    <details>
+      <summary>Wo gibt es die App?</summary>
+      <p>Bald im App Store und bei Google Play. Gerade testen wir sie mit einer kleinen Gruppe.</p>
+    </details>
+  </div>
+  <h2>Noch Fragen?</h2>
+  <p>Schreib uns an <a href="mailto:info@tramimi.de">info@tramimi.de</a> oder schau auf <a href={href('/kontakt/')}>Kontakt</a>.</p>
 </Textseite>

@@ -8,8 +8,10 @@ interface Props {
   bild?: string;
   alt?: string;
   kippen?: boolean;
+  /** kleiner Hinweis unter dem Handy, weil die Bilder Beispiel-Inhalte zeigen */
+  hinweis?: boolean;
 }
-const { bild, alt = '', kippen = false } = Astro.props;
+const { bild, alt = '', kippen = false, hinweis = true } = Astro.props;
 ---
 
 <div class:list={['phone', { kippen }]} data-phone>
@@ -17,8 +19,16 @@ const { bild, alt = '', kippen = false } = Astro.props;
     {bild ? <img src={href(bild)} alt={alt} loading="lazy" /> : <img class="symbol" src={href('/favicon.svg')} alt="" />}
   </div>
 </div>
+{bild && hinweis && <p class="beispiel">Beispiel-Inhalte</p>}
 
 <style>
+  .beispiel {
+    text-align: center;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    opacity: 0.55;
+    margin: 14px 0 0;
+  }
   .phone {
     width: min(300px, 72vw);
     aspect-ratio: 9 / 19.5;
