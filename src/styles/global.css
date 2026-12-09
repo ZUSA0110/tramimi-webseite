@@ -118,13 +118,13 @@ img {
   color: var(--salbei-hell);
 }
 .mehr::after {
-  content: '→';
-  display: inline-block;
-  margin-left: 0.4em;
-  transition: transform 0.25s ease;
+  /* Geschütztes Leerzeichen: der Pfeil bleibt immer am letzten Wort */
+  content: '\00a0\00a0→';
+  padding-left: 0;
+  transition: padding-left 0.25s ease;
 }
 .mehr:hover::after {
-  transform: translateX(4px);
+  padding-left: 4px;
 }
 
 .knopf {
