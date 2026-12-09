@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import Phone from '../components/Phone.astro';
+import Bereich from '../components/Bereich.astro';
+import { href } from '../lib/nav';
+---
+
+<Base>
+  <section class="hero dunkel">
+    <div class="wrap hero-innen">
+      <div class="reveal sichtbar">
+        <h1>Mit Sport anfangen, auch wenn du niemanden kennst.</h1>
+        <p class="unter">Leute, Gruppen und Vereine in deiner Nähe. Kleine Runden, Einsteiger willkommen.</p>
+        <div class="wege">
+          <a class="knopf" href={href('/app/')}>Ich will Sport machen</a>
+          <a class="mehr" href={href('/vereine/')}>Ich bin ein Verein oder eine Firma</a>
+        </div>
+      </div>
+      <div class="hero-bild">
+        <Phone kippen alt="Tramimi, Bildschirm Für dich" />
+      </div>
+    </div>
+  </section>
+
+  <Bereich titel="Die App" satz="Leute finden, dabei bleiben, dich messen, dich zeigen." mehr="/app/" />
+  <Bereich titel="Vereine und Firmen" satz="Dein Verein, da wo Leute nach Sport suchen." mehr="/vereine/" dunkel gespiegelt />
+  <Bereich titel="Sicherheit" satz="Ab 16. Jugendliche und Erwachsene getrennt." mehr="/sicherheit/" />
+  <Bereich titel="Tramimi Plus" satz="Mehr Möglichkeiten für alle, die viel vorhaben." mehr="/plus/" dunkel gespiegelt />
+
+  <section class="schluss">
+    <div class="wrap reveal">
+      <img class="schluss-logo" src={href('/logo-hell.svg')} alt="tramimi" width="220" height="65" />
+      <h2>Dein nächstes Training wartet.</h2>
+      <div class="stores">
+        <span class="store">Bald im App Store</span>
+        <span class="store">Bald bei Google Play</span>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding: 120px 0 72px;
+  }
+  .hero-innen {
+    display: grid;
+    gap: 56px;
+    align-items: center;
+  }
+  @media (min-width: 860px) {
+    .hero-innen {
+      grid-template-columns: 1.15fr 1fr;
+    }
+  }
+  .unter {
+    color: var(--text-hell-2);
+    font-size: 1.15rem;
+    max-width: 520px;
+  }
+  .wege {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 28px;
+    margin-top: 28px;
+  }
+  .schluss {
+    text-align: center;
+    padding: clamp(80px, 12vw, 140px) 0;
+  }
+  .schluss-logo {
+    margin: 0 auto 28px;
+    height: 52px;
+    width: auto;
+  }
+  .stores {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .store {
+    background: var(--anthrazit);
+    color: var(--text-hell);
+    border-radius: var(--radius-knopf);
+    padding: 12px 18px;
+    font-size: 0.95rem;
+  }
+</style>

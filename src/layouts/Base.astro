@@ -1,0 +1,323 @@
+---
+import '../styles/global.css';
+import { href, modules, service, footerLinks } from '../lib/nav';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = 'Mit Sport anfangen, auch wenn du niemanden kennst. Tramimi bringt dich mit Leuten, Gruppen und Vereinen in deiner Nähe zusammen.' } =
+  Astro.props;
+const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Leuten';
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={href('/favicon.svg')} />
+    <meta name="theme-color" content="#1b1e1c" />
+  </head>
+  <body>
+    <header class="kopf" data-kopf>
+      <div class="kopf-innen">
+        <a class="logo" href={href('/')} aria-label="Tramimi Startseite">
+          <img src={href('/logo-dunkel.svg')} alt="tramimi" width="112" height="33" />
+        </a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen" data-burger>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav id="menue" class="menue" aria-label="Hauptmenü" data-menue>
+        <div class="menue-innen">
+          <ul class="menue-gross">
+            {
+              modules.map((m, i) => (
+                <li style={`--i:${i}`}>
+                  <a href={href(m.path)}>{m.label}</a>
+                </li>
+              ))
+            }
+          </ul>
+          <ul class="menue-klein">
+            {
+              service.map((m, i) => (
+                <li style={`--i:${i + modules.length}`}>
+                  <a href={href(m.path)}>{m.label}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="fuss dunkel">
+      <div class="wrap fuss-innen">
+        <div>
+          <img src={href('/logo-dunkel.svg')} alt="tramimi" width="112" height="33" />
+          <p class="fuss-satz">Mit Sport anfangen, auch wenn du niemanden kennst.</p>
+          <div class="stores">
+            <span class="store">Bald im App Store</span>
+            <span class="store">Bald bei Google Play</span>
+          </div>
+        </div>
+        <ul class="fuss-links">
+          {
+            footerLinks.map((l) => (
+              <li>
+                <a href={href(l.path)}>{l.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="wrap fuss-unten">
+        <span>Keine Werbe-Tracker. Kein Cookie-Fenster.</span>
+        <span>© {new Date().getFullYear()} Tramimi</span>
+      </div>
+    </footer>
+
+    <script>
+      // Menü: drei Striche werden zum X, die Liste klappt sanft auf.
+      const kopf = document.querySelector<HTMLElement>('[data-kopf]')!;
+      const burger = document.querySelector<HTMLButtonElement>('[data-burger]')!;
+      const setOpen = (open: boolean) => {
+        kopf.classList.toggle('offen', open);
+        burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+        document.body.style.overflow = open ? 'hidden' : '';
+      };
+      burger.addEventListener('click', () => setOpen(!kopf.classList.contains('offen')));
+      document.addEventListener('keydown', (e) => e.key === 'Escape' && setOpen(false));
+
+      // Kopfzeile bekommt beim Scrollen einen Hintergrund
+      const onScroll = () => kopf.classList.toggle('gescrollt', window.scrollY > 20);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Inhalte gleiten herein
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (e.isIntersecting) {
+              e.target.classList.add('sichtbar');
+              io.unobserve(e.target);
+            }
+          }
+        },
+        { threshold: 0.15 },
+      );
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+      // Große Sätze werden beim Scrollen Wort für Wort hell
+      const saetze = [...document.querySelectorAll<HTMLElement>('.woerter')];
+      for (const s of saetze) {
+        const words = (s.textContent ?? '').trim().split(/\s+/);
+        s.setAttribute('aria-label', words.join(' '));
+        s.innerHTML = words.map((w) => `<span class="wort" aria-hidden="true">${w}</span>`).join(' ');
+      }
+      const lightWords = () => {
+        const h = window.innerHeight;
+        for (const s of saetze) {
+          const r = s.getBoundingClientRect();
+          const p = Math.min(1, Math.max(0, (h * 0.85 - r.top) / (h * 0.45)));
+          const spans = s.querySelectorAll('.wort');
+          const n = Math.round(p * spans.length);
+          spans.forEach((w, i) => w.classList.toggle('an', i < n));
+        }
+      };
+      lightWords();
+      window.addEventListener('scroll', lightWords, { passive: true });
+    </script>
+  </body>
+</html>
+
+<style>
+  .kopf {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 50;
+    transition: background 0.3s ease;
+  }
+  .kopf.gescrollt,
+  .kopf.offen {
+    background: rgba(27, 30, 28, 0.92);
+    backdrop-filter: blur(12px);
+  }
+  .kopf-innen {
+    max-width: var(--breite);
+    margin: 0 auto;
+    padding: 16px var(--rand);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo img {
+    height: 30px;
+    width: auto;
+  }
+  .burger {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+  }
+  .burger span {
+    position: absolute;
+    left: 11px;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--text-hell);
+    transition: transform 0.35s ease, opacity 0.25s ease;
+  }
+  .burger span:nth-child(1) {
+    top: 15px;
+  }
+  .burger span:nth-child(2) {
+    top: 21px;
+  }
+  .burger span:nth-child(3) {
+    top: 27px;
+  }
+  .offen .burger span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .offen .burger span:nth-child(2) {
+    opacity: 0;
+  }
+  .offen .burger span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  .menue {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.45s ease;
+  }
+  .offen .menue {
+    grid-template-rows: 1fr;
+    height: calc(100dvh - 76px);
+  }
+  .menue-innen {
+    overflow: hidden;
+    max-width: var(--breite);
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 var(--rand);
+  }
+  .menue ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .menue li {
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition-delay: calc(var(--i) * 40ms);
+  }
+  .offen .menue li {
+    opacity: 1;
+    transform: none;
+  }
+  .menue a {
+    color: var(--text-hell);
+    text-decoration: none;
+    display: block;
+  }
+  .menue-gross {
+    padding-top: 24px !important;
+  }
+  .menue-gross a {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: clamp(1.7rem, 5vw, 2.4rem);
+    padding: 8px 0;
+  }
+  .menue-gross a:hover {
+    color: var(--salbei-hell);
+  }
+  .menue-klein {
+    margin-top: 28px !important;
+    padding-top: 20px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .menue-klein a {
+    color: var(--text-hell-2);
+    padding: 6px 0;
+  }
+  .menue-klein a:hover {
+    color: var(--text-hell);
+  }
+
+  .fuss {
+    padding: 64px 0 32px;
+  }
+  .fuss-innen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+  }
+  .fuss-satz {
+    color: var(--text-hell-2);
+    max-width: 320px;
+  }
+  .stores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .store {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-knopf);
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    color: var(--text-hell-2);
+  }
+  .fuss-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    column-gap: 32px;
+  }
+  .fuss-links a {
+    color: var(--text-hell-2);
+    text-decoration: none;
+    line-height: 2.2;
+  }
+  .fuss-links a:hover {
+    color: var(--text-hell);
+  }
+  .fuss-unten {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--text-hell-2);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .burger span,
+    .menue,
+    .menue li {
+      transition: none;
+    }
+  }
+</style>

@@ -1,0 +1,26 @@
+---
+/** Schlichte Textseite für Rechtliches, Hilfe und Formulare. */
+import Base from './Base.astro';
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description } = Astro.props;
+---
+
+<Base title={title} description={description}>
+  <div class="kopfband dunkel"></div>
+  <article class="textseite">
+    <h1>{title}</h1>
+    <slot />
+  </article>
+</Base>
+
+<style>
+  .kopfband {
+    height: 76px;
+  }
+  .textseite {
+    padding-top: 64px !important;
+  }
+</style>

@@ -1,0 +1,60 @@
+---
+/** Ein Abschnitt der Startseite: kurzer Text, Handy, „Mehr erfahren“. */
+import Phone from './Phone.astro';
+import { href } from '../lib/nav';
+interface Props {
+  titel: string;
+  satz: string;
+  mehr: string;
+  bild?: string;
+  alt?: string;
+  dunkel?: boolean;
+  gespiegelt?: boolean;
+}
+const { titel, satz, mehr, bild, alt, dunkel = false, gespiegelt = false } = Astro.props;
+---
+
+<section class:list={['bereich', { dunkel }]}>
+  <div class:list={['wrap', 'raster', { gespiegelt }]}>
+    <div class="text reveal">
+      <p class="titel">{titel}</p>
+      <h2 class="woerter">{satz}</h2>
+      <a class="mehr" href={href(mehr)}>Mehr erfahren</a>
+    </div>
+    <div class="bild reveal">
+      <Phone bild={bild} alt={alt} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .bereich {
+    padding: clamp(72px, 12vw, 140px) 0;
+  }
+  .raster {
+    display: grid;
+    gap: 48px;
+    align-items: center;
+  }
+  @media (min-width: 860px) {
+    .raster {
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+    }
+    .gespiegelt .text {
+      order: 2;
+    }
+  }
+  .titel {
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--salbei);
+    margin: 0 0 12px;
+  }
+  .dunkel .titel {
+    color: var(--salbei-hell);
+  }
+</style>
