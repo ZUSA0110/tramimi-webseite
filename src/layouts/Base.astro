@@ -34,6 +34,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <header class="kopf" data-kopf>
       <div class="kopf-innen">
         <a class="logo" data-start href={href("/")} aria-label="Tramimi Startseite">
+          <img class="symbol" src={href('/symbol.svg')} alt="" width="34" height="30" />
           <img src={href('/logo-hell.svg')} alt="tramimi" width="112" height="33" />
         </a>
         <button class="burger" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen" data-burger>
@@ -72,7 +73,10 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <footer class="fuss dunkel">
       <div class="wrap fuss-innen">
         <div>
-          <img src={href('/logo-hell.svg')} alt="tramimi" width="112" height="33" />
+          <div class="fuss-logo">
+            <img src={href('/symbol.svg')} alt="" width="34" height="30" />
+            <img src={href('/logo-hell.svg')} alt="tramimi" width="112" height="33" />
+          </div>
           <p class="fuss-satz">Mit Sport anfangen, auch wenn du niemanden kennst.</p>
           <div class="stores">
             <span class="store">Bald im App Store</span>
@@ -272,7 +276,24 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     align-items: center;
     justify-content: space-between;
   }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
   .logo img {
+    height: 30px;
+    width: auto;
+  }
+  .logo img.symbol {
+    height: 32px;
+  }
+  .fuss-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .fuss-logo img {
     height: 30px;
     width: auto;
   }
@@ -406,6 +427,11 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     display: grid;
     grid-template-columns: repeat(2, auto);
     column-gap: 32px;
+  }
+  @media (max-width: 380px) {
+    .fuss-links {
+      grid-template-columns: 1fr;
+    }
   }
   .fuss-links a {
     color: var(--text-hell-2);
