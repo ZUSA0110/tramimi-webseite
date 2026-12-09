@@ -428,9 +428,14 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     grid-template-columns: repeat(2, auto);
     column-gap: 32px;
   }
+  /* Schmale Handys: zwei Spalten bleiben, dafür etwas enger; unten nur der Schriftzug ohne Herz (Wunsch des Auftraggebers) */
   @media (max-width: 380px) {
     .fuss-links {
-      grid-template-columns: 1fr;
+      column-gap: 18px;
+      font-size: 0.92rem;
+    }
+    .fuss-logo img:first-child {
+      display: none;
     }
   }
   .fuss-links a {
