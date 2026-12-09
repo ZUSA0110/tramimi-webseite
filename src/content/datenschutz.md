@@ -57,7 +57,11 @@ Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den E
 | Expo (650 Industries, Inc.) | App-Updates und Versand von Push-Mitteilungen | USA |
 | Apple und Google | Zustellung von Push-Mitteilungen auf dein Handy | USA und weltweit |
 
-Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. Für Dienste aus den USA stützen wir die Übermittlung auf das EU-US Data Privacy Framework, soweit der Anbieter zertifiziert ist, sonst auf die Standardvertragsklauseln der EU-Kommission. [Vor dem Start prüfen und eintragen, was für jeden Dienst gilt.]
+Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. Wenn Daten dabei in Länder außerhalb der EU gehen, gilt:
+
+- **Supabase:** Die Daten liegen in Frankfurt am Main. Für Support und Betrieb können Supabase Pte. Ltd. (Singapur) und Supabase, Inc. (USA) darauf zugreifen. Grundlage sind die Standardvertragsklauseln der EU-Kommission, die Teil des Vertrags zur Auftragsverarbeitung von Supabase sind.
+- **Expo (650 Industries, Inc.):** Expo ist nach dem EU-US Data Privacy Framework zertifiziert. Darauf stützen wir die Übermittlung in die USA.
+- **Apple und Google:** Push-Mitteilungen werden über die Dienste deines Handys zugestellt (Apple Push Notification Service, Firebase Cloud Messaging). Dafür gelten zusätzlich die Datenschutzbestimmungen von Apple und Google, denen du bei der Einrichtung deines Handys zugestimmt hast.
 
 Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 
@@ -105,7 +109,7 @@ Wenn sich die App ändert, passen wir diese Erklärung an. Bei wichtigen Änderu
 
 ### 12. Diese Webseite
 
-- **Hosting:** Die Webseite liegt bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Webseite (Art. 6 Abs. 1 f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert.
+- **Hosting:** Die Webseite liegt bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Webseite (Art. 6 Abs. 1 f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert und nutzt zusätzlich die Standardvertragsklauseln der EU-Kommission.
 - **Keine Cookies, keine Tracker:** Wir setzen keine Cookies und keine Analyse- oder Werbedienste ein. Schriften und Bilder liegen auf unserer eigenen Seite, es werden keine fremden Dienste geladen.
 - **E-Mail:** Schreibst du uns an info@tramimi.de, nutzen wir deine Nachricht nur, um dir zu antworten.
 
