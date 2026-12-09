@@ -1,8 +1,4 @@
-### 1. Wer ist verantwortlich?
-
-Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel, E-Mail: info@tramimi.de. Fragen zum Datenschutz schickst du an diese Adresse.
-
-### 2. Das Wichtigste in Kürze
+### 1. Das Wichtigste in Kürze
 
 - Wir verarbeiten nur, was die App zum Funktionieren braucht.
 - Keine Werbe-Tracker, keine Analyse-Werkzeuge, kein Verkauf von Daten.
@@ -11,7 +7,7 @@ Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel, E-Mail: info@tramimi.de. Fragen zum
 - Erwachsene und 16- und 17-Jährige sind in der App getrennt. Sie sehen sich nicht und können sich nicht schreiben.
 - Du kannst deine Daten jederzeit in der App herunterladen und dein Konto selbst löschen.
 
-### 3. Welche Daten wir verarbeiten und warum
+### 2. Welche Daten wir verarbeiten und warum
 
 | Bereich | Welche Daten | Wofür | Rechtsgrundlage |
 |---|---|---|---|
@@ -36,7 +32,7 @@ Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel, E-Mail: info@tramimi.de. Fragen zum
 
 Öffentliche Einträge von Vereinen und Firmen haben wir aus öffentlich zugänglichen Quellen übernommen, zum Beispiel von deren Webseiten. Wir übernehmen dabei keine Namen von Ansprechpersonen, keine privaten Kontaktdaten und keine Fotos. Organisationen können ihren Eintrag übernehmen oder entfernen lassen.
 
-### 4. Zugriffe auf deinem Handy
+### 3. Zugriffe auf deinem Handy
 
 Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den Einstellungen deines Handys wieder entziehen.
 
@@ -45,7 +41,7 @@ Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den E
 - **Mitteilungen:** nur wenn du Push-Mitteilungen erlaubst
 - **Kalender:** nur wenn du Termine in deinen Handy-Kalender übernimmst. Die Termine bleiben auf deinem Handy, wir lesen deinen Kalender nicht aus.
 
-### 5. Wer deine Daten bekommt
+### 4. Wer deine Daten bekommt
 
 **Andere Nutzerinnen und Nutzer** sehen nur, was du teilst, und nur so weit, wie deine Einstellungen es erlauben. Blockierte Personen sehen dich nicht.
 
@@ -65,14 +61,14 @@ Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. We
 
 Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 
-### 6. Was wir nicht tun
+### 5. Was wir nicht tun
 
 - Keine Werbe-Tracker, keine Analyse-Werkzeuge, keine Profile für Werbung
 - Keine Gesundheitsdaten wie Puls oder Herzfrequenz
 - Keine künstliche Intelligenz, die über dich entscheidet
 - Vorschläge machen wir nach einfachen Regeln: Sportart, Ort, Zeiten und Niveau. Das hat keine rechtliche Wirkung für dich (Art. 22 DSGVO).
 
-### 7. Wie lange wir Daten speichern
+### 6. Wie lange wir Daten speichern
 
 - **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
@@ -80,15 +76,15 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 - **Sicherungskopien** werden nach 7 Tagen überschrieben.
 - Wenn ein Gesetz eine längere Aufbewahrung verlangt, zum Beispiel für Rechnungen, halten wir uns daran.
 
-### 8. Jugendliche ab 16
+### 7. Jugendliche ab 16
 
 Tramimi ist ab 16 Jahren. Wer jünger ist, kann kein Konto anlegen. Für 16- und 17-Jährige gelten strengere Voreinstellungen. Sie sind von Erwachsenen getrennt und sehen keine Kaufangebote.
 
-### 9. Sicherheit
+### 8. Sicherheit
 
 Die Verbindung zu unseren Servern ist verschlüsselt. Wer welche Daten sehen darf, regeln wir direkt in der Datenbank, nicht nur in der App. Sensible Angaben liegen in Bereichen, die von außen nicht erreichbar sind. Unser Moderationsteam hat nur die Rechte, die es für seine Aufgabe braucht, und jede Entscheidung wird protokolliert.
 
-### 10. Deine Rechte
+### 9. Deine Rechte
 
 Du hast das Recht auf:
 - Auskunft über deine Daten (Art. 15), auch direkt in der App über „Daten herunterladen“
@@ -103,13 +99,16 @@ Schreib uns dafür an info@tramimi.de.
 
 Du kannst dich auch bei einer Aufsichtsbehörde beschweren. Für uns zuständig ist das **Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD)**, Holstenstraße 98, 24103 Kiel.
 
-### 11. Änderungen
+### 10. Änderungen
 
 Wenn sich die App ändert, passen wir diese Erklärung an. Bei wichtigen Änderungen sagen wir dir in der App vorher Bescheid.
 
-### 12. Diese Webseite
+### 11. Diese Webseite
 
 - **Hosting:** Die Webseite liegt bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Webseite (Art. 6 Abs. 1 f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert und nutzt zusätzlich die Standardvertragsklauseln der EU-Kommission.
 - **Keine Cookies, keine Tracker:** Wir setzen keine Cookies und keine Analyse- oder Werbedienste ein. Schriften und Bilder liegen auf unserer eigenen Seite, es werden keine fremden Dienste geladen.
 - **E-Mail:** Schreibst du uns an info@tramimi.de, nutzen wir deine Nachricht nur, um dir zu antworten.
 
+### 12. Wer ist verantwortlich?
+
+Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel, E-Mail: info@tramimi.de. Fragen zum Datenschutz schickst du an diese Adresse.
