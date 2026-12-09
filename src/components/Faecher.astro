@@ -40,7 +40,9 @@ const { satz } = Astro.props;
     top: 0;
     width: var(--b);
     margin-left: calc(var(--b) / -2);
-    transition: transform 0.08s linear;
+    will-change: transform;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
   }
   .faecher :global(.phone) {
     width: 100%;

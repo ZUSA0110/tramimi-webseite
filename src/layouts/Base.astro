@@ -145,7 +145,19 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
         }
       };
       lightWords();
-      window.addEventListener('scroll', lightWords, { passive: true });
+      let woerterWartet = false;
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (woerterWartet) return;
+          woerterWartet = true;
+          requestAnimationFrame(() => {
+            woerterWartet = false;
+            lightWords();
+          });
+        },
+        { passive: true },
+      );
 
       // Zahlen zählen hoch, sobald sie zu sehen sind
       const zaehler = new IntersectionObserver(
@@ -170,18 +182,56 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
       );
       document.querySelectorAll('[data-zahl]').forEach((el) => zaehler.observe(el));
 
-      // Bild wächst beim Scrollen (wie Apple)
+      // Bewegung beim Scrollen (Handy-Fächer wächst, Handy im Kopf kippt):
+      // Beim Scrollen wird nur gemessen, gezeichnet wird einmal pro Bild, und die Werte
+      // gleiten weich hinterher. So ruckelt nichts, auch nicht auf dem iPhone.
       const wachsen = [...document.querySelectorAll<HTMLElement>('[data-wachsen]')];
-      const grow = () => {
+      const kippen = [...document.querySelectorAll<HTMLElement>('.phone.kippen')];
+      const bewegt = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const zielWert = new Map<HTMLElement, number>();
+      const jetzt = new Map<HTMLElement, number>();
+      const zeichne = (el: HTMLElement, v: number) => {
+        if (el.classList.contains('kippen')) {
+          el.style.transform = `perspective(1200px) rotateX(${(12 - v * 12).toFixed(2)}deg) scale(${(0.94 + v * 0.06).toFixed(4)}) translateZ(0)`;
+        } else el.style.setProperty('--p', v.toFixed(4));
+      };
+      const messen = () => {
         const h = window.innerHeight;
         for (const b of wachsen) {
           const r = b.getBoundingClientRect();
-          const p = Math.min(1, Math.max(0, (h - r.top) / (h * 0.9)));
-          b.style.setProperty('--p', p.toFixed(3));
+          zielWert.set(b, Math.min(1, Math.max(0, (h - r.top) / (h * 0.9))));
+        }
+        for (const k of kippen) {
+          const r = (k.parentElement ?? k).getBoundingClientRect();
+          zielWert.set(k, Math.min(1, Math.max(0, 1 - (r.top + r.height / 2) / h)));
         }
       };
-      grow();
-      window.addEventListener('scroll', grow, { passive: true });
+      let laeuft = false;
+      const malen = () => {
+        let weiter = false;
+        for (const [el, z] of zielWert) {
+          let c = jetzt.get(el) ?? z;
+          c += (z - c) * 0.16;
+          if (Math.abs(z - c) < 0.0005) c = z;
+          else weiter = true;
+          if (c !== jetzt.get(el)) zeichne(el, c);
+          jetzt.set(el, c);
+        }
+        laeuft = weiter;
+        if (weiter) requestAnimationFrame(malen);
+      };
+      const anstossen = () => {
+        messen();
+        if (!laeuft) {
+          laeuft = true;
+          requestAnimationFrame(malen);
+        }
+      };
+      if (bewegt && (wachsen.length || kippen.length)) {
+        anstossen();
+        window.addEventListener('scroll', anstossen, { passive: true });
+        window.addEventListener('resize', anstossen, { passive: true });
+      } else wachsen.forEach((b) => b.style.setProperty('--p', '1'));
 
       // Schwebender Knopf „App laden“: erscheint nach dem Kopf, verschwindet am Seitenende
       const schwebe = document.querySelector<HTMLAnchorElement>('[data-schwebe]')!;
