@@ -15,8 +15,10 @@
 | Alter | Geburtsdatum | Mindestalter 16 prüfen, Erwachsene und Jugendliche trennen. Andere sehen nur, was daraus folgt, nie das Datum. | Vertrag und Schutz Minderjähriger (Art. 6 Abs. 1 b und f) |
 | Echter Name | Vor- und Nachname | Sicherheit in einer App, in der sich Menschen treffen. Nur für dich und, bei einer Meldung, für unser Moderationsteam sichtbar. | Berechtigtes Interesse an Sicherheit (Art. 6 Abs. 1 f) |
 | Profil | Anzeigename, Profil- und Titelbild, Text über dich, Sportarten, Niveau, Zeiten, Geschlecht | Damit andere dich finden und einschätzen können. Beim Geschlecht kannst du „keine Angabe“ wählen. Es wird für den Girls Mode genutzt. | Vertrag |
-| Ort | Stadt und Stadtteil. Daraus ein Punkt, auf etwa 1 km gerundet. | Vorschläge in deiner Nähe. Andere sehen nur Stadt oder Stadtteil und eine ungefähre Entfernung. | Vertrag |
-| Genauer Ort (freiwillig) | GPS-Punkt deines Handys, nur wenn du es selbst einschaltest | Genauere Entfernung zu Vereinen und Angeboten. Nur für dich, nie für andere. Wird gelöscht, wenn du Stadt oder Stadtteil neu wählst. | Einwilligung (Art. 6 Abs. 1 a) |
+| Standort | GPS-Punkt deines Handys, wenn du es erlaubst. Sonst deine Postleitzahl. Für andere auf etwa 1 km gerundet. | Vorschläge in deiner Nähe. Andere sehen nur deine Stadt und eine ungefähre Entfernung. | Einwilligung (GPS, Art. 6 Abs. 1 a), Vertrag (Postleitzahl) |
+| Genauer Punkt | Der ungerundete GPS-Punkt | Genauere Entfernung zu Vereinen und Angeboten. Nur für dich, nie für andere. Wird gelöscht, wenn du stattdessen eine Postleitzahl angibst. | Einwilligung (Art. 6 Abs. 1 a) |
+| Ort im Profil (freiwillig) | Freier Text, zum Beispiel „Kiel“ | Nur zum Zeigen im Profil. | Vertrag |
+| Adressen von Gruppen, Events und Organisationen | Adresse, die du eingibst. Dein Handy wandelt sie über den Kartendienst von Apple oder Google in einen Punkt um. | Damit Leute in der Nähe den Ort finden. | Vertrag |
 | Kontakte und Chats | Freundschaften, Anfragen, Nachrichten, Fotos im Chat, Reaktionen, Treffvorschläge | Miteinander schreiben und sich verabreden | Vertrag |
 | Gruppen und Events | Mitgliedschaften, Zusagen, Umfragen, Termine | Gemeinsam Sport machen | Vertrag |
 | Beiträge | Texte, Fotos, Kommentare, Likes, Pinnwand-Einträge | Dich zeigen und austauschen | Vertrag |
@@ -37,7 +39,7 @@
 Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den Einstellungen deines Handys wieder entziehen.
 
 - **Fotos und Kamera:** nur wenn du ein Bild hochlädst
-- **Standort:** nur wenn du deinen genauen Ort selbst einschaltest
+- **Standort:** nur wenn du GPS erlaubst. Lehnst du ab, reicht deine Postleitzahl.
 - **Mitteilungen:** nur wenn du Push-Mitteilungen erlaubst
 - **Kalender:** nur wenn du Termine in deinen Handy-Kalender übernimmst. Die Termine bleiben auf deinem Handy, wir lesen deinen Kalender nicht aus.
 
@@ -112,3 +114,5 @@ Wenn sich die App ändert, passen wir diese Erklärung an. Bei wichtigen Änderu
 ### 12. Wer ist verantwortlich?
 
 Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel, E-Mail: info@tramimi.de. Fragen zum Datenschutz schickst du an diese Adresse.
+
+**Postleitzahlen:** Die Liste der Postleitzahlen stammt von GeoNames ([www.geonames.org](https://www.geonames.org)) und steht unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wir haben sie nur auf deutsche Orte gekürzt.

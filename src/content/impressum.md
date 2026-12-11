@@ -16,3 +16,6 @@ Für Behörden und für Nutzerinnen und Nutzer: info@tramimi.de. Du kannst uns a
 
 **Verbraucherstreitbeilegung**
 Wir nehmen nicht an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teil und sind dazu nicht verpflichtet.
+
+**Datenquellen**
+Postleitzahlen und Orte: GeoNames ([www.geonames.org](https://www.geonames.org)), Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
