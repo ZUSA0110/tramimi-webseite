@@ -29,6 +29,17 @@ import { href } from '../../lib/nav';
       <summary>Wie melde ich jemanden?</summary>
       <p>Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.</p>
     </details>
+    <details id="melden-ohne-konto">
+      <summary>Ich habe kein Konto. Wie melde ich etwas?</summary>
+      <p>Du hast zum Beispiel ein Bildschirmfoto aus Tramimi gesehen, das dich betrifft, oder dein Kind wird in der App bedrängt? Schreib uns an <a href="mailto:info@tramimi.de?subject=Meldung">info@tramimi.de</a>. Damit wir schnell helfen können, schreib bitte dazu:</p>
+      <ul>
+        <li>Wo ist der Inhalt? Zum Beispiel der Name des Profils oder der Gruppe, gern mit Bildschirmfoto.</li>
+        <li>Warum ist er nicht in Ordnung oder rechtswidrig?</li>
+        <li>Deinen Namen und deine E-Mail-Adresse, damit wir dir antworten können.</li>
+        <li>Dass deine Angaben nach bestem Wissen stimmen.</li>
+      </ul>
+      <p>Wir bestätigen dir den Eingang, schauen uns alles an und sagen dir, wie wir entschieden haben und warum. Geht es um eine Gefahr für Leib und Leben, ruf bitte sofort die 110.</p>
+    </details>
     <details>
       <summary>Wie blockiere ich jemanden?</summary>
       <p>Auf dem Profil oder im Chat auf Blockieren tippen. Die Person sieht dich danach nirgends mehr und kann dir nicht schreiben.</p>
@@ -53,3 +64,13 @@ import { href } from '../../lib/nav';
   <h2>Noch Fragen?</h2>
   <p>Schreib uns an <a href="mailto:info@tramimi.de">info@tramimi.de</a> oder schau auf <a href={href('/kontakt/')}>Kontakt</a>.</p>
 </Textseite>
+
+<script>
+  // Link mit #melden-ohne-konto öffnet die passende Frage gleich
+  const open = () => {
+    const el = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+    if (el instanceof HTMLDetailsElement) el.open = true;
+  };
+  open();
+  window.addEventListener('hashchange', open);
+</script>

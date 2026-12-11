@@ -44,6 +44,7 @@ Was du hochlädst, gehört weiter dir. Damit wir es in der App zeigen können, e
 ### 8. Melden, Moderation und Widerspruch
 
 - Du kannst Personen und Inhalte melden. Wir sagen dir, wie wir entschieden haben.
+- Auch wer kein Konto hat, kann uns rechtswidrige Inhalte melden: per E-Mail an info@tramimi.de. Wie das geht, steht in der Hilfe auf tramimi.de.
 - Verstößt etwas gegen Gesetze oder diese Regeln, können wir Inhalte entfernen, dich verwarnen oder dein Konto sperren. Bei schweren Verstößen auch sofort.
 - Wir sagen dir immer den Grund. Du findest ihn in der App unter „Entscheidungen zu deinem Konto“.
 - Du kannst dort einmal widersprechen. Über den Widerspruch entscheidet eine andere Person aus unserem Team.
