@@ -5,7 +5,7 @@ export const modules = [
   { path: '/app/', label: 'Die App' },
   { path: '/vereine/', label: 'Vereine und Firmen' },
   { path: '/sicherheit/', label: 'Sicherheit' },
-  { path: '/plus/', label: 'Tramimi Plus' },
+  { path: '/plus/', label: 'Level und Founder' },
 ];
 
 export const service = [

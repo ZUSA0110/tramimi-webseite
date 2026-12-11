@@ -4,7 +4,7 @@ Tramimi wird angeboten von Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel (im Folge
 
 ### 2. Worum es geht
 
-Tramimi hilft dir, Leute für Sport zu finden, Gruppen und Events zu entdecken, dich mit anderen zu messen und dich zu zeigen. Tramimi ist keine Dating-App. Die Grundfunktionen sind kostenlos. Für Plus und Firmenpakete gelten zusätzlich eigene Bedingungen.
+Tramimi hilft dir, Leute für Sport zu finden, Gruppen und Events zu entdecken, dich mit anderen zu messen und dich zu zeigen. Tramimi ist keine Dating-App. Die App ist kostenlos. Für Founder und Firmenpakete gelten zusätzlich eigene Bedingungen.
 
 ### 3. Wer mitmachen darf
 

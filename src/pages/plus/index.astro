@@ -3,48 +3,57 @@ import Base from '../../layouts/Base.astro';
 import Seitenkopf from '../../components/Seitenkopf.astro';
 import Phone from '../../components/Phone.astro';
 import Laden from '../../components/Laden.astro';
-// Werte wie in der App (Texte plus.compare), Stand 9.12.
+// Werte wie in der App: Grenzen in private.level_limit_at und LIMITS, Freigaben in private.perk_at und PERKS (P-265, Stand 11.12.)
 ---
 
-<Base title="Tramimi Plus" description="Mehr Tramimi für alle, die viel vorhaben. Kostenlos kannst du alles, mit Plus mehr davon.">
-  <Seitenkopf titel="Tramimi Plus" satz="Mehr Tramimi. Für alle, die viel vorhaben." unter="Kostenlos kannst du alles. Mit Plus kannst du mehr davon und hast es bequemer." />
+<Base title="Level und Founder" description="Bei Tramimi ist alles kostenlos. Wer mitmacht, steigt im Level und kann mehr. Founder unterstützen uns, ohne Extras.">
+  <Seitenkopf titel="Level und Founder" satz="Alles kostenlos. Mitmachen bringt mehr." unter="Bei Tramimi zahlst du nichts. Wer mitmacht, steigt im Level und kann dann mehr. Wer uns unterstützen will, wird Founder." />
 
   <section class="block">
     <div class="wrap raster">
       <div class="reveal">
+        <h2>Für alle, ab dem ersten Tag</h2>
+        <ul class="liste">
+          <li>Nach Uhrzeit filtern und in mehreren Stadtteilen auf einmal suchen</li>
+          <li>Treffen im Handy-Kalender</li>
+          <li>Ausführliche Bilanz deiner Matches mit Erinnerung an die Revanche</li>
+          <li>Eigene Regeln als Vorlage für das nächste Match</li>
+          <li>Dein Jahresrückblick, komplett</li>
+        </ul>
+
+        <h2 class="abstand">Mehr mit jedem Level</h2>
+        <p class="grau">Punkte gibt es nur für Echtes: ein Treffen, das stattfand, ein bestätigtes Match, eine neue Person in deiner Gruppe. So steigt niemand durch Spam auf.</p>
         <table class="vergleich">
-          <thead><tr><th></th><th>Kostenlos</th><th class="plus">Plus</th></tr></thead>
+          <thead><tr><th></th><th>Level 1–2</th><th>Level 3–4</th><th>Level 5–6</th><th class="plus">ab 7</th></tr></thead>
           <tbody>
-        <tr class="gruppe"><th colspan="3">Leute finden</th></tr>
-        <tr><td>Vorschläge am Tag</td><td>3</td><td class="plus">10</td></tr>
-        <tr><td>Nach Uhrzeit filtern<span>Und mehrere Stadtteile auf einmal</span></td><td>–</td><td class="plus">✓</td></tr>
-        <tr><td>Andere Stadt ansehen<span>Vor einem Umzug oder Urlaub</span></td><td>–</td><td class="plus">✓</td></tr>
-        <tr><td>Leute und Gruppen merken</td><td>10</td><td class="plus">Ohne Grenze</td></tr>
-        <tr class="gruppe"><th colspan="3">Dabei bleiben</th></tr>
-        <tr><td>Gruppen, Termine und Matches<span>Dazu Gesuche und Umfragen</span></td><td>Nach Level</td><td class="plus">Doppelt</td></tr>
-        <tr><td>Werkzeuge zum Organisieren<span>Warteliste, Erinnerung, wer wie oft kommt</span></td><td>–</td><td class="plus">✓</td></tr>
-        <tr><td>Treffen im Handy-Kalender</td><td>–</td><td class="plus">✓</td></tr>
-        <tr class="gruppe"><th colspan="3">Dich messen</th></tr>
-        <tr><td>Ausführliche Bilanz<span>Verlauf und Kopf an Kopf</span></td><td>–</td><td class="plus">✓</td></tr>
-        <tr><td>Regeln als Vorlage<span>Mit Erinnerung an die Revanche</span></td><td>–</td><td class="plus">✓</td></tr>
-        <tr class="gruppe"><th colspan="3">Dich zeigen</th></tr>
-        <tr><td>Abzeichen im Profil</td><td>–</td><td class="plus">✓</td></tr>
-        <tr><td>Angepinnte Beiträge</td><td>1</td><td class="plus">3</td></tr>
-        <tr><td>Profilaufrufe<span>Wie oft, aber nie von wem</span></td><td>–</td><td class="plus">✓</td></tr>
-        <tr><td>Jahresrückblick</td><td>Kurz</td><td class="plus">Komplett</td></tr>
+        <tr class="gruppe"><th colspan="5">Leute finden</th></tr>
+        <tr><td>Vorschläge am Tag</td><td>3</td><td>5</td><td>7</td><td class="plus">10</td></tr>
+        <tr><td>Leute und Gruppen merken</td><td>10</td><td>25</td><td>50</td><td class="plus">100</td></tr>
+        <tr class="gruppe"><th colspan="5">Dabei bleiben</th></tr>
+        <tr><td>Eigene Gruppen</td><td>3</td><td>6</td><td>12</td><td class="plus">24</td></tr>
+        <tr><td>Leute pro Gruppe</td><td>45</td><td>75</td><td>150</td><td class="plus">300</td></tr>
+        <tr><td>Offene Gesuche</td><td>3</td><td>6</td><td>9</td><td class="plus">15</td></tr>
+        <tr><td>Einladungen am Tag</td><td>10</td><td>25</td><td>40</td><td class="plus">60</td></tr>
+        <tr><td>Werkzeuge zum Organisieren<span>Warteliste, Erinnerung, wer wie oft kommt</span></td><td>–</td><td>✓</td><td>✓</td><td class="plus">✓</td></tr>
+        <tr class="gruppe"><th colspan="5">Dich messen</th></tr>
+        <tr><td>Offene Matches</td><td>3</td><td>6</td><td>9</td><td class="plus">15</td></tr>
+        <tr class="gruppe"><th colspan="5">Dich zeigen</th></tr>
+        <tr><td>Angepinnte Beiträge</td><td>1</td><td>2</td><td>3</td><td class="plus">3</td></tr>
           </tbody>
         </table>
+        <p class="grau klein-grau">Mitmachen, beitreten und schreiben geht immer, egal auf welchem Level. Ab Level 7 kannst du dich fürs Moderationsteam bewerben.</p>
       </div>
-      <div class="reveal haftend"><Phone bild="/app/plus.webp" alt="Tramimi Plus in der App" /></div>
+      <div class="reveal haftend"><Phone bild="/app/level.webp" alt="Die Level-Seite in der App" /></div>
     </div>
   </section>
 
   <section class="block dunkel">
     <div class="wrap preise">
       <div class="reveal">
-        <h2>Wann kommt Plus?</h2>
-        <p class="hell">Kurz nach dem Start der App. Bis dahin nutzt du alles kostenlos, was Tramimi kann.</p>
-        <p class="klein">Plus gibt es dann nur in der App und erst ab 18.</p>
+        <p class="klein-titel">Tramimi Founder</p>
+        <h2>Unterstütze Tramimi.</h2>
+        <p class="hell">Du bekommst keine Extras, nur unseren Dank und das Founder-Abzeichen. Alles in der App kannst du ohne Founder nutzen.</p>
+        <p class="klein">Founder werden geht, sobald Tramimi im App Store und bei Google Play ist. Founder gibt es ab 18.</p>
       </div>
     </div>
   </section>
@@ -52,6 +61,22 @@ import Laden from '../../components/Laden.astro';
 </Base>
 
 <style>
+  .liste {
+    margin: 16px 0 0;
+    padding-left: 1.2em;
+    line-height: 1.7;
+  }
+  .abstand {
+    margin-top: 56px;
+  }
+  .grau {
+    color: var(--grau-text);
+    margin-bottom: 20px;
+  }
+  .klein-grau {
+    font-size: 0.9rem;
+    margin-top: 16px;
+  }
   .block {
     padding: clamp(80px, 12vw, 140px) 0;
   }
