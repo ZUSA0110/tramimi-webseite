@@ -22,6 +22,10 @@ Niemand. Andere sehen nur deine Stadt und eine ungefähre Entfernung. Deinen gen
 
 Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein.
 
+## Wie lade ich Freunde zu einem Match ein?
+
+Öffne dein Match und tippe auf „Freund einladen“. Deine Freunde bekommen die Einladung im Chat. Dort sagen sie zu oder ab. Wer zusagt, landet direkt im Match und sucht sich Team A oder B aus. Einladen kannst du, sobald du selbst mitspielst.
+
 ## Wie melde ich jemanden?
 
 Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.
