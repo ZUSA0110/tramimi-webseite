@@ -24,7 +24,7 @@
 | Punkte und Level | Punkte-Ereignisse | Level und Grenzen in der App | Vertrag |
 | Mitteilungen | Mitteilungen in der App, Gerätekennung für Push-Mitteilungen, deine Einstellungen | Dich über Neues informieren. Push nur, wenn du es auf dem Handy erlaubst. | Vertrag |
 | Vorschläge | welche Vorschläge dir gezeigt wurden und welche du weggeklickt hast | Abwechslung bei „Heute für dich“ | Vertrag |
-| Profilaufrufe | wie oft dein Profil angesehen wurde | Zahl für Plus-Mitglieder. Es wird nur die Anzahl gezeigt, nie wer geschaut hat. | Vertrag |
+| Profilaufrufe | wie oft dein Profil angesehen wurde | Du siehst nur die Anzahl, nie wer geschaut hat. Gezählt wird höchstens einmal am Tag pro Person. | Vertrag |
 | Organisationen | Angaben der Seite, Verwalter, Übernahme-Anfragen, Anmeldungen zum Probetraining, Aufrufzahlen | Vereine und Firmen in der App. Organisationen sehen nur Summen, nie einzelne Personen. | Vertrag, für öffentliche Einträge berechtigtes Interesse |
 | Melden und Moderation | Meldungen, Entscheidungen mit Begründung, Widersprüche, Protokoll des Teams | Sicherheit, Pflichten aus dem Digital Services Act | Rechtliche Pflicht und berechtigtes Interesse (Art. 6 Abs. 1 c und f) |
 | Blockieren | wen du blockiert hast | Schutz vor Kontakt | Vertrag |
