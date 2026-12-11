@@ -271,6 +271,9 @@ img {
 }
 
 /* Rechtstexte: lange Wörter umbrechen, Tabellen auf dem Handy seitlich wischen */
+.recht p {
+  white-space: pre-line;
+}
 .recht {
   overflow-wrap: break-word;
   -webkit-hyphens: auto;
