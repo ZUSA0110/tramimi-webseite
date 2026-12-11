@@ -24,7 +24,7 @@ Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein G
 
 ## Wie lade ich Freunde zu einem Match ein?
 
-Öffne dein Match und tippe auf „Freund einladen“. Einladen kannst du Freunde und Leute, mit denen du schon gespielt oder trainiert hast. Sie bekommen die Einladung im Chat. Dort sagen sie zu oder ab. Wer zusagt, landet direkt im Match und sucht sich Team A oder B aus. Einladen kannst du, sobald du selbst mitspielst.
+Öffne dein Match und tippe auf „Freund einladen“. Einladen kannst du Freunde und Leute, mit denen du schon trainiert hast. Sie bekommen die Einladung im Chat. Dort sagen sie zu oder ab. Wer zusagt, landet direkt im Match und sucht sich Team A oder B aus. Einladen kannst du, sobald du selbst mitspielst.
 
 ## Wie melde ich jemanden?
 
