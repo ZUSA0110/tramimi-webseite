@@ -1,0 +1,66 @@
+<!-- Fragen und Antworten für tramimi.de/hilfe UND für „Hilfe und Kontakt“ in der App (P-268, P-269).
+     Jede Frage beginnt mit „## “. {#name} gibt einen Sprung-Anker. {nur-web} oder {nur-app} zeigt die Frage nur an einer Stelle.
+     Nach jeder Änderung in der App: node scripts/sync-rechtstexte.cjs -->
+
+## Was kostet Tramimi?
+
+Nichts. Alles ist kostenlos. Wer mitmacht, steigt im Level und kann mehr. Wer uns unterstützen will, kann später Founder werden, ohne Extras, nur mit unserem Dank und einem Abzeichen.
+
+## Ab wann darf ich mitmachen?
+
+Ab 16 Jahren. 16- und 17-Jährige sind komplett von Erwachsenen getrennt. Sie sehen sich nicht und können sich nicht schreiben.
+
+## Ist Tramimi eine Dating-App?
+
+Nein. Bei Tramimi geht es um Sport und gute Leute.
+
+## Wer sieht meinen Wohnort?
+
+Niemand. Andere sehen nur deine Stadt und eine ungefähre Entfernung. Deinen genauen Standort per GPS siehst nur du.
+
+## Warum fragt Tramimi nach meinem Standort?
+
+Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein.
+
+## Wie melde ich jemanden?
+
+Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.
+
+## Ich habe kein Konto. Wie melde ich etwas? {#melden-ohne-konto} {nur-web}
+
+Du hast zum Beispiel ein Bildschirmfoto aus Tramimi gesehen, das dich betrifft, oder dein Kind wird in der App bedrängt? Nutz unser [Kontaktformular](../kontakt/?thema=report) mit dem Thema „Inhalt melden“ oder schreib an [info@tramimi.de](mailto:info@tramimi.de?subject=Meldung). Damit wir schnell helfen können, schreib bitte dazu:
+
+- Wo ist der Inhalt? Zum Beispiel der Name des Profils oder der Gruppe, gern mit Bildschirmfoto.
+- Warum ist er nicht in Ordnung oder rechtswidrig?
+- Deinen Namen und deine E-Mail-Adresse, damit wir dir antworten können.
+- Dass deine Angaben nach bestem Wissen stimmen.
+
+Wir bestätigen dir den Eingang, schauen uns alles an und sagen dir, wie wir entschieden haben und warum. Geht es um eine Gefahr für Leib und Leben, ruf bitte sofort die 110.
+
+## Wie blockiere ich jemanden?
+
+Auf dem Profil oder im Chat auf Blockieren tippen. Die Person sieht dich danach nirgends mehr und kann dir nicht schreiben.
+
+## Was ist der Girls Mode?
+
+Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren. Bei der Partnersuche siehst du nur Frauen.
+
+## Was passiert, wenn das Team etwas gegen mich entscheidet?
+
+Unter Zahnrad, Konto, Entscheidungen zu deinem Konto siehst du jede Entscheidung mit Grund. Dort kannst du auch widersprechen. Über deinen Widerspruch entscheidet eine andere Person aus dem Team.
+
+## Wie lade ich meine Daten herunter?
+
+In der App unter Zahnrad, Konto, Meine Daten herunterladen. Darin steht alles, was wir über dich gespeichert haben.
+
+## Wie lösche ich mein Konto?
+
+In der App unter Zahnrad, Konto, Konto löschen. Ohne App geht es auch, siehe [Konto löschen](../konto-loeschen/).
+
+## Wie kommt mein Verein in die App?
+
+Viele Vereine sind schon als öffentlicher Eintrag drin. Dort auf Seite übernehmen tippen. Sonst einfach geschäftlich registrieren und die Seite neu anlegen.
+
+## Wo gibt es die App? {nur-web}
+
+Bald im App Store und bei Google Play. Gerade testen wir sie mit einer kleinen Gruppe.

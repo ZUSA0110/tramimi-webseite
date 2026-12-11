@@ -1,10 +1,69 @@
 ---
 import Textseite from '../../layouts/Textseite.astro';
 import { href } from '../../lib/nav';
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
 ---
 
 <Textseite title="Kontakt" description="So erreichst du das Team von Tramimi.">
-  <p>Schreib uns einfach eine E-Mail an <a href="mailto:info@tramimi.de">info@tramimi.de</a>. Wir antworten so schnell wir können, meistens innerhalb von zwei Tagen.</p>
+  <p>
+    Schreib uns über das Formular oder per E-Mail an <a href="mailto:info@tramimi.de">info@tramimi.de</a>. Wir antworten so schnell wir können, meistens
+    innerhalb von zwei Tagen.
+  </p>
+
+  <form id="kontakt" class="formular" novalidate data-url={SUPABASE_URL} data-key={SUPABASE_ANON_KEY}>
+    <label>
+      <span>Worum geht es?</span>
+      <select name="topic" required>
+        <option value="question">Frage zur App</option>
+        <option value="bug">Fehler gefunden</option>
+        <option value="org">Verein oder Firma</option>
+        <option value="report">Inhalt melden</option>
+        <option value="privacy">Datenschutz</option>
+        <option value="other">Sonstiges</option>
+      </select>
+    </label>
+    <label>
+      <span>Dein Name</span>
+      <input name="name" type="text" autocomplete="name" maxlength="80" required />
+    </label>
+    <label>
+      <span>Deine E-Mail-Adresse</span>
+      <input name="email" type="email" autocomplete="email" maxlength="200" required />
+      <small>Nur damit wir dir antworten können.</small>
+    </label>
+    <div class="nur-melden" hidden>
+      <label>
+        <span>Wo steht der Inhalt?</span>
+        <input name="link" type="text" maxlength="500" placeholder="Link oder Name" />
+        <small>Am besten der Link. Sonst der Name des Profils, der Gruppe oder des Vereins.</small>
+      </label>
+    </div>
+    <label>
+      <span>Deine Nachricht</span>
+      <textarea name="message" rows="6" maxlength="4000" required></textarea>
+      <small class="nur-melden" hidden>Schreib kurz, warum der Inhalt aus deiner Sicht gegen das Gesetz oder unsere Regeln verstößt.</small>
+    </label>
+    <label class="haken nur-melden" hidden>
+      <input name="faith" type="checkbox" />
+      <span>Ich bin überzeugt, dass meine Angaben richtig und vollständig sind.</span>
+    </label>
+    <!-- Für Menschen unsichtbar. Wer es ausfüllt, ist ein Roboter. -->
+    <div class="honig" aria-hidden="true">
+      <label>Webseite <input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+    </div>
+    <p class="klein">
+      Wir speichern deine Nachricht auf unserem Server in Frankfurt, um dir zu antworten. Mehr dazu in der{' '}
+      <a href={href('/datenschutz/#11-diese-webseite')}>Datenschutzerklärung</a>.
+    </p>
+    <p class="fehler" role="alert" hidden></p>
+    <button type="submit" class="knopf">Nachricht senden</button>
+  </form>
+
+  <div id="danke" class="hinweis" role="status" hidden>
+    <strong>Danke für deine Nachricht!</strong> Wir melden uns per E-Mail bei dir, meistens innerhalb von zwei Tagen.
+  </div>
+
+  <h2>Hierfür kannst du uns schreiben</h2>
   <ul>
     <li>Fragen zur App oder ein Fehler gefunden</li>
     <li>Verein oder Firma, die mitmachen will</li>
@@ -12,5 +71,167 @@ import { href } from '../../lib/nav';
     <li>Inhalte melden, auch ohne Konto (<a href={href('/hilfe/#melden-ohne-konto')}>so geht’s</a>)</li>
     <li>Hinweise für Behörden nach dem Gesetz über digitale Dienste</li>
   </ul>
-  <p class="hinweis">Ein Kontaktformular direkt auf dieser Seite kommt bald.</p>
 </Textseite>
+
+<script>
+  const form = document.getElementById('kontakt') as HTMLFormElement | null;
+  const danke = document.getElementById('danke');
+  if (form && danke) {
+    const fehler = form.querySelector('.fehler') as HTMLElement;
+    const knopf = form.querySelector('button[type="submit"]') as HTMLButtonElement;
+    const thema = form.elements.namedItem('topic') as HTMLSelectElement;
+    const melden = Array.from(form.querySelectorAll<HTMLElement>('.nur-melden'));
+
+    const zeigeMelden = () => melden.forEach((el) => (el.hidden = thema.value !== 'report'));
+    const aus = new URLSearchParams(location.search).get('thema');
+    if (aus && Array.from(thema.options).some((o) => o.value === aus)) thema.value = aus;
+    zeigeMelden();
+    thema.addEventListener('change', zeigeMelden);
+
+    const zeigeFehler = (text: string) => {
+      fehler.textContent = text;
+      fehler.hidden = false;
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      fehler.hidden = true;
+      const f = new FormData(form);
+      const wert = (k: string) => String(f.get(k) ?? '').trim();
+      const name = wert('name');
+      const email = wert('email');
+      let message = wert('message');
+      if (!name) return zeigeFehler('Bitte gib deinen Namen an.');
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return zeigeFehler('Bitte gib eine gültige E-Mail-Adresse an.');
+      if (message.length < 10) return zeigeFehler('Schreib bitte ein paar Worte mehr.');
+      if (thema.value === 'report') {
+        if (!wert('link')) return zeigeFehler('Sag uns bitte, wo der Inhalt steht.');
+        if (!f.get('faith')) return zeigeFehler('Bitte bestätige, dass deine Angaben richtig sind.');
+        message += '\n\n[Bestätigt: Angaben nach bestem Wissen richtig und vollständig]';
+      }
+
+      knopf.disabled = true;
+      knopf.textContent = 'Wird gesendet …';
+      try {
+        const res = await fetch(`${form.dataset.url}/rest/v1/rpc/send_contact_message`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            apikey: form.dataset.key ?? '',
+            Authorization: `Bearer ${form.dataset.key ?? ''}`,
+          },
+          body: JSON.stringify({
+            p_name: name,
+            p_email: email,
+            p_topic: thema.value,
+            p_message: message,
+            p_link: thema.value === 'report' ? wert('link') : null,
+            p_website: wert('website'),
+          }),
+        });
+        if (!res.ok) {
+          const body = await res.json().catch(() => null);
+          const text = body && typeof body.message === 'string' ? body.message : '';
+          throw new Error(text || 'Das hat leider nicht geklappt');
+        }
+        form.hidden = true;
+        danke.hidden = false;
+        danke.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } catch (err) {
+        const roh = err instanceof Error ? err.message : '';
+        const text = roh && !/fetch|network/i.test(roh) ? roh.replace(/\.$/, '') : 'Das hat leider nicht geklappt';
+        zeigeFehler(`${text}. Du kannst uns auch direkt an info@tramimi.de schreiben.`);
+        knopf.disabled = false;
+        knopf.textContent = 'Nachricht senden';
+      }
+    });
+  }
+</script>
+
+<style>
+  .formular {
+    display: grid;
+    gap: 18px;
+    background: var(--weiss);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin: 28px 0 8px;
+  }
+  .formular label {
+    display: grid;
+    gap: 6px;
+  }
+  .formular label > span {
+    font-weight: 600;
+    color: var(--text);
+  }
+  .formular input[type='text'],
+  .formular input[type='email'],
+  .formular select,
+  .formular textarea {
+    width: 100%;
+    font: inherit;
+    color: var(--text);
+    background: var(--grau-hell);
+    border: 1px solid var(--linie);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .formular textarea {
+    resize: vertical;
+  }
+  .formular input:focus,
+  .formular select:focus,
+  .formular textarea:focus {
+    outline: 2px solid var(--salbei);
+    outline-offset: 1px;
+  }
+  .formular small,
+  .formular .klein {
+    color: var(--grau-text);
+    font-size: 0.88rem;
+    margin: 0;
+  }
+  .formular .haken {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+  }
+  .formular .haken input {
+    margin-top: 6px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--salbei);
+  }
+  .formular .haken > span {
+    font-weight: 400;
+    color: var(--grau-text);
+  }
+  .formular [hidden] {
+    display: none !important;
+  }
+  .formular .knopf {
+    border: 0;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    justify-self: start;
+  }
+  .formular .knopf:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  .fehler {
+    color: #a3402a;
+    margin: 0;
+  }
+  .honig {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  #danke {
+    margin: 28px 0 8px;
+  }
+</style>
