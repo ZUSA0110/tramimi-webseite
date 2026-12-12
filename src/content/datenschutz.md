@@ -55,6 +55,7 @@ Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den E
 | Supabase Inc. | Datenbank, Anmeldung, Bilder, Chat in Echtzeit | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
 | Expo (650 Industries, Inc.) | App-Updates und Versand von Push-Mitteilungen | USA |
 | Sentry (Functional Software, Inc.) | Absturzberichte der App | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
+| Brevo GmbH (Berlin) | Versand der E-Mails zur Anmeldung, zum Bestätigen deiner Adresse und zum Zurücksetzen des Passworts | Server in Frankreich und Belgien |
 | Apple und Google | Zustellung von Push-Mitteilungen auf dein Handy | USA und weltweit |
 
 Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. Wenn Daten dabei in Länder außerhalb der EU gehen, gilt:
