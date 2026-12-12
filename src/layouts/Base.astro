@@ -6,7 +6,7 @@ interface Props {
   title?: string;
   description?: string;
 }
-const { title, description = 'Mit Sport anfangen, auch wenn du niemanden kennst. Tramimi bringt dich mit Leuten, Gruppen und Vereinen in deiner Nähe zusammen.' } =
+const { title, description = 'Finde deine Leute, deine Gruppe und deinen Sport. Tramimi bringt dich mit Leuten, Gruppen und Vereinen in deiner Nähe zusammen.' } =
   Astro.props;
 const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Leuten';
 ---
@@ -81,7 +81,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
             <img src={href('/symbol.svg')} alt="" width="34" height="30" />
             <img src={href('/logo-hell.svg')} alt="tramimi" width="112" height="33" />
           </div>
-          <p class="fuss-satz">Mit Sport anfangen, auch wenn du niemanden kennst.</p>
+          <p class="fuss-satz">Finde deine Leute, deine Gruppe und deinen Sport.</p>
           <div class="stores">
             <span class="store">Bald im App Store</span>
             <span class="store">Bald bei Google Play</span>
