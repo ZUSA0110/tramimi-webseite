@@ -30,6 +30,7 @@
 | Organisationen | Angaben der Seite, Verwalter, Übernahme-Anfragen, Anmeldungen zum Probetraining, Aufrufzahlen | Vereine und Firmen in der App. Organisationen sehen nur Summen, nie einzelne Personen. | Vertrag, für öffentliche Einträge berechtigtes Interesse |
 | Melden und Moderation | Meldungen, Entscheidungen mit Begründung, Widersprüche, Protokoll des Teams | Sicherheit, Pflichten aus dem Digital Services Act | Rechtliche Pflicht und berechtigtes Interesse (Art. 6 Abs. 1 c und f) |
 | Blockieren | wen du blockiert hast | Schutz vor Kontakt | Vertrag |
+| Absturzberichte | Fehlermeldung, Stelle im Programm, Gerätetyp, Betriebssystem und App-Version. Ohne Namen, E-Mail-Adresse oder Nutzerkennung und ohne Bildschirmfotos. | Fehler in der App finden und beheben | Berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 f) |
 | Datenexport | alle deine Daten als Datei, auf deinen Wunsch | dein Recht auf Auskunft und Mitnahme | Rechtliche Pflicht |
 
 Öffentliche Einträge von Vereinen und Firmen haben wir aus öffentlich zugänglichen Quellen übernommen, zum Beispiel von deren Webseiten. Wir übernehmen dabei keine Namen von Ansprechpersonen, keine privaten Kontaktdaten und keine Fotos. Organisationen können ihren Eintrag übernehmen oder entfernen lassen.
@@ -53,12 +54,14 @@ Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den E
 |---|---|---|
 | Supabase Inc. | Datenbank, Anmeldung, Bilder, Chat in Echtzeit | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
 | Expo (650 Industries, Inc.) | App-Updates und Versand von Push-Mitteilungen | USA |
+| Sentry (Functional Software, Inc.) | Absturzberichte der App | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
 | Apple und Google | Zustellung von Push-Mitteilungen auf dein Handy | USA und weltweit |
 
 Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. Wenn Daten dabei in Länder außerhalb der EU gehen, gilt:
 
 - **Supabase:** Die Daten liegen in Frankfurt am Main. Für Support und Betrieb können Supabase Pte. Ltd. (Singapur) und Supabase, Inc. (USA) darauf zugreifen. Grundlage sind die Standardvertragsklauseln der EU-Kommission, die Teil des Vertrags zur Auftragsverarbeitung von Supabase sind.
 - **Expo (650 Industries, Inc.):** Expo ist nach dem EU-US Data Privacy Framework zertifiziert. Darauf stützen wir die Übermittlung in die USA.
+- **Sentry (Functional Software, Inc.):** Die Absturzberichte liegen in Frankfurt am Main. Sentry ist nach dem EU-US Data Privacy Framework zertifiziert. Zusätzlich gelten die Standardvertragsklauseln der EU-Kommission aus dem Vertrag zur Auftragsverarbeitung von Sentry.
 - **Apple und Google:** Push-Mitteilungen werden über die Dienste deines Handys zugestellt (Apple Push Notification Service, Firebase Cloud Messaging). Dafür gelten zusätzlich die Datenschutzbestimmungen von Apple und Google, denen du bei der Einrichtung deines Handys zugestimmt hast.
 
 Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
@@ -74,6 +77,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 
 - **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
+- **Absturzberichte** bewahrt Sentry in unserem Tarif 30 Tage auf.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
 - **Nachrichten aus dem Kontaktformular** löschen wir 6 Monate nach der Antwort, spätestens nach 12 Monaten.
 - **Sicherungskopien** werden nach 7 Tagen überschrieben.
