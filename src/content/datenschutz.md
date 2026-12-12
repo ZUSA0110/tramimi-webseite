@@ -55,7 +55,7 @@ Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den E
 | Supabase Inc. | Datenbank, Anmeldung, Bilder, Chat in Echtzeit | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
 | Expo (650 Industries, Inc.) | App-Updates und Versand von Push-Mitteilungen | USA |
 | Sentry (Functional Software, Inc.) | Absturzberichte der App | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
-| Brevo GmbH (Berlin) | Versand der E-Mails zur Anmeldung, zum Bestätigen deiner Adresse und zum Zurücksetzen des Passworts | Server in Frankreich und Belgien |
+| Brevo GmbH (Berlin) | Versand der E-Mails zur Anmeldung, zum Bestätigen deiner Adresse und zum Zurücksetzen des Passworts. Links in diesen Mails laufen kurz über einen Server von Brevo. Brevo zählt dabei nur anonym, ob ein Link geöffnet wurde, ohne Bezug zu dir. | Server in Frankreich und Belgien |
 | Apple und Google | Zustellung von Push-Mitteilungen auf dein Handy | USA und weltweit |
 
 Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. Wenn Daten dabei in Länder außerhalb der EU gehen, gilt:
@@ -79,6 +79,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 - **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
 - **Absturzberichte** bewahrt Sentry in unserem Tarif 30 Tage auf.
+- **Versandprotokolle der E-Mails** (an wen und wann eine Mail ging) löscht Brevo nach 1 Monat. Den Inhalt der Mails speichert Brevo nicht.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
 - **Nachrichten aus dem Kontaktformular** löschen wir 6 Monate nach der Antwort, spätestens nach 12 Monaten.
 - **Sicherungskopien** werden nach 7 Tagen überschrieben.
