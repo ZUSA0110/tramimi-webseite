@@ -53,6 +53,14 @@ Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträ
 
 Unter Zahnrad, Konto, Entscheidungen zu deinem Konto siehst du jede Entscheidung mit Grund. Dort kannst du auch widersprechen. Über deinen Widerspruch entscheidet eine andere Person aus dem Team.
 
+## Ich habe mein Passwort vergessen. Was nun?
+
+Tipp bei der Anmeldung auf Passwort vergessen und gib deine Mail-Adresse ein. Wir schicken dir einen Code mit 6 Ziffern. Gib ihn in der App ein und such dir ein neues Passwort aus. Keine Mail da? Schau auch im Spam-Ordner nach.
+
+## Wie ändere ich mein Passwort oder meine Mail-Adresse?
+
+In der App unter Zahnrad, Konto. Beim Passwort fragen wir zur Sicherheit manchmal nach einem Code aus deinem Postfach. Bei einer neuen Mail-Adresse schicken wir je einen Code an deine bisherige und an deine neue Adresse. Erst mit beiden Codes gilt die neue Adresse.
+
 ## Wie lade ich meine Daten herunter?
 
 In der App unter Zahnrad, Konto, Meine Daten herunterladen. Darin steht alles, was wir über dich gespeichert haben.
