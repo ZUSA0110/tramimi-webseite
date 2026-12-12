@@ -55,7 +55,7 @@ Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den E
 | Supabase Inc. | Datenbank, Anmeldung, Bilder, Chat in Echtzeit | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
 | Expo (650 Industries, Inc.) | App-Updates und Versand von Push-Mitteilungen | USA |
 | Sentry (Functional Software, Inc.) | Absturzberichte der App | Server in Frankfurt am Main. Das Unternehmen sitzt in den USA. |
-| Brevo GmbH (Berlin) | Versand der E-Mails zur Anmeldung, zum Bestätigen deiner Adresse und zum Zurücksetzen des Passworts. Die Mails enthalten einen Code und keine Links. Brevo zählt nur anonym, ob Mails geöffnet werden, ohne Bezug zu dir. Das Logo in den Mails lädt deine Mail-App beim Öffnen von unserer Webseite (siehe Hosting). | Server in Frankreich und Belgien |
+| Brevo GmbH (Berlin) | Versand der E-Mails zur Anmeldung, zum Bestätigen deiner Adresse und zum Zurücksetzen des Passworts. Die Mails enthalten einen Code und keine Links. Brevo zählt nur anonym, ob Mails geöffnet werden, ohne Bezug zu dir. | Server in Frankreich und Belgien |
 | Apple und Google | Zustellung von Push-Mitteilungen auf dein Handy | USA und weltweit |
 
 Mit unseren Dienstleistern schließen wir Verträge zur Auftragsverarbeitung. Wenn Daten dabei in Länder außerhalb der EU gehen, gilt:
@@ -114,7 +114,7 @@ Wenn sich die App ändert, passen wir diese Erklärung an. Bei wichtigen Änderu
 
 ### 11. Diese Webseite
 
-- **Hosting:** Die Webseite liegt bei GitHub Pages (GitHub, Inc., USA). Von dort kommt auch das Logo in unseren E-Mails. Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Webseite (Art. 6 Abs. 1 f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert und nutzt zusätzlich die Standardvertragsklauseln der EU-Kommission.
+- **Hosting:** Die Webseite liegt bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Webseite (Art. 6 Abs. 1 f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert und nutzt zusätzlich die Standardvertragsklauseln der EU-Kommission.
 - **Keine Cookies, keine Tracker:** Wir setzen keine Cookies und keine Analyse- oder Werbedienste ein. Schriften und Bilder liegen auf unserer eigenen Seite, es werden keine fremden Dienste geladen. Nur wenn du das Kontaktformular abschickst, geht deine Nachricht direkt an unseren Server in Frankfurt.
 - **Kontaktformular und E-Mail:** Schreibst du uns über das Kontaktformular oder an info@tramimi.de, nutzen wir deinen Namen, deine E-Mail-Adresse und deine Nachricht nur, um dir zu antworten oder deine Meldung zu prüfen. Nachrichten aus dem Formular speichern wir auf unserem Server bei Supabase in Frankfurt. Nur unser Team mit dieser Aufgabe kann sie lesen. Wir speichern dabei keine IP-Adresse. Grundlage ist unser berechtigtes Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 f DSGVO), bei Meldungen rechtswidriger Inhalte unsere Pflicht nach dem Gesetz über digitale Dienste (Art. 6 Abs. 1 c DSGVO).
 
