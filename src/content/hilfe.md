@@ -30,6 +30,10 @@ Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein G
 
 Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung „Match abgeschlossen“. Das Match steht dann unter „Zuletzt gespielt“. Dort kannst du es mit „Im Feed posten“ teilen, wenn du magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
 
+## Wann gilt eine Mitteilung als gelesen?
+
+Neue Mitteilungen sind fett und haben einen Punkt, wie ungelesene Mails. Erst wenn du eine antippst, ist sie gelesen und die Zahl an der Glocke wird kleiner. Jede Mitteilung bringt dich direkt dorthin, worum es geht. Tippst du eine Mitteilung auf dem Handy an, gilt sie auch als gelesen.
+
 ## Was zeigen die Filter bei den Neuigkeiten?
 
 Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Sportart, die du auch machst. Region zeigt Beiträge aus deinem Umkreis, den du im Profil einstellst.
