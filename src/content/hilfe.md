@@ -18,6 +18,10 @@ Nein. Bei Tramimi geht es um Sport und gute Leute.
 
 Niemand. Andere sehen nur deine Stadt und eine ungefähre Entfernung. Deinen genauen Standort per GPS siehst nur du.
 
+## Sieht jemand, ob ich gerade online bin?
+
+Nein. Es gibt keinen grünen Punkt und keine Anzeige „zuletzt online“. Die App merkt sich nur, wann du sie zuletzt offen hattest. Daraus zählen wir, wie viele Menschen gleichzeitig da sind, damit die App auch bei vielen Leuten schnell bleibt. Unser Team sieht davon nur die Zahl, nie Namen.
+
 ## Warum fragt Tramimi nach meinem Standort?
 
 Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein.

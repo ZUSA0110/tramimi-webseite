@@ -30,6 +30,7 @@
 | Organisationen | Angaben der Seite, Verwalter, Übernahme-Anfragen, Anmeldungen zum Probetraining, Aufrufzahlen | Vereine und Firmen in der App. Organisationen sehen nur Summen, nie einzelne Personen. | Vertrag, für öffentliche Einträge berechtigtes Interesse |
 | Melden und Moderation | Meldungen, Entscheidungen mit Begründung, Widersprüche, Protokoll des Teams | Sicherheit, Pflichten aus dem Digital Services Act | Rechtliche Pflicht und berechtigtes Interesse (Art. 6 Abs. 1 c und f) |
 | Blockieren | wen du blockiert hast | Schutz vor Kontakt | Vertrag |
+| Zuletzt in der App | Zeitpunkt, zu dem du die App zuletzt offen hattest. Die App meldet sich dafür höchstens alle 2,5 Minuten kurz, solange sie offen ist. | Wir zählen, wie viele Menschen gleichzeitig online sind, damit wir den Server rechtzeitig vergrößern und die App schnell bleibt. Das Team sieht nur Zahlen, nie wer online ist. | Berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 f) |
 | Absturzberichte | Fehlermeldung, Stelle im Programm, Gerätetyp, Betriebssystem und App-Version. Ohne Namen, E-Mail-Adresse oder Nutzerkennung und ohne Bildschirmfotos. | Fehler in der App finden und beheben | Berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 f) |
 | Datenexport | alle deine Daten als Datei, auf deinen Wunsch | dein Recht auf Auskunft und Mitnahme | Rechtliche Pflicht |
 
@@ -78,6 +79,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 
 - **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
+- **Zuletzt in der App:** Es gibt nur einen Eintrag je Person, der immer überschrieben wird. Warst du 35 Tage nicht in der App, löschen wir ihn.
 - **Absturzberichte** bewahrt Sentry in unserem Tarif 30 Tage auf.
 - **Versandprotokolle der E-Mails** (an wen und wann eine Mail ging) löscht Brevo nach 1 Monat. Den Inhalt der Mails speichert Brevo nicht.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
