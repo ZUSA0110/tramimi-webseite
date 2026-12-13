@@ -26,6 +26,14 @@ Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein G
 
 Öffne dein Match und tippe auf „Freund einladen“. Einladen kannst du Freunde und Leute, mit denen du schon trainiert hast. Sie bekommen die Einladung im Chat. Dort sagen sie zu oder ab. Wer zusagt, landet direkt im Match und sucht sich Team A oder B aus. Einladen kannst du, sobald du selbst mitspielst.
 
+## Landen meine Matches automatisch im Feed?
+
+Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung „Match abgeschlossen“. Das Match steht dann unter „Zuletzt gespielt“. Dort kannst du es mit „Im Feed posten“ teilen, wenn du magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
+
+## Was zeigen die Filter bei den Neuigkeiten?
+
+Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Sportart, die du auch machst. Region zeigt Beiträge aus deinem Umkreis, den du im Profil einstellst.
+
 ## Wie melde ich jemanden?
 
 Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.
