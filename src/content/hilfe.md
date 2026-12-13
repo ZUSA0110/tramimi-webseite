@@ -28,7 +28,7 @@ Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein G
 
 ## Landen meine Matches automatisch im Feed?
 
-Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung „Match abgeschlossen“. Das Match steht dann unter „Zuletzt gespielt“. Dort kannst du es mit „Im Feed posten“ teilen, wenn du magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
+Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung „Match abgeschlossen“. Das Match steht dann unter „Zuletzt gespielt“. In der Karte des Matches tippst du auf „Im Feed posten“, wenn du es teilen magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
 
 ## Wann gilt eine Mitteilung als gelesen?
 
