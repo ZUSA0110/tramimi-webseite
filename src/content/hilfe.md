@@ -46,6 +46,18 @@ Neue Mitteilungen sind fett und haben einen Punkt, wie ungelesene Mails. Erst we
 
 Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Sportart, die du auch machst. Region zeigt Beiträge aus deinem Umkreis, den du im Profil einstellst.
 
+## Wie finde ich jemanden zum Trainieren?
+
+In Entdecken auf „Suchen & Finden“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Unter „Meine“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
+
+## Wie finde ich eine Gruppe, die neue Leute sucht?
+
+In Entdecken oben auf Gruppen umschalten und „Suchen & Finden“ antippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an.
+
+## Wie findet meine Gruppe neue Leute?
+
+Öffne als Leitung deine Gruppe und schalte „Wir suchen gerade neue Leute“ ein. Dann steht eure Gruppe bei „Suchen & Finden“. Bei Gruppen mit Anfrage stellst du ein, wer Anfragen annehmen darf: nur die Leitung oder alle Mitglieder.
+
 ## Wie finde ich Leute für eine bestimmte Sportart?
 
 In Entdecken oben links auf das Filter-Symbol tippen. Bei Leute und bei Gruppen wählst du unter Sportart jeweils eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du dort nur noch diese Sportarten.
