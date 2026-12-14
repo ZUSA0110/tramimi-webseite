@@ -48,7 +48,7 @@ Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Spo
 
 ## Wie finde ich Leute für eine bestimmte Sportart?
 
-In Entdecken oben links auf das Filter-Symbol tippen. Unter Sportart wählst du eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du bei Leuten und Gruppen nur noch diese Sportarten.
+In Entdecken oben links auf das Filter-Symbol tippen. Bei Leute und bei Gruppen wählst du unter Sportart jeweils eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du dort nur noch diese Sportarten.
 
 ## Wie melde ich jemanden?
 
