@@ -82,7 +82,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 - **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
 - **Zuletzt in der App:** Es gibt nur einen Eintrag je Person, der immer überschrieben wird. Warst du 35 Tage nicht in der App, löschen wir ihn. Den Tag deiner letzten Nutzung behalten wir, solange dein Konto besteht.
-- **Begegnungen:** Schwache Verbindungen löschen wir jede Nacht, und wir behalten höchstens 100 je Person. Löschst du dein Konto, sind sie sofort weg.
+- **Begegnungen:** Die Zahl wird alle 90 Tage halb so groß. Ist sie fast ganz verblasst, etwa ein Jahr nach der letzten Begegnung, löschen wir sie. Wir behalten höchstens 100 je Person. Löschst du dein Konto, sind sie sofort weg.
 - **Absturzberichte** bewahrt Sentry in unserem Tarif 30 Tage auf.
 - **Versandprotokolle der E-Mails** (an wen und wann eine Mail ging) löscht Brevo nach 1 Monat. Den Inhalt der Mails speichert Brevo nicht.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
