@@ -25,7 +25,7 @@
 | Trainings und Matches | eingetragene Trainings mit Sportart, Dauer, Ort und sportlichen Angaben, Spiele und Ergebnisse | Deine Übersicht, Matches, Punkte und Level | Vertrag |
 | Punkte und Level | Punkte-Ereignisse | Level und Grenzen in der App | Vertrag |
 | Mitteilungen | Mitteilungen in der App, Gerätekennung für Push-Mitteilungen, deine Einstellungen | Dich über Neues informieren. Push nur, wenn du es auf dem Handy erlaubst. | Vertrag |
-| Vorschläge | welche Vorschläge dir gezeigt wurden und welche du weggeklickt hast | Abwechslung bei „Heute für dich“ | Vertrag |
+| Vorschläge | welche Personen dir oben gezeigt wurden, wie oft und welche du weggeklickt hast | Abwechslung bei „Heute für dich“, in der Partnersuche, bei Freunde-Vorschlägen und in Entdecken | Vertrag |
 | Begegnungen | eine Zahl je Person, mit der du in der App zu tun hattest, zum Beispiel gleiche kleine Gruppe, gemeinsames Spiel, Chat, Kommentar oder Like. Die Zahl sieht niemand, auch du nicht. Sie wird alle 90 Tage halb so groß. | Freunde-Vorschläge und Partnersuche sinnvoll sortieren und dabei den Server schonen | Vertrag |
 | Gemeinsame Freunde | Bei Vorschlägen und in der Partnersuche zeigen wir „Befreundet mit …“. Genannt wird nur jemand, mit dem du selbst befreundet bist. Deine Freunde können so sehen, dass du mit dieser Person befreundet bist. | Den ersten Schritt leichter machen | Vertrag |
 | Profilaufrufe | wie oft dein Profil angesehen wurde | Du siehst nur die Anzahl, nie wer geschaut hat. Gezählt wird höchstens einmal am Tag pro Person. | Vertrag |
@@ -83,6 +83,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
 - **Zuletzt in der App:** Es gibt nur einen Eintrag je Person, der immer überschrieben wird. Warst du 35 Tage nicht in der App, löschen wir ihn. Den Tag deiner letzten Nutzung behalten wir, solange dein Konto besteht.
 - **Begegnungen:** Die Zahl wird alle 90 Tage halb so groß. Ist sie fast ganz verblasst, etwa ein Jahr nach der letzten Begegnung, löschen wir sie. Wir behalten höchstens 100 je Person. Löschst du dein Konto, sind sie sofort weg.
+- **Vorschläge:** Wen wir dir gezeigt haben, löschen wir nach 30 Tagen. Löschst du dein Konto, ist es sofort weg.
 - **Absturzberichte** bewahrt Sentry in unserem Tarif 30 Tage auf.
 - **Versandprotokolle der E-Mails** (an wen und wann eine Mail ging) löscht Brevo nach 1 Monat. Den Inhalt der Mails speichert Brevo nicht.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.

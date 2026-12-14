@@ -24,7 +24,7 @@ Nein. Es gibt keinen grünen Punkt und keine Anzeige „zuletzt online“. Die A
 
 ## Warum schlägt mir Tramimi bestimmte Leute vor?
 
-Wir schauen auf Sportart, Nähe, Zeiten und Niveau. Dazu kommt, ob ihr euch in der App schon begegnet seid, zum Beispiel in einer Gruppe, bei einem Spiel oder über Likes, und ob ihr gemeinsame Freunde habt. Ohne gemeinsame Begegnung stehen die Leute in deiner Nähe vorn. Die Reihenfolge ändert sich jeden Tag ein wenig, damit du nicht immer dieselben siehst. Dann steht „Befreundet mit …“ dabei. Wer 3 Monate nicht in der App war, wird nicht mehr vorgeschlagen. Die Zahlen dahinter sieht niemand, auch du nicht.
+Wir schauen auf Sportart, Nähe, Zeiten und Niveau. Dazu kommt, ob ihr euch in der App schon begegnet seid, zum Beispiel in einer Gruppe, bei einem Spiel oder über Likes, und ob ihr gemeinsame Freunde habt. Habt ihr gemeinsame Freunde, steht „Befreundet mit …“ dabei. Ohne gemeinsame Begegnung stehen die Leute in deiner Nähe vorn. Die Reihenfolge ändert sich jeden Tag ein wenig. Hast du jemanden schon dreimal gesehen und nicht reagiert, rutscht diese Person für 2 Wochen nach hinten. So siehst du nicht immer dieselben. Öffnest du ein Profil, sagst Hallo oder schickst eine Freundschaftsanfrage, zählt es neu. Wer 3 Monate nicht in der App war, wird nicht mehr vorgeschlagen. Die Zahlen dahinter sieht niemand, auch du nicht.
 
 ## Warum fragt Tramimi nach meinem Standort?
 
