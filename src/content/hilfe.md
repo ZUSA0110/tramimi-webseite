@@ -48,7 +48,7 @@ Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Spo
 
 ## Wie finde ich jemanden zum Trainieren?
 
-In Entdecken auf „Suchen & Finden“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Unter „Meine“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
+In Entdecken unter „Suchen & Finden“ auf „Wer sucht?“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Ich suche“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
 
 ## Wie ändere ich meine Gruppe?
 
@@ -56,7 +56,7 @@ In Entdecken auf „Suchen & Finden“ tippen. Dort siehst du, wer in deiner Nä
 
 ## Wie finde ich eine Gruppe, die neue Leute sucht?
 
-In Entdecken oben auf Gruppen umschalten und „Suchen & Finden“ antippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an.
+In Entdecken oben auf Gruppen umschalten und unter „Suchen & Finden“ auf „Wer sucht Leute?“ tippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an.
 
 ## Wie findet meine Gruppe neue Leute?
 
