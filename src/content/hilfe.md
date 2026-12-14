@@ -22,6 +22,10 @@ Niemand. Andere sehen nur deine Stadt und eine ungefähre Entfernung. Deinen gen
 
 Nein. Es gibt keinen grünen Punkt und keine Anzeige „zuletzt online“. Die App merkt sich nur, wann du sie zuletzt offen hattest. Daraus zählen wir, wie viele Menschen gleichzeitig da sind, damit die App auch bei vielen Leuten schnell bleibt. Unser Team sieht davon nur die Zahl, nie Namen.
 
+## Warum schlägt mir Tramimi bestimmte Leute vor?
+
+Wir schauen auf Sportart, Nähe, Zeiten und Niveau. Dazu kommt, ob ihr euch in der App schon begegnet seid, zum Beispiel in einer kleinen Gruppe oder bei einem Spiel, und ob ihr gemeinsame Freunde habt. Dann steht „Befreundet mit …“ dabei. Wer 3 Monate nicht in der App war, wird nicht mehr vorgeschlagen. Die Zahlen dahinter sieht niemand, auch du nicht.
+
 ## Warum fragt Tramimi nach meinem Standort?
 
 Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein.

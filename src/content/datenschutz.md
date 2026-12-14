@@ -26,11 +26,13 @@
 | Punkte und Level | Punkte-Ereignisse | Level und Grenzen in der App | Vertrag |
 | Mitteilungen | Mitteilungen in der App, Gerätekennung für Push-Mitteilungen, deine Einstellungen | Dich über Neues informieren. Push nur, wenn du es auf dem Handy erlaubst. | Vertrag |
 | Vorschläge | welche Vorschläge dir gezeigt wurden und welche du weggeklickt hast | Abwechslung bei „Heute für dich“ | Vertrag |
+| Begegnungen | eine Zahl je Person, mit der du in der App zu tun hattest, zum Beispiel gleiche kleine Gruppe, gemeinsames Spiel, Chat, Kommentar oder Like. Die Zahl sieht niemand, auch du nicht. Sie wird alle 90 Tage halb so groß. | Freunde-Vorschläge und Partnersuche sinnvoll sortieren und dabei den Server schonen | Vertrag |
+| Gemeinsame Freunde | Bei Vorschlägen und in der Partnersuche zeigen wir „Befreundet mit …“. Genannt wird nur jemand, mit dem du selbst befreundet bist. Deine Freunde können so sehen, dass du mit dieser Person befreundet bist. | Den ersten Schritt leichter machen | Vertrag |
 | Profilaufrufe | wie oft dein Profil angesehen wurde | Du siehst nur die Anzahl, nie wer geschaut hat. Gezählt wird höchstens einmal am Tag pro Person. | Vertrag |
 | Organisationen | Angaben der Seite, Verwalter, Übernahme-Anfragen, Anmeldungen zum Probetraining, Aufrufzahlen | Vereine und Firmen in der App. Organisationen sehen nur Summen, nie einzelne Personen. | Vertrag, für öffentliche Einträge berechtigtes Interesse |
 | Melden und Moderation | Meldungen, Entscheidungen mit Begründung, Widersprüche, Protokoll des Teams | Sicherheit, Pflichten aus dem Digital Services Act | Rechtliche Pflicht und berechtigtes Interesse (Art. 6 Abs. 1 c und f) |
 | Blockieren | wen du blockiert hast | Schutz vor Kontakt | Vertrag |
-| Zuletzt in der App | Zeitpunkt, zu dem du die App zuletzt offen hattest. Die App meldet sich dafür höchstens alle 2,5 Minuten kurz, solange sie offen ist. | Wir zählen, wie viele Menschen gleichzeitig online sind, damit wir den Server rechtzeitig vergrößern und die App schnell bleibt. Das Team sieht nur Zahlen, nie wer online ist. | Berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 f) |
+| Zuletzt in der App | Zeitpunkt, zu dem du die App zuletzt offen hattest. Die App meldet sich dafür höchstens alle 2,5 Minuten kurz, solange sie offen ist. Zusätzlich merken wir uns nur den Tag deiner letzten Nutzung. | Wir zählen, wie viele Menschen gleichzeitig online sind, damit wir den Server rechtzeitig vergrößern und die App schnell bleibt. Das Team sieht nur Zahlen, nie wer online ist. Wer 3 Monate nicht in der App war, wird anderen nicht mehr vorgeschlagen. | Berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 f) |
 | Absturzberichte | Fehlermeldung, Stelle im Programm, Gerätetyp, Betriebssystem und App-Version. Ohne Namen, E-Mail-Adresse oder Nutzerkennung und ohne Bildschirmfotos. | Fehler in der App finden und beheben | Berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 f) |
 | Datenexport | alle deine Daten als Datei, auf deinen Wunsch | dein Recht auf Auskunft und Mitnahme | Rechtliche Pflicht |
 
@@ -73,13 +75,14 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 - Keine Werbe-Tracker, keine Analyse-Werkzeuge, keine Profile für Werbung
 - Keine Gesundheitsdaten wie Puls oder Herzfrequenz
 - Keine künstliche Intelligenz, die über dich entscheidet
-- Vorschläge machen wir nach einfachen Regeln: Sportart, Ort, Zeiten und Niveau. Das hat keine rechtliche Wirkung für dich (Art. 22 DSGVO).
+- Vorschläge machen wir nach einfachen Regeln: Sportart, Ort, Zeiten, Niveau, gemeinsame Begegnungen, gemeinsame Freunde und wann jemand zuletzt in der App war. Das hat keine rechtliche Wirkung für dich (Art. 22 DSGVO).
 
 ### 6. Wie lange wir Daten speichern
 
 - **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
-- **Zuletzt in der App:** Es gibt nur einen Eintrag je Person, der immer überschrieben wird. Warst du 35 Tage nicht in der App, löschen wir ihn.
+- **Zuletzt in der App:** Es gibt nur einen Eintrag je Person, der immer überschrieben wird. Warst du 35 Tage nicht in der App, löschen wir ihn. Den Tag deiner letzten Nutzung behalten wir, solange dein Konto besteht.
+- **Begegnungen:** Schwache Verbindungen löschen wir jede Nacht, und wir behalten höchstens 100 je Person. Löschst du dein Konto, sind sie sofort weg.
 - **Absturzberichte** bewahrt Sentry in unserem Tarif 30 Tage auf.
 - **Versandprotokolle der E-Mails** (an wen und wann eine Mail ging) löscht Brevo nach 1 Monat. Den Inhalt der Mails speichert Brevo nicht.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
