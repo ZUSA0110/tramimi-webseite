@@ -46,6 +46,10 @@ Neue Mitteilungen sind fett und haben einen Punkt, wie ungelesene Mails. Erst we
 
 Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Sportart, die du auch machst. Region zeigt Beiträge aus deinem Umkreis, den du im Profil einstellst.
 
+## Wie finde ich Leute für eine bestimmte Sportart?
+
+In Entdecken oben links auf das Filter-Symbol tippen. Unter Sportart wählst du eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du bei Leuten und Gruppen nur noch diese Sportarten.
+
 ## Wie melde ich jemanden?
 
 Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.
