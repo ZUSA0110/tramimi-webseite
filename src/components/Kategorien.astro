@@ -5,7 +5,7 @@ const karten = [
   { titel: 'Für Einsteiger', text: 'Angebote, bei denen Neue ausdrücklich willkommen sind.', bg: '#DCE7DF', ink: '#3F5E4B', icon: 'blatt' },
   { titel: 'Noch nie gemacht', text: 'Sportarten, die du noch nicht kennst. Zum Ausprobieren.', bg: '#F3DED4', ink: '#9A4A2E', icon: 'funke' },
   { titel: 'Events in der Nähe', text: 'Läufe, Turniere und offene Trainings bei dir.', bg: '#EFE5D3', ink: '#7A5B1E', icon: 'ort' },
-  { titel: 'Vereine und Firmen', text: 'Vereine und Studios mit Trainingszeiten und Probetraining.', bg: '#EADFEA', ink: '#6E3F62', icon: 'haus' },
+  { titel: 'Vereine und Firmen', text: 'Vereine und Studios mit Trainingszeiten und Probetraining.', bg: '#EFE5D3', ink: '#7A5B1E', icon: 'haus' },
   { titel: 'Heute und Wochenende', text: 'Was gleich oder in den nächsten Tagen los ist.', bg: '#F3DED4', ink: '#9A4A2E', icon: 'uhr' },
 ];
 const suche = [
@@ -95,8 +95,9 @@ const pfade: Record<string, string> = {
     transition-delay: calc(var(--i) * 70ms);
   }
   .zeile.finden {
-    background: #dce6ee;
-    --ink: #2f5c7a;
+    /* zartgrün wie in der App (P-299, kein Blau) */
+    background: #dce7df;
+    --ink: #3f5e4b;
   }
   .zeile.bieten {
     background: #4f6f5c;
