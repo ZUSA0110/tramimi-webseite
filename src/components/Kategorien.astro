@@ -1,5 +1,5 @@
 ---
-/** „Entdecken“ aus der App (P-296): oben „Suchen & Finden“ als zwei breite Zeilen, darunter die fünf Wege in den zarten Kategorie-Farben. */
+/** „Suchen“ aus der App (P-296, P-302): oben „Suchen & Finden“ als zwei breite Zeilen, darunter die fünf Wege als ruhige Karten mit dünnem orangem Rand. */
 import { href } from '../lib/nav';
 const karten = [
   { titel: 'Für Einsteiger', text: 'Angebote, bei denen Neue ausdrücklich willkommen sind.', bg: '#DCE7DF', ink: '#3F5E4B', icon: 'blatt' },
@@ -25,7 +25,7 @@ const pfade: Record<string, string> = {
 
 <section class="kategorien">
   <div class="wrap">
-    <p class="titel">Entdecken</p>
+    <p class="titel">Suchen</p>
     <h2 class="woerter">Suchen &amp; Finden</h2>
     <div class="suche">
       {
@@ -150,7 +150,8 @@ const pfade: Record<string, string> = {
     }
   }
   .karte {
-    background: #fff;
+    background: #fffdf8;
+    border: 1px solid #e8c4ac;
     border-radius: var(--radius);
     padding: 26px;
     text-decoration: none;
@@ -168,21 +169,16 @@ const pfade: Record<string, string> = {
       opacity 0.6s ease;
   }
   .symbol {
-    width: 46px;
-    height: 46px;
-    border-radius: 14px;
-    background: var(--bg);
-    display: grid;
-    place-items: center;
-    margin-bottom: 18px;
+    display: block;
+    margin-bottom: 14px;
     transition: transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
   }
   .karte:hover .symbol {
     transform: rotate(-8deg) scale(1.08);
   }
   .symbol svg {
-    width: 22px;
-    height: 22px;
+    width: 26px;
+    height: 26px;
     fill: none;
     stroke: var(--ink);
     stroke-width: 1.8;

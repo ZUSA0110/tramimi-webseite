@@ -48,7 +48,7 @@ Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Spo
 
 ## Wie finde ich jemanden zum Trainieren?
 
-In Entdecken unter „Suchen & Finden“ auf „Wer sucht?“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Ich suche“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
+Unten auf „Suchen“ tippen und unter „Suchen & Finden“ auf „Wer sucht?“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Ich suche“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
 
 ## Wie ändere ich meine Gruppe?
 
@@ -56,7 +56,7 @@ In Entdecken unter „Suchen & Finden“ auf „Wer sucht?“ tippen. Dort siehs
 
 ## Wie finde ich eine Gruppe, die neue Leute sucht?
 
-In Entdecken oben auf Gruppen umschalten und unter „Suchen & Finden“ auf „Wer sucht Leute?“ tippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an.
+Unter „Suchen“ oben auf Gruppen umschalten und unter „Suchen & Finden“ auf „Wer sucht Leute?“ tippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an.
 
 ## Wie findet meine Gruppe neue Leute?
 
@@ -64,7 +64,7 @@ In Entdecken oben auf Gruppen umschalten und unter „Suchen & Finden“ auf „
 
 ## Wie finde ich Leute für eine bestimmte Sportart?
 
-In Entdecken oben links auf das Filter-Symbol tippen. Bei Leute und bei Gruppen wählst du unter Sportart jeweils eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du dort nur noch diese Sportarten.
+Unter „Suchen“ rechts neben Leute und Gruppen auf das Filter-Symbol tippen. Oben steht die Schnellauswahl, am Anfang ist „Alle“ gewählt. Bei Leute und bei Gruppen wählst du unter Sportart jeweils eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du dort nur noch diese Sportarten.
 
 ## Wie melde ich jemanden?
 
