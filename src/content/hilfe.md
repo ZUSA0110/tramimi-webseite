@@ -66,6 +66,18 @@ Unter „Suchen“ oben auf Gruppen umschalten und unter „Suchen & Finden“ a
 
 Unter „Suchen“ rechts neben Leute und Gruppen auf das Filter-Symbol tippen. Oben steht die Schnellauswahl, am Anfang ist „Alle“ gewählt. Bei Leute und bei Gruppen wählst du unter Sportart jeweils eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du dort nur noch diese Sportarten.
 
+## Was passiert, wenn ich kein Netz habe?
+
+Oben erscheint ein kleiner Hinweis. Du siehst weiter den letzten Stand. Sobald du wieder Netz hast, lädt die App von selbst neu.
+
+## Warum bekomme ich am Tag nach der Anmeldung eine Mitteilung?
+
+Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beigetreten, erinnern wir dich einmal an „Suchen“. Danach kommt diese Mitteilung nie wieder. Abschalten kannst du sie in den Einstellungen unter Mitteilungen bei „Freunde, Kommentare und Likes“.
+
+## Wie schicke ich euch eine Idee oder einen Fehler?
+
+In der App unter Einstellungen auf „Rückmeldung geben“ tippen. Oder über das Kontaktformular auf tramimi.de/kontakt. Wir lesen alles.
+
 ## Wie melde ich jemanden?
 
 Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.
