@@ -289,6 +289,11 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     height: 30px;
     width: auto;
   }
+  /* Schriftzug neben dem Herz fürs Auge etwas anheben (P-306, wie in der App) */
+  .logo img:not(.symbol),
+  .fuss-logo img + img {
+    transform: translateY(-12%);
+  }
   .logo img.symbol {
     height: 32px;
   }
