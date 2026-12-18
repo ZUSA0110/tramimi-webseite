@@ -46,6 +46,7 @@ Wir fragen erst, wenn du die Funktion benutzt. Du kannst jede Erlaubnis in den E
 - **Standort:** nur wenn du GPS erlaubst. Lehnst du ab, reicht deine Postleitzahl.
 - **Mitteilungen:** nur wenn du Push-Mitteilungen erlaubst
 - **Kalender:** nur wenn du Termine in deinen Handy-Kalender übernimmst. Die Termine bleiben auf deinem Handy, wir lesen deinen Kalender nicht aus.
+- **Auf deinem Handy gespeichert:** Damit die App schnell startet, liegt der letzte Stand deiner Seiten auf deinem Handy. Nach dem Anmelden merkt sich dein Handy außerdem deine Mail-Adresse, damit du sie beim nächsten Mal nicht neu tippen musst. Beim Abmelden löschen wir den letzten Stand, beim Löschen des Kontos auch die Mail-Adresse.
 
 ### 4. Wer deine Daten bekommt
 
