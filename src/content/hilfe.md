@@ -78,6 +78,10 @@ Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beige
 
 In der App unter Einstellungen auf „Rückmeldung geben“ tippen. Oder über das Kontaktformular auf tramimi.de/kontakt. Wir lesen alles.
 
+## Ich habe aus Versehen etwas gelöscht. Was nun?
+
+Nach dem Löschen eines Beitrags, Kommentars, Chats oder Gesuchs steht oben ein paar Sekunden „Rückgängig“. Antippen, und alles bleibt, wie es war.
+
 ## Wie melde ich jemanden?
 
 Bei jedem Profil, Beitrag, Kommentar und in jedem Chat gibt es Melden. Unser Team schaut sich jede Meldung an, und du bekommst eine Rückmeldung.
