@@ -56,7 +56,7 @@ Unten auf „Suchen“ tippen und unter „Suchen & Finden“ auf „Wer sucht?�
 
 ## Wie finde ich eine Gruppe, die neue Leute sucht?
 
-Unter „Suchen“ oben auf Gruppen umschalten und unter „Suchen & Finden“ auf „Wer sucht Leute?“ tippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an.
+Unter „Suchen“ oben auf Gruppen umschalten und unter „Suchen & Finden“ auf „Wer sucht Leute?“ tippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an. Passt keine Gruppe, tippst du auf „Ich suche eine Gruppe“ und sagst kurz, was du suchst. Gruppen in deiner Nähe sehen dein Gesuch dann unter „Sie suchen eine Gruppe“ und können dir schreiben. Eine eigene Gruppe gründest du über das Plus unten.
 
 ## Wie findet meine Gruppe neue Leute?
 
