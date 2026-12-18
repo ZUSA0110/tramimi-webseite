@@ -48,7 +48,7 @@ Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Spo
 
 ## Wie finde ich jemanden zum Trainieren?
 
-Unten auf „Suchen“ tippen und unter „Suchen & Finden“ auf „Wer sucht?“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Ich suche“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
+Unten auf „Suchen“ tippen und unter „Suchen & Finden“ auf „Wer sucht?“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Ich suche einen Partner“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
 
 ## Wie ändere ich meine Gruppe?
 
