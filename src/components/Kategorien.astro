@@ -1,12 +1,12 @@
 ---
-/** „Suchen“ aus der App (P-296, P-302): oben „Suchen & Finden“ als zwei breite Zeilen, darunter die fünf Wege als ruhige Karten mit dünnem orangem Rand. */
+/** „Suchen“ aus der App (P-296, P-302): oben „Suchen & Finden“ als zwei breite Zeilen, darunter die fünf Wege als ruhige Karten mit dünnem orangem Rand, seit P-312 ohne Symbol und mittig. */
 import { href } from '../lib/nav';
 const karten = [
-  { titel: 'Für Einsteiger', text: 'Angebote, bei denen Neue ausdrücklich willkommen sind.', bg: '#DCE7DF', ink: '#3F5E4B', icon: 'blatt' },
-  { titel: 'Noch nie gemacht', text: 'Sportarten, die du noch nicht kennst. Zum Ausprobieren.', bg: '#F3DED4', ink: '#9A4A2E', icon: 'funke' },
-  { titel: 'Events in der Nähe', text: 'Läufe, Turniere und offene Trainings bei dir.', bg: '#EFE5D3', ink: '#7A5B1E', icon: 'ort' },
-  { titel: 'Vereine und Firmen', text: 'Vereine und Studios mit Trainingszeiten und Probetraining.', bg: '#EFE5D3', ink: '#7A5B1E', icon: 'haus' },
-  { titel: 'Heute und Wochenende', text: 'Was gleich oder in den nächsten Tagen los ist.', bg: '#F3DED4', ink: '#9A4A2E', icon: 'uhr' },
+  { titel: 'Für Einsteiger', text: 'Angebote, bei denen Neue ausdrücklich willkommen sind.' },
+  { titel: 'Noch nie gemacht', text: 'Sportarten, die du noch nicht kennst. Zum Ausprobieren.' },
+  { titel: 'Events in der Nähe', text: 'Läufe, Turniere und offene Trainings bei dir.' },
+  { titel: 'Vereine und Firmen', text: 'Vereine und Studios mit Trainingszeiten und Probetraining.' },
+  { titel: 'Heute und Wochenende', text: 'Was gleich oder in den nächsten Tagen los ist.' },
 ];
 const suche = [
   { titel: 'Wer sucht?', text: 'Sieh, wer gerade jemanden zum Trainieren sucht und welche Gruppen neue Leute suchen.', art: 'finden', icon: 'lupe' },
@@ -14,11 +14,6 @@ const suche = [
 ];
 const pfade: Record<string, string> = {
   plus: 'M12 5v14M5 12h14',
-  blatt: 'M5 19c8 0 14-6 14-14C11 5 5 11 5 19Zm0 0 7-7',
-  funke: 'M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6',
-  uhr: 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z',
-  ort: 'M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z',
-  haus: 'M4 21V8l8-5 8 5v13M9 21v-6h6v6',
   lupe: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm5-2 5 5',
 };
 ---
@@ -48,12 +43,7 @@ const pfade: Record<string, string> = {
     <div class="raster">
       {
         karten.map((k, i) => (
-          <a class="karte reveal" href={href('/app/')} style={`--bg:${k.bg};--ink:${k.ink};--i:${i}`}>
-            <span class="symbol">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d={pfade[k.icon]} />
-              </svg>
-            </span>
+          <a class="karte reveal" href={href('/app/')} style={`--i:${i}`}>
             <h3>{k.titel}</h3>
             <p>{k.text}</p>
           </a>
@@ -154,6 +144,10 @@ const pfade: Record<string, string> = {
     border: 1px solid #e8c4ac;
     border-radius: var(--radius);
     padding: 26px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     text-decoration: none;
     color: inherit;
     transition-delay: calc(var(--i) * 70ms);
@@ -167,23 +161,6 @@ const pfade: Record<string, string> = {
       transform 0.3s ease,
       box-shadow 0.3s ease,
       opacity 0.6s ease;
-  }
-  .symbol {
-    display: block;
-    margin-bottom: 14px;
-    transition: transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
-  }
-  .karte:hover .symbol {
-    transform: rotate(-8deg) scale(1.08);
-  }
-  .symbol svg {
-    width: 26px;
-    height: 26px;
-    fill: none;
-    stroke: var(--ink);
-    stroke-width: 1.8;
-    stroke-linecap: round;
-    stroke-linejoin: round;
   }
   h3 {
     margin-bottom: 6px;
