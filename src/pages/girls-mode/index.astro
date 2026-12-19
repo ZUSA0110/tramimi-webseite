@@ -1,0 +1,133 @@
+---
+import Base from '../../layouts/Base.astro';
+import Seitenkopf from '../../components/Seitenkopf.astro';
+import Laden from '../../components/Laden.astro';
+import { href } from '../../lib/nav';
+
+// Nur was die App wirklich macht (P-058, P-316). Bei Änderungen am Girls Mode hier mitziehen.
+const punkte = [
+  { titel: 'Nur Frauen schreiben dir', text: 'Nachrichten, Anfragen und Kommentare unter deinen Beiträgen kommen nur noch von Frauen.' },
+  { titel: 'Partnersuche nur mit Frauen', text: 'Wenn du jemanden zum Mitmachen suchst, zeigt dir die App nur Frauen.' },
+  { titel: 'Alles andere bleibt', text: 'Neuigkeiten, Gruppen und Events siehst du ganz normal. Du verpasst nichts.' },
+  { titel: 'Jederzeit änderbar', text: 'Du schaltest ihn ein und aus, wann du willst. Niemand muss dafür zustimmen.' },
+];
+const schritte = [
+  'Beim Einstieg in die App fragen wir dich, ob du den Girls Mode möchtest.',
+  'Später findest du ihn unter Zahnrad, Privatsphäre und Sicherheit, Schutz.',
+  'In deinem Profil steht dann „Girls Mode“. So wissen andere gleich Bescheid.',
+];
+const wissen = [
+  { titel: 'Für wen?', text: 'Der Girls Mode ist für Frauen. Den Schalter siehst du, wenn du als Geschlecht „Frau“ angegeben hast.' },
+  { titel: 'Gruppen nur für Frauen', text: 'Wer eine Gruppe gründet, kann sie auf „Nur für Frauen“ stellen. Dann können nur Frauen beitreten.' },
+  { titel: 'Tramimi ist für alle', text: 'Die App ist für alle ab 16. Der Girls Mode ist ein Schalter für dich, kein eigener Bereich.' },
+  { titel: 'Immer mit dabei', text: 'Jugendliche und Erwachsene bleiben getrennt. Melden und Blockieren geht überall, auch im Girls Mode.' },
+];
+---
+
+<Base title="Girls Mode" description="Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder kommentieren. Alles andere in Tramimi bleibt wie gewohnt.">
+  <Seitenkopf titel="Girls Mode" satz="Du entscheidest, wer dir schreibt." unter="Ein Schalter in deinen Einstellungen. Ist er an, können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren." />
+
+  <section class="block">
+    <div class="wrap">
+      <h2 class="woerter">Was er macht</h2>
+      <div class="karten">
+        {
+          punkte.map((p, i) => (
+            <div class="karte reveal" style={`--i:${i}`}>
+              <h3>{p.titel}</h3>
+              <p>{p.text}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="block dunkel">
+    <div class="wrap">
+      <h2 class="woerter">So schaltest du ihn ein</h2>
+      <ol class="schritte">
+        {
+          schritte.map((t, i) => (
+            <li class="reveal">
+              <span>{`0${i + 1}`}</span>
+              {t}
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2 class="woerter">Gut zu wissen</h2>
+      <div class="karten">
+        {
+          wissen.map((p, i) => (
+            <div class="karte reveal" style={`--i:${i}`}>
+              <h3>{p.titel}</h3>
+              <p>{p.text}</p>
+            </div>
+          ))
+        }
+      </div>
+      <a class="mehr" href={href('/sicherheit/')}>Mehr zur Sicherheit</a>
+    </div>
+  </section>
+  <Laden />
+</Base>
+
+<style>
+  .block {
+    padding: clamp(80px, 12vw, 140px) 0;
+  }
+  .karten {
+    display: grid;
+    gap: 14px;
+    margin: 32px 0 28px;
+  }
+  @media (min-width: 760px) {
+    .karten {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  .karte {
+    background: var(--weiss);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition-delay: calc(var(--i) * 90ms);
+  }
+  .karte h3 {
+    margin-top: 0;
+  }
+  .karte p {
+    color: var(--grau-text);
+    margin: 0;
+  }
+  .schritte {
+    list-style: none;
+    padding: 0;
+    margin: 32px 0 0;
+    display: grid;
+    gap: 16px;
+  }
+  .schritte li {
+    background: var(--anthrazit-2);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    font-size: 1.15rem;
+    display: flex;
+    gap: 20px;
+    align-items: baseline;
+  }
+  .schritte span {
+    font-family: var(--font-head);
+    font-weight: 700;
+    color: var(--salbei-hell);
+  }
+  .mehr {
+    color: var(--salbei);
+    font-weight: 600;
+  }
+</style>

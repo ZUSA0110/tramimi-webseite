@@ -103,7 +103,7 @@ Auf dem Profil oder im Chat auf Blockieren tippen. Die Person sieht dich danach 
 
 ## Was ist der Girls Mode?
 
-Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren. Bei der Partnersuche siehst du nur Frauen.
+Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren. Bei der Partnersuche siehst du nur Frauen. Feed, Gruppen und Events siehst du ganz normal. Du schaltest ihn beim Einstieg oder später unter Zahnrad, Privatsphäre und Sicherheit, Schutz ein. Mehr dazu auf tramimi.de/girls-mode.
 
 ## Was passiert, wenn das Team etwas gegen mich entscheidet?
 
