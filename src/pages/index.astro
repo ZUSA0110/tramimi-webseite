@@ -27,10 +27,15 @@ const drei = [
   { titel: 'Gruppe finden', text: 'Der Lauftreff am Donnerstag oder die Padel-Runde am Sonntag', svg: '<circle cx="12" cy="7" r="2.6"/><circle cx="5.5" cy="10" r="2.2"/><circle cx="18.5" cy="10" r="2.2"/><path d="M7.5 19c.6-3 2.4-4.6 4.5-4.6s3.9 1.6 4.5 4.6M2 18.5c.3-2.2 1.6-3.6 3.5-3.6M22 18.5c-.3-2.2-1.6-3.6-3.5-3.6"/>' },
   { titel: 'Neuen Sport finden', text: 'Endlich mal Bouldern, Yoga oder Rudern ausprobieren', svg: '<circle cx="12" cy="12" r="9"/><path d="M3.5 9.5c5 1 12 1 17 0M3.5 14.5c5-1 12-1 17 0M12 3c-3 5-3 13 0 18"/>' },
 ];
-// Schwebende Sportblasen im Kopf (echte Sportarten und Farben aus der App)
-const blasen = ['Laufen', 'Yoga', 'Volleyball', 'Bouldern', 'Padel', 'Schwimmen']
-  .map((n) => sportarten.find((s) => s.name === n))
-  .filter((s): s is { name: string; farbe: string } => Boolean(s));
+// Film im Handy (P-317): Kim ist neu in Kiel und findet Leute zum Laufen. Echte Bildschirme aus der App mit Beispiel-Inhalten.
+const film = [
+  { bild: '/app/film-1-finden.webp', alt: 'Tramimi zeigt Leute in deiner Nähe, die zu dir passen', schritt: 0 },
+  { bild: '/app/film-2-gesuch.webp', alt: '', schritt: 0 },
+  { bild: '/app/film-3-hallo.webp', alt: '', schritt: 1 },
+  { bild: '/app/film-4-treffen.webp', alt: '', schritt: 1 },
+  { bild: '/app/film-5-gruppe.webp', alt: '', schritt: 2 },
+  { bild: '/app/film-6-feier.webp', alt: '', schritt: 2 },
+];
 ---
 
 <Base>
@@ -63,14 +68,7 @@ const blasen = ['Laufen', 'Yoga', 'Volleyball', 'Bouldern', 'Padel', 'Schwimmen'
         </ul>
       </div>
       <div class="hero-bild">
-        <Phone kippen bild="/app/entdecken.webp" alt="Tramimi, Bildschirm Suchen" />
-        {
-          blasen.map((b, i) => (
-            <span class={`blase b${i}`} style={`--f:${b.farbe}`} aria-hidden="true">
-              {b.name}
-            </span>
-          ))
-        }
+        <Phone kippen film={film} schritte={['Finden', 'Hallo sagen', 'Zusammen trainieren']} />
       </div>
     </div>
   </section>
@@ -245,46 +243,6 @@ const blasen = ['Laufen', 'Yoga', 'Volleyball', 'Bouldern', 'Padel', 'Schwimmen'
   }
   .hero-bild {
     position: relative;
-  }
-  .blase {
-    position: absolute;
-    padding: 10px 16px;
-    border-radius: 999px;
-    background: #fff;
-    color: var(--f);
-    font-weight: 600;
-    font-size: 0.92rem;
-    box-shadow: 0 12px 30px rgba(27, 30, 28, 0.12);
-    white-space: nowrap;
-    animation: schweben 6s ease-in-out infinite;
-    z-index: 2;
-  }
-  .blase::before {
-    content: '';
-    display: inline-block;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--f);
-    margin-right: 8px;
-    vertical-align: 1px;
-  }
-  .b0 { top: 8%; left: 2%; animation-delay: 0s; }
-  .b1 { top: 22%; right: 0; animation-delay: -1.5s; }
-  .b2 { top: 48%; left: -4%; animation-delay: -3s; }
-  .b3 { top: 64%; right: -2%; animation-delay: -4.5s; }
-  .b4 { bottom: 10%; left: 8%; animation-delay: -2.2s; }
-  .b5 { top: -2%; right: 18%; animation-delay: -3.7s; }
-  @media (max-width: 600px) {
-    .blase { font-size: 0.8rem; padding: 7px 12px; }
-    .b2, .b5 { display: none; }
-  }
-  @keyframes schweben {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-14px); }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .blase { animation: none; }
   }
   .zahlen {
     padding: clamp(56px, 8vw, 96px) 0;

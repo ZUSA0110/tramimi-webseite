@@ -10,16 +10,69 @@ interface Props {
   kippen?: boolean;
   /** kleiner Hinweis unter dem Handy, weil die Bilder Beispiel-Inhalte zeigen */
   hinweis?: boolean;
+  /** Film (P-317): mehrere Bilder blenden nacheinander über, darunter wechselt der Schritt mit */
+  film?: { bild: string; alt: string; schritt: number }[];
+  schritte?: string[];
 }
-const { bild, alt = '', kippen = false, hinweis = true } = Astro.props;
+const { bild, alt = '', kippen = false, hinweis = true, film, schritte = [] } = Astro.props;
+// Jede Szene 3 Sekunden. Bild 1 liegt fest unten, die anderen blenden darüber und am Ende gemeinsam aus.
+const SZENE = 3;
+const dauer = (film?.length ?? 0) * SZENE;
+const pz = (n: number) => `${Math.round(n * 100) / 100}%`;
+const ueber = 100 / Math.max(dauer, 1) * 0.6; // 0,6 s Überblenden
+const css = film
+  ? film
+      .map((_, i) => {
+        if (i === 0) return '';
+        const s = (i / film.length) * 100;
+        return `@keyframes film${i}{0%,${pz(s)}{opacity:0}${pz(s + ueber)},${pz(100 - ueber)}{opacity:1}100%{opacity:0}}`;
+      })
+      .join('') +
+    schritte
+      .map((_, k) => {
+        const von = (film.findIndex((x) => x.schritt === k) / film.length) * 100;
+        const bis = ((film.findLastIndex((x) => x.schritt === k) + 1) / film.length) * 100;
+        const an = '{opacity:1;color:var(--salbei);background:color-mix(in srgb,var(--salbei) 13%,transparent)}';
+        const aus = '{opacity:.45;color:inherit;background:transparent}';
+        return von === 0
+          ? `@keyframes schritt${k}{0%,${pz(bis - ueber)}${an}${pz(bis)},${pz(100 - ueber)}${aus}100%${an}}`
+          : `@keyframes schritt${k}{0%,${pz(von)}${aus}${pz(von + ueber)},${pz(bis - ueber)}${an}${pz(bis)},100%${aus}}`;
+      })
+      .join('') +
+    film.map((_, i) => (i ? `.film img:nth-child(${i + 1}){animation:film${i} ${dauer}s linear infinite}` : '')).join('') +
+    schritte.map((_, k) => `.schritte li:nth-child(${k + 1}){animation:schritt${k} ${dauer}s linear infinite}`).join('') +
+    '@media (prefers-reduced-motion: reduce){.film img:not(:first-child){display:none}.schritte li{animation:none!important;opacity:1}}'
+  : '';
 ---
 
 <div class:list={['phone', { kippen }]} data-phone>
   <div class="screen">
-    {bild ? <img src={href(bild)} alt={alt} loading="lazy" /> : <img class="symbol" src={href('/favicon.svg')} alt="" />}
+    {
+      film ? (
+        <div class="film">
+          {film.map((f, i) => (
+            <img src={href(f.bild)} alt={i === 0 ? f.alt : ''} aria-hidden={i === 0 ? undefined : 'true'} loading={i === 0 ? 'eager' : 'lazy'} />
+          ))}
+        </div>
+      ) : bild ? (
+        <img src={href(bild)} alt={alt} loading="lazy" />
+      ) : (
+        <img class="symbol" src={href('/favicon.svg')} alt="" />
+      )
+    }
   </div>
 </div>
-{bild && hinweis && <p class="beispiel">Beispiel-Inhalte</p>}
+{
+  film && schritte.length > 0 && (
+    <ol class="schritte">
+      {schritte.map((x) => (
+        <li>{x}</li>
+      ))}
+    </ol>
+  )
+}
+{(bild || film) && hinweis && <p class="beispiel">Beispiel-Inhalte</p>}
+{film && <style is:inline set:html={css} />}
 
 <style>
   .beispiel {
@@ -54,6 +107,43 @@ const { bild, alt = '', kippen = false, hinweis = true } = Astro.props;
     width: 100%;
     height: 100%;
     object-fit: cover;
+  }
+  .film {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+  .film img {
+    position: absolute;
+    inset: 0;
+  }
+  .film img:not(:first-child) {
+    opacity: 0;
+  }
+  .schritte {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 22px 0 0;
+    padding: 0;
+  }
+  .schritte li {
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    opacity: 0.45;
+  }
+  @media (max-width: 420px) {
+    .schritte {
+      gap: 2px;
+    }
+    .schritte li {
+      padding: 6px 10px;
+      font-size: 0.84rem;
+    }
   }
   .screen img.symbol {
     width: 34%;
