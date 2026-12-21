@@ -48,7 +48,7 @@ Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Spo
 
 ## Wie finde ich jemanden zum Trainieren?
 
-Unten auf „Suchen“ tippen und unter „Suchen & Finden“ auf „Wer sucht?“ tippen. Dort siehst du, wer in deiner Nähe gerade jemanden sucht. Gefällt dir ein Gesuch, tippst du auf „Schreib etwas“. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Ich suche einen Partner“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
+Unten auf „Entdecken“ und dann auf „Kennenlernen“ tippen. Dort siehst du Leute in deiner Nähe, die zu dir passen. Wer gerade jemanden sucht, trägt das Schild „Ich suche“. Tippst du jemanden an, kannst du mit fertigen Sätzen Hallo sagen oder auf ein Gesuch mit „Schreib etwas“ antworten. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Lass dich finden“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
 
 ## Wie ändere ich meine Gruppe?
 
@@ -56,15 +56,19 @@ Unten auf „Suchen“ tippen und unter „Suchen & Finden“ auf „Wer sucht?�
 
 ## Wie finde ich eine Gruppe, die neue Leute sucht?
 
-Unter „Suchen“ oben auf Gruppen umschalten und unter „Suchen & Finden“ auf „Wer sucht Leute?“ tippen. Dort stehen nur Gruppen, die gerade neue Leute suchen. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an. Passt keine Gruppe, tippst du auf „Ich suche eine Gruppe“ und sagst kurz, was du suchst. Gruppen in deiner Nähe sehen dein Gesuch dann unter „Sie suchen eine Gruppe“ und können dir schreiben. Eine eigene Gruppe gründest du über das Plus unten.
+Unten auf „Entdecken“ und dann auf „Mitmachen“ tippen. Dort stehen die Gruppen in deiner Nähe, vorne mit dem nächsten Treffen. Gruppen, die gerade neue Leute suchen, tragen das Schild „Wir suchen“. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an. Passt keine Gruppe, tippst du auf „Ich suche eine Gruppe“ und sagst kurz, was du suchst. Darunter zeigen wir dir Gruppen, die zu dir passen. Gruppen in deiner Nähe sehen dein Gesuch unter „Suchen eine Gruppe“ und können dich direkt einladen. Bist du dabei, fragt die App, ob dein Gesuch enden soll. Eine eigene Gruppe gründest du über das Plus unten.
 
 ## Wie findet meine Gruppe neue Leute?
 
-Öffne als Leitung deine Gruppe und schalte „Wir suchen gerade neue Leute“ ein. Dann steht eure Gruppe bei „Suchen & Finden“. Bei Gruppen mit Anfrage stellst du ein, wer Anfragen annehmen darf: nur die Leitung oder alle Mitglieder.
+Öffne als Leitung deine Gruppe und schalte „Wir suchen gerade neue Leute“ ein. Dann trägt eure Gruppe in „Mitmachen“ das Schild „Wir suchen“. Bei Gruppen mit Anfrage stellst du ein, wer Anfragen annehmen darf: nur die Leitung oder alle Mitglieder.
 
 ## Wie finde ich Leute für eine bestimmte Sportart?
 
-Unter „Suchen“ rechts neben Leute und Gruppen auf das Filter-Symbol tippen. Oben steht die Schnellauswahl, am Anfang ist „Alle“ gewählt. Bei Leute und bei Gruppen wählst du unter Sportart jeweils eine oder mehrere Sportarten, auch welche, die du selbst noch nicht machst. Dann siehst du dort nur noch diese Sportarten.
+Tipp in Entdecken bei Kennenlernen, Mitmachen oder Reinschnuppern die Sportart oben in die Suche, zum Beispiel „Laufen“. Auch andere Wörter klappen, „Joggen“ findet Laufen. Unter „So kannst du suchen“ stehen Beispiele zum Antippen. Mit „Filter“ daneben stellst du den Umkreis ein oder zeigst nur Einsteiger.
+
+## Ich weiß noch nicht, welcher Sport zu mir passt. Was mache ich?
+
+Unten auf „Entdecken“ und dann auf „Ausprobieren“ tippen. Beantworte drei kurze Fragen: drinnen oder draußen, allein oder mit anderen, ruhig oder zum Auspowern. Dann bekommst du drei Ideen. Tippst du eine an, siehst du in ein paar Sätzen, was das ist, und darunter Gruppen, Vereine und Leute in deiner Nähe. Mit „Zu meinen Sportarten“ zeigt dir die App danach mehr dazu.
 
 ## Was passiert, wenn ich kein Netz habe?
 
@@ -72,7 +76,7 @@ Oben erscheint ein kleiner Hinweis. Du siehst weiter den letzten Stand. Sobald d
 
 ## Warum bekomme ich am Tag nach der Anmeldung eine Mitteilung?
 
-Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beigetreten, erinnern wir dich einmal an „Suchen“. Danach kommt diese Mitteilung nie wieder. Abschalten kannst du sie in den Einstellungen unter Mitteilungen bei „Freunde, Kommentare und Likes“.
+Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beigetreten, erinnern wir dich einmal an „Entdecken“. Danach kommt diese Mitteilung nie wieder. Abschalten kannst du sie in den Einstellungen unter Mitteilungen bei „Freunde, Kommentare und Likes“.
 
 ## Wie schicke ich euch eine Idee oder einen Fehler?
 

@@ -25,7 +25,7 @@
 | Trainings und Matches | eingetragene Trainings mit Sportart, Dauer, Ort und sportlichen Angaben, Spiele und Ergebnisse | Deine Übersicht, Matches, Punkte und Level | Vertrag |
 | Punkte und Level | Punkte-Ereignisse | Level und Grenzen in der App | Vertrag |
 | Mitteilungen | Mitteilungen in der App, Gerätekennung für Push-Mitteilungen, deine Einstellungen | Dich über Neues informieren. Push nur, wenn du es auf dem Handy erlaubst. | Vertrag |
-| Vorschläge | welche Personen dir oben gezeigt wurden, wie oft und welche du weggeklickt hast | Abwechslung bei „Heute für dich“, in der Partnersuche, bei Freunde-Vorschlägen und unter „Suchen“ | Vertrag |
+| Vorschläge | welche Personen dir oben gezeigt wurden, wie oft und welche du weggeklickt hast | Abwechslung bei „Heute für dich“, in der Partnersuche, bei Freunde-Vorschlägen und unter „Entdecken“ | Vertrag |
 | Begegnungen | eine Zahl je Person, mit der du in der App zu tun hattest, zum Beispiel gleiche kleine Gruppe, gemeinsames Spiel, Chat, Kommentar oder Like. Die Zahl sieht niemand, auch du nicht. Sie wird alle 90 Tage halb so groß. | Freunde-Vorschläge und Partnersuche sinnvoll sortieren und dabei den Server schonen | Vertrag |
 | Gemeinsame Freunde | Bei Vorschlägen und in der Partnersuche zeigen wir „Befreundet mit …“. Genannt wird nur jemand, mit dem du selbst befreundet bist. Deine Freunde können so sehen, dass du mit dieser Person befreundet bist. | Den ersten Schritt leichter machen | Vertrag |
 | Profilaufrufe | wie oft dein Profil angesehen wurde | Du siehst nur die Anzahl, nie wer geschaut hat. Gezählt wird höchstens einmal am Tag pro Person. | Vertrag |
