@@ -68,7 +68,7 @@ Tipp in Entdecken bei Kennenlernen, Mitmachen oder Reinschnuppern die Sportart o
 
 ## Ich weiß noch nicht, welcher Sport zu mir passt. Was mache ich?
 
-Unten auf „Entdecken“ und dann auf „Ausprobieren“ tippen. Beantworte drei kurze Fragen: drinnen oder draußen, allein oder mit anderen, ruhig oder zum Auspowern. Dann bekommst du drei Ideen. Tippst du eine an, siehst du in ein paar Sätzen, was das ist, und darunter Gruppen, Vereine und Leute in deiner Nähe. Mit „Zu meinen Sportarten“ zeigt dir die App danach mehr dazu.
+Unten auf „Entdecken“ und dann auf „Ausprobieren“ tippen. Beantworte drei kurze Fragen: drinnen oder draußen, allein oder mit anderen, ruhig oder zum Auspowern. Dann bekommst du drei Ideen. Tippst du eine an, siehst du in ein paar Sätzen, was das ist, und darunter Gruppen, Vereine und Leute in deiner Nähe. Mit „Zu meinen Sportarten hinzufügen“ zeigt dir die App danach mehr dazu. Passt sie doch nicht, nimmst du sie dort mit „Aus meinen Sportarten entfernen“ wieder raus.
 
 ## Was passiert, wenn ich kein Netz habe?
 
