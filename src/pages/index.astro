@@ -13,13 +13,12 @@ import { href } from '../lib/nav';
 const zahlen = [
   { zahl: sportarten.length, nach: '', text: 'Sportarten' },
   { zahl: 500, nach: '+', text: 'Vereine und Studios in Schleswig-Holstein' },
-  { zahl: 16, nach: '+', text: 'Jugendliche und Erwachsene getrennt' },
   { zahl: 0, nach: '', text: 'Werbe-Tracker' },
 ];
 const sicherheit = [
+  { titel: 'Girls Mode', satz: 'Du entscheidest, wer dir schreibt.', text: 'Schalte ihn ein, dann können dir nur Frauen schreiben und dich anfragen.', link: '/girls-mode/', pfad: 'M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 0v8m-3-3h6' },
   { titel: 'Getrennt nach Alter', text: 'Erwachsene und 16- und 17-Jährige sehen sich nicht und schreiben sich nicht.', pfad: 'M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z' },
   { titel: 'Melden und Blockieren', text: 'Überall möglich. Unser Team schaut sich jede Meldung an.', pfad: 'M5 21V4h11l-1.5 4L16 12H5' },
-  { titel: 'Girls Mode', satz: 'Du entscheidest, wer dir schreibt.', text: 'Schalte ihn ein, dann können dir nur Frauen schreiben und dich anfragen.', link: '/girls-mode/', pfad: 'M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 0v8m-3-3h6' },
 ];
 // Die drei Wünsche unter der Hauptzeile (Entwurf vom 10.12., Auftraggeber prüft)
 const drei = [
@@ -208,22 +207,19 @@ const film = [
   }
   .drei li {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 14px;
-    background: #f6f4ee;
-    border-radius: 18px;
-    padding: 12px 14px;
+    padding: 14px 0;
+    border-top: 1px solid var(--linie);
+  }
+  .drei li:last-child {
+    border-bottom: 1px solid var(--linie);
   }
   .drei-ic {
     flex: none;
-    width: 42px;
-    height: 42px;
-    border-radius: 50%;
-    background: rgba(79, 111, 92, 0.14);
+    margin-top: 2px;
     color: var(--salbei);
     display: flex;
-    align-items: center;
-    justify-content: center;
   }
   .drei b {
     display: block;
@@ -254,7 +250,7 @@ const film = [
   }
   @media (min-width: 860px) {
     .zahlen-reihe {
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
     }
   }
   .zahl strong {
@@ -293,7 +289,11 @@ const film = [
   }
   @media (min-width: 860px) {
     .kacheln {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1.3fr 1fr;
+      grid-template-rows: auto auto;
+    }
+    .kachel.hervor {
+      grid-row: 1 / span 2;
     }
   }
   .kachel {
@@ -306,8 +306,38 @@ const film = [
     color: var(--grau-text);
     margin: 0;
   }
+  .kachel:not(.hervor) {
+    background: transparent;
+    border-top: 1px solid var(--linie);
+    border-radius: 0;
+    padding: 22px 0;
+  }
+  .kachel:not(.hervor) .ring {
+    display: none;
+  }
   .kachel.hervor {
-    box-shadow: inset 0 0 0 2px var(--salbei);
+    background: var(--salbei);
+    color: #f6f4ee;
+    padding: clamp(28px, 4vw, 44px);
+  }
+  .kachel.hervor h3 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    color: #f6f4ee;
+    margin-bottom: 8px;
+  }
+  .kachel.hervor p,
+  .kachel.hervor p.satz,
+  .kachel.hervor .kachel-link {
+    color: #f6f4ee;
+  }
+  .kachel.hervor p.satz {
+    font-size: 1.2rem;
+  }
+  .kachel.hervor .ring {
+    background: rgba(246, 244, 238, 0.16);
+  }
+  .kachel.hervor .ring svg {
+    stroke: #f6f4ee;
   }
   .kachel p.satz {
     color: var(--text);
@@ -338,7 +368,7 @@ const film = [
     border-radius: 50%;
     border: 2px solid #9cc3a9;
     opacity: 0;
-    animation: puls 3s ease-out infinite;
+    display: none;
   }
   .kachel:nth-child(2) .ring::after {
     animation-delay: 1s;
@@ -361,7 +391,8 @@ const film = [
   }
   .plus-band {
     padding: clamp(64px, 9vw, 110px) 0;
-    background: linear-gradient(120deg, #e4ece6, #f6efe7) !important;
+    background: var(--salbei) !important;
+    color: #f6f4ee;
   }
   .plus-innen {
     display: flex;
@@ -373,6 +404,11 @@ const film = [
   .plus-innen h2 {
     max-width: 640px;
     margin: 0;
+    color: #f6f4ee;
+  }
+  .plus-band .klein-titel,
+  .plus-band .mehr {
+    color: #f6f4ee;
   }
   @media (prefers-reduced-motion: reduce) {
     .ring::after { animation: none; }

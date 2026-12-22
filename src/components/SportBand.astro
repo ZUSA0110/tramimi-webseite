@@ -11,7 +11,7 @@ const reihen = [sportarten.slice(0, halb), sportarten.slice(halb)];
       <div class:list={['reihe', { rueck: i === 1 }]} aria-hidden="true">
         <div class="lauf">
           {[...r, ...r].map((s) => (
-            <span class="chip" style={`--f:${s.farbe}`}>
+            <span class="chip" style="--f:#3f5e4b">
               <i />
               {s.name}
             </span>
