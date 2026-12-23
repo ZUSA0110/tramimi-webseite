@@ -15,6 +15,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
       <span>Worum geht es?</span>
       <select name="topic" required>
         <option value="question">Frage zur App</option>
+        <option value="notify">Bescheid zum App-Start</option>
         <option value="bug">Fehler gefunden</option>
         <option value="org">Verein oder Firma</option>
         <option value="report">Inhalt melden</option>
@@ -23,13 +24,13 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
       </select>
     </label>
     <label>
-      <span>Dein Name</span>
-      <input name="name" type="text" autocomplete="name" maxlength="80" required />
+      <span>Dein Name<span class="freiwillig" hidden> (freiwillig)</span></span>
+      <input name="name" type="text" autocomplete="name" maxlength="80" />
     </label>
     <label>
-      <span>Deine E-Mail-Adresse</span>
-      <input name="email" type="email" autocomplete="email" maxlength="200" required />
-      <small>Nur damit wir dir antworten können.</small>
+      <span>Deine E-Mail-Adresse<span class="freiwillig nur-melden" hidden> (freiwillig)</span></span>
+      <input name="email" type="email" autocomplete="email" maxlength="200" />
+      <small class="hinweis-mail" data-normal="Nur damit wir dir antworten können." data-melden="Ohne E-Mail können wir dir nicht sagen, was wir entschieden haben." data-bescheid="Wir schreiben dir einmal, wenn die App da ist. Danach löschen wir deine Adresse. Mehr dazu in der Datenschutzerklärung.">Nur damit wir dir antworten können.</small>
     </label>
     <div class="nur-melden" hidden>
       <label>
@@ -38,7 +39,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
         <small>Am besten der Link. Sonst der Name des Profils, der Gruppe oder des Vereins.</small>
       </label>
     </div>
-    <label>
+    <label class="feld-text">
       <span>Deine Nachricht</span>
       <textarea name="message" rows="6" maxlength="4000" required></textarea>
       <small class="nur-melden" hidden>Schreib kurz, warum der Inhalt aus deiner Sicht gegen das Gesetz oder unsere Regeln verstößt.</small>
@@ -51,7 +52,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
     <div class="honig" aria-hidden="true">
       <label>Webseite <input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
     </div>
-    <p class="klein">
+    <p class="klein nicht-bescheid">
       Wir speichern deine Nachricht auf unserem Server in Frankfurt, um dir zu antworten. Mehr dazu in der{' '}
       <a href={href('/datenschutz/#11-diese-webseite')}>Datenschutzerklärung</a>.
     </p>
@@ -60,12 +61,14 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
   </form>
 
   <div id="danke" class="hinweis" role="status" hidden>
-    <strong>Danke für deine Nachricht!</strong> Wir melden uns per E-Mail bei dir, meistens innerhalb von zwei Tagen.
+    <span class="danke-normal"><strong>Danke für deine Nachricht!</strong> Wir melden uns, meistens innerhalb von zwei Tagen.</span>
+    <span class="danke-bescheid" hidden><strong>Danke!</strong> Wir sagen dir Bescheid, sobald die App da ist.</span>
   </div>
 
   <h2>Hierfür kannst du uns schreiben</h2>
   <ul>
     <li>Fragen zur App oder ein Fehler gefunden</li>
+    <li>Bescheid bekommen, wenn die App da ist</li>
     <li>Verein oder Firma, die mitmachen will</li>
     <li>Fragen zum Datenschutz</li>
     <li>Inhalte melden, auch ohne Konto (<a href={href('/hilfe/#melden-ohne-konto')}>so geht’s</a>)</li>
@@ -82,7 +85,20 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
     const thema = form.elements.namedItem('topic') as HTMLSelectElement;
     const melden = Array.from(form.querySelectorAll<HTMLElement>('.nur-melden'));
 
-    const zeigeMelden = () => melden.forEach((el) => (el.hidden = thema.value !== 'report'));
+    const freiwillig = form.querySelector<HTMLElement>('label .freiwillig:not(.nur-melden)')!;
+    const textFeld = form.querySelector<HTMLElement>('.feld-text')!;
+    const hinweisMail = form.querySelector<HTMLElement>('.hinweis-mail')!;
+    const zeigeMelden = () => {
+      const melde = thema.value === 'report';
+      const bescheid = thema.value === 'notify';
+      melden.forEach((el) => (el.hidden = !melde));
+      // Melden geht ohne Name und E-Mail (Art. 16 DSA), Vormerken braucht nur die E-Mail.
+      freiwillig.hidden = !(melde || bescheid);
+      textFeld.hidden = bescheid;
+      form.querySelector<HTMLElement>('.nicht-bescheid')!.hidden = bescheid;
+      hinweisMail.textContent = (melde ? hinweisMail.dataset.melden : bescheid ? hinweisMail.dataset.bescheid : hinweisMail.dataset.normal) ?? '';
+      knopf.textContent = bescheid ? 'Vormerken' : 'Nachricht senden';
+    };
     const aus = new URLSearchParams(location.search).get('thema');
     if (aus && Array.from(thema.options).some((o) => o.value === aus)) thema.value = aus;
     zeigeMelden();
@@ -101,9 +117,12 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
       const name = wert('name');
       const email = wert('email');
       let message = wert('message');
-      if (!name) return zeigeFehler('Bitte gib deinen Namen an.');
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return zeigeFehler('Bitte gib eine gültige E-Mail-Adresse an.');
-      if (message.length < 10) return zeigeFehler('Schreib bitte ein paar Worte mehr.');
+      const melde = thema.value === 'report';
+      const bescheid = thema.value === 'notify';
+      if (!name && !melde && !bescheid) return zeigeFehler('Bitte gib deinen Namen an.');
+      if ((email || !melde) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return zeigeFehler('Bitte gib eine gültige E-Mail-Adresse an.');
+      if (bescheid) message = '';
+      else if (message.length < 10) return zeigeFehler('Schreib bitte ein paar Worte mehr.');
       if (thema.value === 'report') {
         if (!wert('link')) return zeigeFehler('Sag uns bitte, wo der Inhalt steht.');
         if (!f.get('faith')) return zeigeFehler('Bitte bestätige, dass deine Angaben richtig sind.');
@@ -121,8 +140,8 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
             Authorization: `Bearer ${form.dataset.key ?? ''}`,
           },
           body: JSON.stringify({
-            p_name: name,
-            p_email: email,
+            p_name: name || null,
+            p_email: email || null,
             p_topic: thema.value,
             p_message: message,
             p_link: thema.value === 'report' ? wert('link') : null,
@@ -135,6 +154,8 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
           throw new Error(text || 'Das hat leider nicht geklappt');
         }
         form.hidden = true;
+        danke.querySelector<HTMLElement>('.danke-normal')!.hidden = bescheid;
+        danke.querySelector<HTMLElement>('.danke-bescheid')!.hidden = !bescheid;
         danke.hidden = false;
         danke.scrollIntoView({ behavior: 'smooth', block: 'center' });
       } catch (err) {
@@ -142,7 +163,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
         const text = roh && !/fetch|network/i.test(roh) ? roh.replace(/\.$/, '') : 'Das hat leider nicht geklappt';
         zeigeFehler(`${text}. Du kannst uns auch direkt an info@tramimi.de schreiben.`);
         knopf.disabled = false;
-        knopf.textContent = 'Nachricht senden';
+        knopf.textContent = bescheid ? 'Vormerken' : 'Nachricht senden';
       }
     });
   }

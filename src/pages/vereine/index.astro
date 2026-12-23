@@ -5,11 +5,11 @@ import Phone from '../../components/Phone.astro';
 import Laden from '../../components/Laden.astro';
 import { href } from '../../lib/nav';
 
-// Werte wie in der App (src/features/orgs/api.ts und Texte orgs.partnerInfo), Stand 9.12.
+// Werte wie in der App (src/features/orgs/api.ts und Texte orgs.partnerInfo), Stand 23.12.
 const pakete = [
   { name: 'Start', preis: 'kostenlos', jahr: '', punkte: ['Eigene Seite mit Adresse, Zeiten und Sportarten', '2 Angebote, zum Beispiel ein Probetraining', '3 kommende Termine'] },
   { name: 'Partner', preis: '19 € im Monat', jahr: 'oder 190 € im Jahr', punkte: ['Beliebig viele Angebote', 'Beliebig viele Termine und Schnuppertermine', 'Neuigkeiten im Feed eurer Interessierten'], hervor: true },
-  { name: 'Partner Plus', preis: '49 € im Monat', jahr: 'oder 490 € im Jahr', punkte: ['Alles aus Partner', 'Unter „Reinschnuppern“ als Partner gekennzeichnet', 'Wie oft eure Seite angesehen wird', 'Zahlen je Termin: angezeigt, geöffnet, zugesagt'] },
+  { name: 'Partner Plus', preis: '49 € im Monat', jahr: 'oder 490 € im Jahr', punkte: ['Alles aus Partner', 'Unter „Reinschnuppern“ als Partner gekennzeichnet', 'Wie oft eure Seite angesehen wird', 'Zahlen je Termin: angezeigt, geöffnet, zugesagt', 'Wie viele sich anmelden und wirklich kommen', 'Wie viele zur Google-Bewertung weitergeleitet wurden', 'Aufrufe als Verlauf über 30 Tage'] },
 ];
 const vorteile = [
   { titel: 'Trainingszeiten', text: 'Je Sportart und Gruppe, damit jeder sofort sieht, wann es passt.' },
@@ -20,7 +20,9 @@ const vorteile = [
 ---
 
 <Base title="Vereine und Firmen" description="Dein Verein, da wo Leute nach Sport suchen. Seite anlegen, Trainingszeiten zeigen, Probetrainings bekommen.">
-  <Seitenkopf titel="Vereine und Firmen" satz="Dein Verein, da wo Leute nach Sport suchen." unter="Gerade Neue und Einsteiger suchen bei Tramimi nach Sport in ihrer Nähe. Zeigt ihnen, wann und wo sie bei euch anfangen können." />
+  <Seitenkopf titel="Vereine und Firmen" satz="Dein Verein, da wo Leute nach Sport suchen." unter="Tramimi ist für Neue und Einsteiger gemacht. Zeigt ihnen, wann und wo sie bei euch anfangen können. Für eingetragene Sportvereine kostenlos.">
+    <a class="knopf oben-knopf" href={href('/kontakt/?thema=org')}>Schreibt uns</a>
+  </Seitenkopf>
 
   <section class="block">
     <div class="wrap raster">
@@ -44,7 +46,7 @@ const vorteile = [
   <section class="block dunkel">
     <div class="wrap schmal reveal">
       <h2>Ist euer Verein schon drin?</h2>
-      <p class="hell">Gut möglich. Über 500 Vereine und Studios aus Schleswig-Holstein stehen schon als öffentlicher Eintrag in der App, aus öffentlichen Quellen wie ihrer eigenen Webseite. Tippt in der App auf eurem Eintrag auf <strong>Seite übernehmen</strong>, dann pflegt ihr ihn selbst.</p>
+      <p class="hell">Gut möglich. Über 500 Vereine und Studios aus Schleswig-Holstein stehen schon als öffentlicher Eintrag in der App, aus öffentlichen Quellen wie ihrer eigenen Webseite. Wollt ihr ihn selbst pflegen? Schreibt uns, dann richten wir eure Seite mit euch ein.</p>
       <a class="mehr" href={href('/eintrag-entfernen/')}>Eintrag lieber entfernen lassen</a>
     </div>
   </section>
@@ -68,7 +70,7 @@ const vorteile = [
           ))
         }
       </div>
-      <p class="klein">Eingetragene Sportvereine bekommen alles aus Partner kostenlos. Preise zzgl. MwSt. Bezahlt wird nicht in der App.</p>
+      <p class="klein">Eingetragene Sportvereine bekommen alles aus Partner kostenlos. Preise zzgl. MwSt. Bezahlt wird nicht in der App: Schreibt uns, wir melden uns und besprechen alles Weitere.</p>
       <p class="klein">Gründungspartner in Kiel: Die ersten 15 Firmen bekommen 3 Monate kostenlos und danach ein Jahr zum halben Preis.</p>
     </div>
   </section>
@@ -76,7 +78,8 @@ const vorteile = [
   <section class="block dunkel">
     <div class="wrap schmal reveal">
       <h2>Lust mitzumachen?</h2>
-      <p class="hell">Registriert euch in der App als <strong>geschäftlich</strong> und legt eure Seite in ein paar Minuten an. Fragen? Schreibt uns an <a href="mailto:info@tramimi.de">info@tramimi.de</a>.</p>
+      <p class="hell">Die App kommt bald. Schreibt uns schon jetzt, dann melden wir uns und richten eure Seite mit euch ein.</p>
+      <a class="knopf" href={href('/kontakt/?thema=org')}>Schreibt uns</a>
     </div>
   </section>
   <Laden satz="Bald in den Stores." />
@@ -112,6 +115,12 @@ const vorteile = [
   }
   .schmal {
     max-width: 780px;
+  }
+  .oben-knopf {
+    margin-top: 12px;
+  }
+  .dunkel .knopf {
+    margin-top: 16px;
   }
   .hell {
     color: var(--text-hell-2);

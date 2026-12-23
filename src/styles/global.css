@@ -251,14 +251,22 @@ img {
   opacity: 0;
   transform: translateY(16px);
   pointer-events: none;
+  /* Versteckt auch für Tastatur und Vorlesefunktion, erst nach dem Ausblenden */
+  visibility: hidden;
   transition:
     opacity 0.35s ease,
-    transform 0.35s ease;
+    transform 0.35s ease,
+    visibility 0s linear 0.35s;
 }
 .schwebeknopf.an {
   opacity: 1;
   transform: none;
   pointer-events: auto;
+  visibility: visible;
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease,
+    visibility 0s;
 }
 .schwebeknopf:focus-visible {
   outline: 3px solid var(--warm);

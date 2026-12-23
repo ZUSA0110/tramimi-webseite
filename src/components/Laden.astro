@@ -1,5 +1,6 @@
 ---
-/** Schluss jeder Seite: Knöpfe zum Herunterladen (bis zum Store-Start „Bald“). */
+/** Schluss jeder Seite: Knöpfe zum Herunterladen (bis zum Store-Start „Bald“ und Vormerken über das Kontaktformular). */
+import { href } from '../lib/nav';
 interface Props {
   satz?: string;
 }
@@ -9,6 +10,8 @@ const { satz = 'Dein nächstes Training wartet.' } = Astro.props;
 <section class="laden" id="laden">
   <div class="wrap reveal">
     <h2>{satz}</h2>
+    <p class="bald">Die App für iPhone und Android kommt bald.</p>
+    <a class="knopf" href={href('/kontakt/?thema=notify')}>Sag mir Bescheid</a>
     <div class="stores">
       <span class="store">Bald im App Store</span>
       <span class="store">Bald bei Google Play</span>
@@ -20,6 +23,10 @@ const { satz = 'Dein nächstes Training wartet.' } = Astro.props;
   .laden {
     text-align: center;
     padding: clamp(72px, 10vw, 120px) 0;
+  }
+  .bald {
+    color: var(--grau-text);
+    margin: 12px 0 20px;
   }
   .stores {
     display: flex;

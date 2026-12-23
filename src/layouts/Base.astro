@@ -9,6 +9,8 @@ interface Props {
 const { title, description = 'Finde deine Leute, deine Gruppe und deinen Sport. Tramimi bringt dich mit Leuten, Gruppen und Vereinen in deiner Nähe zusammen.' } =
   Astro.props;
 const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Leuten';
+// Bis zum Store-Start führt der schwebende Knopf zum Vormerken (23.12.). Auf Rechtstexten und dem Formular selbst stört er nur.
+const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen|eintrag-entfernen|kontakt)\/?$/.test(Astro.url.pathname);
 ---
 
 <!doctype html>
@@ -73,7 +75,7 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
     <main>
       <slot />
     </main>
-    <a class="schwebeknopf" data-schwebe href="#laden">App laden</a>
+    {!ohneSchwebe && <a class="schwebeknopf" data-schwebe href={href('/kontakt/?thema=notify')}>Sag mir Bescheid</a>}
 
     <footer class="fuss dunkel">
       <div class="wrap fuss-innen">
@@ -242,11 +244,11 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
         window.addEventListener('resize', anstossen, { passive: true });
       } else wachsen.forEach((b) => b.style.setProperty('--p', '1'));
 
-      // Schwebender Knopf „App laden“: erscheint nach dem Kopf, verschwindet am Seitenende
-      const schwebe = document.querySelector<HTMLAnchorElement>('[data-schwebe]')!;
+      // Schwebender Knopf „Sag mir Bescheid“: erscheint nach dem Kopf, verschwindet am Seitenende
+      const schwebe = document.querySelector<HTMLAnchorElement>('[data-schwebe]');
       const ziel = document.getElementById('laden');
-      if (!ziel) schwebe.href = document.querySelector<HTMLAnchorElement>('[data-start]')?.href.replace(/\/$/, '') + '/#laden';
       const zeigeKnopf = () => {
+        if (!schwebe) return;
         const amEnde = ziel ? ziel.getBoundingClientRect().top < window.innerHeight : false;
         schwebe.classList.toggle('an', window.scrollY > window.innerHeight * 0.7 && !amEnde && !kopf.classList.contains('offen'));
       };
@@ -346,9 +348,17 @@ const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Le
   .menue {
     display: grid;
     grid-template-rows: 0fr;
-    transition: grid-template-rows 0.45s ease;
+    /* Geschlossen auch für Tastatur und Vorlesefunktion weg, erst nach dem Zuklappen */
+    visibility: hidden;
+    transition:
+      grid-template-rows 0.45s ease,
+      visibility 0s linear 0.45s;
   }
   .offen .menue {
+    visibility: visible;
+    transition:
+      grid-template-rows 0.45s ease,
+      visibility 0s;
     grid-template-rows: 1fr;
     height: calc(100vh - 76px);
     height: calc(100dvh - 76px);

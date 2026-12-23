@@ -89,6 +89,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 - **Versandprotokolle der E-Mails** (an wen und wann eine Mail ging) löscht Brevo nach 1 Monat. Den Inhalt der Mails speichert Brevo nicht.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
 - **Nachrichten aus dem Kontaktformular** löschen wir 6 Monate nach der Antwort, spätestens nach 12 Monaten.
+- **Vormerkungen für den Start** (nur E-Mail-Adresse, freiwillig der Name) löschen wir, sobald wir dir zum Start der App geschrieben haben.
 - **Sicherungskopien** werden nach 7 Tagen überschrieben.
 - Wenn ein Gesetz eine längere Aufbewahrung verlangt, zum Beispiel für Rechnungen, halten wir uns daran.
 
@@ -123,7 +124,8 @@ Wenn sich die App ändert, passen wir diese Erklärung an. Bei wichtigen Änderu
 
 - **Hosting:** Die Webseite liegt bei GitHub Pages (GitHub, Inc., USA). Von dort kommt auch das Logo in unseren E-Mails. Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Webseite (Art. 6 Abs. 1 f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert und nutzt zusätzlich die Standardvertragsklauseln der EU-Kommission.
 - **Keine Cookies, keine Tracker:** Wir setzen keine Cookies und keine Analyse- oder Werbedienste ein. Schriften und Bilder liegen auf unserer eigenen Seite, es werden keine fremden Dienste geladen. Nur wenn du das Kontaktformular abschickst, geht deine Nachricht direkt an unseren Server in Frankfurt.
-- **Kontaktformular und E-Mail:** Schreibst du uns über das Kontaktformular oder an info@tramimi.de, nutzen wir deinen Namen, deine E-Mail-Adresse und deine Nachricht nur, um dir zu antworten oder deine Meldung zu prüfen. Nachrichten aus dem Formular speichern wir auf unserem Server bei Supabase in Frankfurt. Nur unser Team mit dieser Aufgabe kann sie lesen. Wir speichern dabei keine IP-Adresse. Grundlage ist unser berechtigtes Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 f DSGVO), bei Meldungen rechtswidriger Inhalte unsere Pflicht nach dem Gesetz über digitale Dienste (Art. 6 Abs. 1 c DSGVO).
+- **Kontaktformular und E-Mail:** Schreibst du uns über das Kontaktformular oder an info@tramimi.de, nutzen wir deinen Namen, deine E-Mail-Adresse und deine Nachricht nur, um dir zu antworten oder deine Meldung zu prüfen. Nachrichten aus dem Formular speichern wir auf unserem Server bei Supabase in Frankfurt. Nur unser Team mit dieser Aufgabe kann sie lesen. Wir speichern dabei keine IP-Adresse. Grundlage ist unser berechtigtes Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 f DSGVO), bei Meldungen rechtswidriger Inhalte unsere Pflicht nach dem Gesetz über digitale Dienste (Art. 6 Abs. 1 c DSGVO). Meldungen kannst du auch ohne Namen und E-Mail-Adresse schicken. Dann können wir dir aber nicht sagen, was wir entschieden haben.
+- **Vormerken für den Start:** Wählst du im Kontaktformular „Bescheid zum App-Start“, speichern wir deine E-Mail-Adresse und, wenn du ihn angibst, deinen Namen. Wir schreiben dir einmal, wenn die App in den Stores ist, und löschen die Angaben danach. Grundlage ist deine Einwilligung (Art. 6 Abs. 1 a DSGVO). Du kannst sie jederzeit widerrufen, eine kurze Mail an info@tramimi.de genügt.
 
 ### 12. Wer ist verantwortlich?
 

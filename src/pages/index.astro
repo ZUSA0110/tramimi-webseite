@@ -50,6 +50,7 @@ const film = [
           <a class="knopf" href={href('/app/')}>Ich will Sport machen</a>
           <a class="mehr" href={href('/vereine/')}>Ich bin ein Verein oder eine Firma</a>
         </div>
+        <p class="bald">Die App für iPhone und Android kommt bald. <a href={href('/kontakt/?thema=notify')}>Sag mir Bescheid</a></p>
         <ul class="drei">
           {
             drei.map((d) => (
@@ -182,6 +183,15 @@ const film = [
     .hero-innen {
       grid-template-columns: 1.15fr 1fr;
     }
+  }
+  .bald {
+    margin-top: 18px;
+    font-size: 0.95rem;
+    color: var(--text-hell-2);
+  }
+  .bald a {
+    color: var(--salbei-hell);
+    font-weight: 600;
   }
   .unter {
     color: var(--text-hell-2);
