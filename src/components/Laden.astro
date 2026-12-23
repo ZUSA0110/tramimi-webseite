@@ -12,10 +12,6 @@ const { satz = 'Dein nächstes Training wartet.' } = Astro.props;
     <h2>{satz}</h2>
     <p class="bald">Die App für iPhone und Android kommt bald.</p>
     <a class="knopf" href={href('/kontakt/?thema=notify')}>Sag mir Bescheid</a>
-    <div class="stores">
-      <span class="store">Bald im App Store</span>
-      <span class="store">Bald bei Google Play</span>
-    </div>
   </div>
 </section>
 
@@ -27,19 +23,5 @@ const { satz = 'Dein nächstes Training wartet.' } = Astro.props;
   .bald {
     color: var(--grau-text);
     margin: 12px 0 20px;
-  }
-  .stores {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 24px;
-  }
-  .store {
-    background: var(--schwarz);
-    color: #fff;
-    border-radius: var(--radius-knopf);
-    padding: 12px 18px;
-    font-size: 0.95rem;
   }
 </style>

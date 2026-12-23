@@ -82,18 +82,21 @@ const teile = (s: string) => s.split('{sport}');
     border-radius: 18px 18px 18px 6px;
     padding: 14px 16px;
     line-height: 1.45;
-    opacity: 0;
-    transform: translateY(14px) scale(0.98);
     transition:
       opacity 0.5s ease,
       transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
       box-shadow 0.3s ease;
     transition-delay: calc(var(--i) * 0.45s);
   }
+  /* Erst verstecken, wenn ein Skript sie wieder zeigen kann */
+  :global(.js) .blase {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
   .blase:first-of-type {
     box-shadow: inset 0 0 0 2px var(--salbei);
   }
-  .an .blase {
+  :global(.js) .an .blase {
     opacity: 1;
     transform: none;
   }
@@ -116,10 +119,12 @@ const teile = (s: string) => s.split('{sport}');
     border-radius: 14px;
     padding: 13px;
     font-weight: 600;
-    opacity: 0;
     transition: opacity 0.5s ease 2s;
   }
-  .an .knopf-app {
+  :global(.js) .knopf-app {
+    opacity: 0;
+  }
+  :global(.js) .an .knopf-app {
     opacity: 1;
   }
   @media (prefers-reduced-motion: reduce) {
@@ -143,8 +148,11 @@ const teile = (s: string) => s.split('{sport}');
           karte.classList.add('an');
           o.disconnect();
           if (reduce) return;
+          // Dreimal durch alle Sportarten, dann bleibt es stehen (Wunsch Auftraggeber 23.12.)
           let i = 0;
-          setInterval(() => {
+          let schritte = 0;
+          const takt = setInterval(() => {
+            if (++schritte >= sports.length * 3) clearInterval(takt);
             i = (i + 1) % sports.length;
             karte.querySelectorAll<HTMLElement>('[data-sport]').forEach((b) => {
               b.classList.add('weg');

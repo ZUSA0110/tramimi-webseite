@@ -5,13 +5,15 @@ import { href } from '../lib/nav';
 interface Props {
   titel: string;
   satz: string;
+  /** optional: ein kurzer Satz unter der Überschrift */
+  text?: string;
   mehr: string;
   bild?: string;
   alt?: string;
   dunkel?: boolean;
   gespiegelt?: boolean;
 }
-const { titel, satz, mehr, bild, alt, dunkel = false, gespiegelt = false } = Astro.props;
+const { titel, satz, text, mehr, bild, alt, dunkel = false, gespiegelt = false } = Astro.props;
 ---
 
 <section class:list={['bereich', { dunkel }]}>
@@ -19,6 +21,7 @@ const { titel, satz, mehr, bild, alt, dunkel = false, gespiegelt = false } = Ast
     <div class="text reveal">
       <p class="titel">{titel}</p>
       <h2 class="woerter">{satz}</h2>
+      {text && <p class="bereich-text">{text}</p>}
       <a class="mehr" href={href(mehr)}>Mehr erfahren</a>
     </div>
     <div class="bild reveal">
@@ -28,6 +31,12 @@ const { titel, satz, mehr, bild, alt, dunkel = false, gespiegelt = false } = Ast
 </section>
 
 <style>
+  .bereich-text {
+    font-size: 1.1rem;
+    line-height: 1.55;
+    max-width: 34em;
+    margin: 0 0 20px;
+  }
   .bereich {
     padding: clamp(72px, 12vw, 140px) 0;
   }

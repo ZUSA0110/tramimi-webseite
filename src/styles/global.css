@@ -145,19 +145,20 @@ img {
 }
 
 /* Inhalte gleiten beim Scrollen sanft herein */
-.reveal {
+.js .reveal {
   opacity: 0;
   transform: translateY(28px);
   transition: opacity 0.8s ease, transform 0.8s ease;
 }
-.reveal.sichtbar {
+.js .reveal.sichtbar {
   opacity: 1;
   transform: none;
 }
 
 /* Wort für Wort hell werden */
 .woerter .wort {
-  opacity: 0.22;
+  /* Auch vor dem Aufhellen gut lesbar (große Schrift, mindestens 3:1) */
+  opacity: 0.6;
   transition: opacity 0.4s ease;
 }
 .woerter .wort.an {

@@ -1,3 +1,5 @@
+Stand: 23. Dezember 2026
+
 ### 1. Das Wichtigste in Kürze
 
 - Wir verarbeiten nur, was die App zum Funktionieren braucht.

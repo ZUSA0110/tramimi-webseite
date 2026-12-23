@@ -35,7 +35,8 @@ const reihen = [sportarten.slice(0, halb), sportarten.slice(halb)];
     display: flex;
     gap: 10px;
     width: max-content;
-    animation: laufen 140s linear infinite;
+    /* Läuft dreimal durch und bleibt dann stehen (Wunsch Auftraggeber 23.12.) */
+    animation: laufen 140s linear 3;
   }
   .rueck .lauf {
     animation-direction: reverse;

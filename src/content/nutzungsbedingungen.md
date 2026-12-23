@@ -1,3 +1,5 @@
+Stand: 23. Dezember 2026
+
 ### 1. Wer wir sind
 
 Tramimi wird angeboten von Andreè Spey, Paul-Fuß-Str. 18, 24106 Kiel (im Folgenden „wir“). Diese Bedingungen gelten für die Nutzung der App Tramimi.

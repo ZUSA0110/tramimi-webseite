@@ -21,14 +21,14 @@ const { schritte } = Astro.props;
           <span class="nr">{s.nr}</span>
           <h2>{s.titel}</h2>
           <p>{s.text}</p>
-          <img class="nur-handy" src={href(s.bild)} alt={s.alt} loading="lazy" />
+          <img class="nur-handy" src={href(s.bild)} alt={s.alt} loading="lazy" width="900" height="1948" />
         </li>
       ))
     }
   </ol>
   <div class="buehne" aria-hidden="true">
     <div class="phone">
-      {schritte.map((s, i) => <img class:list={['bild', { an: i === 0 }]} src={href(s.bild)} alt="" data-bild={i} />)}
+      {schritte.map((s, i) => <img class:list={['bild', { an: i === 0 }]} src={href(s.bild)} alt="" data-bild={i} width="900" height="1948" />)}
     </div>
     <p class="beispiel">Beispiel-Inhalte</p>
   </div>
@@ -81,10 +81,13 @@ const { schritte } = Astro.props;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      opacity: 0.3;
+      /* Inaktive Schritte bleiben gut lesbar, der aktive bekommt eine Salbei-Linie */
+      border-left: 3px solid transparent;
+      padding-left: 20px;
+      transition: border-color 0.4s ease;
     }
     .schritt.aktiv {
-      opacity: 1;
+      border-left-color: var(--salbei);
     }
     .nur-handy {
       display: none;

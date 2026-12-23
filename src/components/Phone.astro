@@ -33,14 +33,14 @@ const css = film
         const von = (film.findIndex((x) => x.schritt === k) / film.length) * 100;
         const bis = ((film.findLastIndex((x) => x.schritt === k) + 1) / film.length) * 100;
         const an = '{opacity:1;color:var(--salbei);background:color-mix(in srgb,var(--salbei) 13%,transparent)}';
-        const aus = '{opacity:.45;color:inherit;background:transparent}';
+        const aus = '{opacity:1;color:inherit;background:transparent}';
         return von === 0
           ? `@keyframes schritt${k}{0%,${pz(bis - ueber)}${an}${pz(bis)},${pz(100 - ueber)}${aus}100%${an}}`
           : `@keyframes schritt${k}{0%,${pz(von)}${aus}${pz(von + ueber)},${pz(bis - ueber)}${an}${pz(bis)},100%${aus}}`;
       })
       .join('') +
-    film.map((_, i) => (i ? `.film img:nth-child(${i + 1}){animation:film${i} ${dauer}s linear infinite}` : '')).join('') +
-    schritte.map((_, k) => `.schritte li:nth-child(${k + 1}){animation:schritt${k} ${dauer}s linear infinite}`).join('') +
+    film.map((_, i) => (i ? `.film img:nth-child(${i + 1}){animation:film${i} ${dauer}s linear 3 forwards}` : '')).join('') +
+    schritte.map((_, k) => `.schritte li:nth-child(${k + 1}){animation:schritt${k} ${dauer}s linear 3 forwards}`).join('') +
     '@media (prefers-reduced-motion: reduce){.film img:not(:first-child){display:none}.schritte li{animation:none!important;opacity:1}}'
   : '';
 ---
@@ -51,11 +51,11 @@ const css = film
       film ? (
         <div class="film">
           {film.map((f, i) => (
-            <img src={href(f.bild)} alt={i === 0 ? f.alt : ''} aria-hidden={i === 0 ? undefined : 'true'} loading={i === 0 ? 'eager' : 'lazy'} />
+            <img src={href(f.bild)} alt={i === 0 ? f.alt : ''} aria-hidden={i === 0 ? undefined : 'true'} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} width="900" height="1948" />
           ))}
         </div>
       ) : bild ? (
-        <img src={href(bild)} alt={alt} loading="lazy" />
+        <img src={href(bild)} alt={alt} loading="lazy" width="900" height="1948" />
       ) : (
         <img class="symbol" src={href('/favicon.svg')} alt="" />
       )

@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { href, modules, service, footerLinks } from '../lib/nav';
+import { href, modules, service, footerGruppen } from '../lib/nav';
 
 interface Props {
   title?: string;
@@ -20,6 +20,7 @@ const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>{fullTitle}</title>
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <script is:inline>if (location.protocol === 'http:' && location.hostname === 'tramimi.de') location.replace('https://' + location.host + location.pathname + location.search + location.hash);</script>
     <meta name="description" content={description} />
     {import.meta.env.BASE_URL !== "/" && <meta name="robots" content="noindex" />}
@@ -34,6 +35,21 @@ const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
+    {
+      /* Angaben für Suchmaschinen nur auf der Startseite: wer hinter der Seite steht (keine Bewertungen, nichts Erfundenes) */
+      Astro.url.pathname.replace(import.meta.env.BASE_URL, '/') === '/' && (
+        <script
+          type="application/ld+json"
+          set:html={JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              { '@type': 'Organization', name: 'Tramimi', url: Astro.site?.href, logo: new URL(href('/apple-touch-icon.png'), Astro.site).href, email: 'info@tramimi.de' },
+              { '@type': 'WebSite', name: 'Tramimi', url: Astro.site?.href, inLanguage: 'de' },
+            ],
+          })}
+        />
+      )
+    }
     <meta property="og:image" content={new URL(href('/vorschau.png'), Astro.site).href} />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
@@ -85,20 +101,24 @@ const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen
             <img src={href('/logo-hell.svg')} alt="tramimi" width="112" height="33" />
           </div>
           <p class="fuss-satz">Finde deine Leute, deine Gruppe und deinen Sport.</p>
-          <div class="stores">
-            <span class="store">Bald im App Store</span>
-            <span class="store">Bald bei Google Play</span>
-          </div>
+          <p class="fuss-bald">Bald für iPhone und Android.</p>
         </div>
-        <ul class="fuss-links">
+        <div class="fuss-gruppen">
           {
-            footerLinks.map((l) => (
-              <li>
-                <a href={href(l.path)}>{l.label}</a>
-              </li>
+            footerGruppen.map((g) => (
+              <nav aria-label={g.titel}>
+                <p class="fuss-titel">{g.titel}</p>
+                <ul class="fuss-links">
+                  {g.links.map((l) => (
+                    <li>
+                      <a href={href(l.path)}>{l.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
             ))
           }
-        </ul>
+        </div>
       </div>
       <div class="wrap fuss-unten">
         <span>Keine Werbe-Tracker. Kein Cookie-Fenster.</span>
@@ -110,14 +130,19 @@ const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen
       // Menü: drei Striche werden zum X, die Liste klappt sanft auf.
       const kopf = document.querySelector<HTMLElement>('[data-kopf]')!;
       const burger = document.querySelector<HTMLButtonElement>('[data-burger]')!;
+      // Bei offenem Menü ist der Rest der Seite gesperrt, damit die Tastatur im Menü bleibt.
+      const hinten = [...document.querySelectorAll<HTMLElement>('main, footer, [data-schwebe]')];
       const setOpen = (open: boolean) => {
+        const war = kopf.classList.contains('offen');
         kopf.classList.toggle('offen', open);
         burger.setAttribute('aria-expanded', String(open));
         burger.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
         document.body.style.overflow = open ? 'hidden' : '';
+        hinten.forEach((el) => (el.inert = open));
+        if (war && !open) burger.focus();
       };
       burger.addEventListener('click', () => setOpen(!kopf.classList.contains('offen')));
-      document.addEventListener('keydown', (e) => e.key === 'Escape' && setOpen(false));
+      document.addEventListener('keydown', (e) => e.key === 'Escape' && kopf.classList.contains('offen') && setOpen(false));
 
       // Kopfzeile bekommt beim Scrollen einen Hintergrund
       const onScroll = () => kopf.classList.toggle('gescrollt', window.scrollY > 20);
@@ -428,29 +453,31 @@ const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen
     color: var(--text-hell-2);
     max-width: 320px;
   }
-  .stores {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-  .store {
-    border: 1px solid var(--linie);
-    border-radius: var(--radius-knopf);
-    padding: 10px 16px;
-    font-size: 0.9rem;
+  .fuss-bald {
     color: var(--text-hell-2);
+    font-size: 0.95rem;
+    margin: 14px 0 0;
+  }
+  .fuss-gruppen {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    column-gap: 40px;
+    row-gap: 20px;
+  }
+  .fuss-titel {
+    font-family: var(--font-head);
+    font-weight: 600;
+    color: inherit;
+    margin: 0 0 4px;
   }
   .fuss-links {
     list-style: none;
     padding: 0;
     margin: 0;
-    display: grid;
-    grid-template-columns: repeat(2, auto);
-    column-gap: 32px;
   }
   /* Schmale Handys: zwei Spalten bleiben, dafür etwas enger; unten nur der Schriftzug ohne Herz (Wunsch des Auftraggebers) */
   @media (max-width: 380px) {
-    .fuss-links {
+    .fuss-gruppen {
       column-gap: 18px;
       font-size: 0.92rem;
     }
