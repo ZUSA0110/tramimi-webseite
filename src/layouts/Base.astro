@@ -10,7 +10,7 @@ const { title, description = 'Finde deine Leute, deine Gruppe und deinen Sport. 
   Astro.props;
 const fullTitle = title ? `${title} · Tramimi` : 'Tramimi · Sport mit neuen Leuten';
 // Bis zum Store-Start führt der schwebende Knopf zum Vormerken (23.12.). Auf Rechtstexten und dem Formular selbst stört er nur.
-const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen|eintrag-entfernen|kontakt)\/?$/.test(Astro.url.pathname);
+const ohneSchwebe = /\/(impressum|datenschutz|nutzungsbedingungen|konto-loeschen|eintrag-entfernen|kontakt|kinderschutz)\/?$/.test(Astro.url.pathname);
 ---
 
 <!doctype html>

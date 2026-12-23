@@ -26,6 +26,7 @@ export const footerGruppen = [
       { path: '/vereine/', label: 'Vereine und Firmen' },
       { path: '/sicherheit/', label: 'Sicherheit' },
       { path: '/girls-mode/', label: 'Girls Mode' },
+      { path: '/kinderschutz/', label: 'Kinderschutz' },
       { path: '/hilfe/', label: 'Hilfe' },
       { path: '/kontakt/', label: 'Kontakt' },
     ],
