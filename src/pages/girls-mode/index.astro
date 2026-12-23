@@ -24,22 +24,27 @@ const wissen = [
 ];
 ---
 
-<Base title="Girls Mode" description="Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder kommentieren. Alles andere in Tramimi bleibt wie gewohnt.">
+<Base title="Girls Mode: nur Frauen schreiben dir" description="Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder kommentieren. Alles andere in Tramimi bleibt wie gewohnt.">
   <Seitenkopf titel="Girls Mode" satz="Du entscheidest, wer dir schreibt." unter="Ein Schalter in deinen Einstellungen. Ist er an, können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren." />
 
   <section class="block">
     <div class="wrap">
       <h2 class="woerter">Was er macht</h2>
-      <div class="karten">
+      {/* 23.12.: eine Hauptaussage groß, der Rest als Zeilen statt vieler gleicher Karten */}
+      <div class="haupt reveal">
+        <h3>{punkte[0]!.titel}</h3>
+        <p>{punkte[0]!.text}</p>
+      </div>
+      <dl class="zeilen">
         {
-          punkte.map((p, i) => (
-            <div class="karte reveal" style={`--i:${i}`}>
-              <h3>{p.titel}</h3>
-              <p>{p.text}</p>
+          punkte.slice(1).map((p) => (
+            <div>
+              <dt>{p.titel}</dt>
+              <dd>{p.text}</dd>
             </div>
           ))
         }
-      </div>
+      </dl>
     </div>
   </section>
 
@@ -62,16 +67,16 @@ const wissen = [
   <section class="block">
     <div class="wrap">
       <h2 class="woerter">Gut zu wissen</h2>
-      <div class="karten">
+      <dl class="zeilen">
         {
-          wissen.map((p, i) => (
-            <div class="karte reveal" style={`--i:${i}`}>
-              <h3>{p.titel}</h3>
-              <p>{p.text}</p>
+          wissen.map((p) => (
+            <div>
+              <dt>{p.titel}</dt>
+              <dd>{p.text}</dd>
             </div>
           ))
         }
-      </div>
+      </dl>
       <a class="mehr" href={href('/sicherheit/')}>Mehr zur Sicherheit</a>
     </div>
   </section>
@@ -82,28 +87,36 @@ const wissen = [
   .block {
     padding: clamp(80px, 12vw, 140px) 0;
   }
-  .karten {
-    display: grid;
-    gap: 14px;
-    margin: 32px 0 28px;
-  }
-  @media (min-width: 760px) {
-    .karten {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
-  .karte {
+  .haupt {
     background: var(--weiss);
+    border: 2px solid var(--salbei);
     border-radius: var(--radius);
-    padding: 28px;
-    transition-delay: calc(var(--i) * 90ms);
+    padding: 32px 28px;
+    margin: 32px 0 12px;
   }
-  .karte h3 {
+  .haupt h3 {
     margin-top: 0;
+    font-size: clamp(1.5rem, 4vw, 2rem);
   }
-  .karte p {
-    color: var(--grau-text);
+  .haupt p {
     margin: 0;
+    font-size: 1.1rem;
+  }
+  .zeilen {
+    margin: 12px 0 28px;
+  }
+  .zeilen div {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--linie);
+  }
+  .zeilen dt {
+    font-family: var(--font-head);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .zeilen dd {
+    margin: 0;
+    color: var(--grau-text);
   }
   .schritte {
     list-style: none;

@@ -32,8 +32,17 @@ function bloecke(text: string, base: string) {
 }
 
 export function fragen(base: string): Frage[] {
-  const ohneKommentar = roh.replace(/<!--[\s\S]*?-->/g, '');
-  return ohneKommentar
+  return gruppen(base).flatMap((g) => g.fragen);
+}
+
+export interface Gruppe {
+  titel: string;
+  fragen: Frage[];
+}
+
+function liste(text: string, base: string): Frage[] {
+  return text
+    .replace(/<!--[\s\S]*?-->/g, '')
     .split(/^## /m)
     .slice(1)
     .map((teil) => {
@@ -44,4 +53,16 @@ export function fragen(base: string): Frage[] {
       return { frage, id, html: bloecke(rest.join('\n'), base) };
     })
     .filter((f): f is Frage => f !== null);
+}
+
+/** Fragen nach Gruppen (Kommentar „gruppe: Name“ in hilfe.md, 23.12.). */
+export function gruppen(base: string): Gruppe[] {
+  return roh
+    .split(/<!--\s*gruppe:\s*/)
+    .slice(1)
+    .map((teil) => {
+      const ende = teil.indexOf('-->');
+      return { titel: teil.slice(0, ende).trim(), fragen: liste(teil.slice(ende + 3), base) };
+    })
+    .filter((g) => g.fragen.length > 0);
 }

@@ -1,0 +1,5 @@
+# Sicherheitslücke gefunden? Bitte schreib uns. / Found a security issue? Please contact us.
+Contact: mailto:info@tramimi.de
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://tramimi.de/.well-known/security.txt

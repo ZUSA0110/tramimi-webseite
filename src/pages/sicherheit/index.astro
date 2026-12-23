@@ -13,11 +13,11 @@ const punkte = [
   { titel: 'Dein Ort', text: 'Andere sehen nur deine Stadt und eine ungefähre Entfernung. Dein genauer Standort bleibt geheim.' },
   { titel: 'Keine Werbung', text: 'Keine Werbe-Tracker, kein Verkauf deiner Daten. Deine Daten liegen auf Servern in Frankfurt.' },
 ];
-const tipps = ['Trefft euch beim ersten Mal an einem öffentlichen Ort.', 'Sag jemandem Bescheid, wo du bist und mit wem.', 'Hör auf dein Bauchgefühl. Absagen ist immer okay.'];
+const tipps = ['Trefft euch beim ersten Mal an einem öffentlichen Ort.', 'Sag jemandem Bescheid, wo du bist und mit wem.', 'Hör auf dein Bauchgefühl. Absagen ist immer okay.', 'Wenn du dich bedroht fühlst, ruf sofort die Polizei unter 110 an.'];
 ---
 
-<Base title="Sicherheit" description="Ab 16, Jugendliche und Erwachsene getrennt, Melden und Blockieren überall, Girls Mode. So schützt Tramimi dich.">
-  <Seitenkopf titel="Sicherheit" satz="Neue Leute treffen, mit gutem Gefühl." unter="Neue Leute kennenlernen soll sich gut anfühlen. Deshalb ist Sicherheit bei uns kein Zusatz, sondern eingebaut." />
+<Base title="Sicherheit: Sport mit neuen Leuten" description="Ab 16, Jugendliche und Erwachsene getrennt, Melden und Blockieren überall, Girls Mode. So schützt Tramimi dich.">
+  <Seitenkopf titel="Sicherheit" satz="Neue Leute treffen, mit gutem Gefühl." unter="Neue Leute kennenlernen soll sich gut anfühlen. Deshalb haben wir Sicherheit von Anfang an eingebaut." />
 
   <section class="block">
     <div class="wrap raster">
@@ -25,7 +25,7 @@ const tipps = ['Trefft euch beim ersten Mal an einem öffentlichen Ort.', 'Sag j
         {
           punkte.map((p) => (
             <div class="reveal">
-              <h3>{p.titel}</h3>
+              <h2 class="wie-h3">{p.titel}</h2>
               <p>{p.text}</p>
               {p.link && (
                 <a class="weiter" href={href(p.link)}>

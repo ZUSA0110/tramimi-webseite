@@ -5,13 +5,13 @@
    Salbei als Akzent, Warmorange nur ganz sparsam. Dunkel bleiben nur Handy-Rahmen und Store-Knöpfe (--schwarz). */
 @font-face {
   font-family: 'Sora';
-  src: url('../assets/fonts/Sora_600SemiBold.ttf') format('truetype');
+  src: url('../assets/fonts/Sora_600SemiBold.woff2') format('woff2');
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
   font-family: 'Sora';
-  src: url('../assets/fonts/Sora_700Bold.ttf') format('truetype');
+  src: url('../assets/fonts/Sora_700Bold.woff2') format('woff2');
   font-weight: 700;
   font-display: swap;
 }
@@ -84,7 +84,8 @@ h1 {
 h2 {
   font-size: clamp(1.7rem, 4vw, 2.8rem);
 }
-h3 {
+h3,
+.wie-h3 {
   font-size: 1.25rem;
 }
 
@@ -306,4 +307,32 @@ img {
 }
 .recht th {
   font-weight: 600;
+}
+/* Schmale Handys (23.12.): jede Tabellenzeile als Block mit Beschriftung, statt seitlich zu wischen */
+@media (max-width: 640px) {
+  .js .recht table,
+  .js .recht tbody,
+  .js .recht tr,
+  .js .recht td {
+    display: block;
+    min-width: 0;
+  }
+  .js .recht thead {
+    display: none;
+  }
+  .js .recht tr {
+    border-bottom: 1px solid var(--grau);
+    padding: 8px 0;
+  }
+  .js .recht td {
+    border: 0;
+    padding: 4px 0;
+  }
+  .js .recht td::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 600;
+    font-size: 0.8rem;
+    color: var(--grau-text);
+  }
 }

@@ -1,6 +1,13 @@
 <!-- Fragen und Antworten für tramimi.de/hilfe UND für „Hilfe und Kontakt“ in der App (P-268, P-269).
      Jede Frage beginnt mit „## “. {#name} gibt einen Sprung-Anker. {nur-web} oder {nur-app} zeigt die Frage nur an einer Stelle.
+     Ein Kommentar mit „gruppe: Name“ beginnt eine Gruppe (nur auf der Webseite als Überschrift sichtbar).
      Nach jeder Änderung in der App: node scripts/sync-rechtstexte.cjs -->
+
+<!-- gruppe: Vor dem Start -->
+
+## Wo gibt es die App? {nur-web}
+
+Bald im App Store und bei Google Play. Gerade testen wir sie mit einer kleinen Gruppe.
 
 ## Was kostet Tramimi?
 
@@ -14,45 +21,15 @@ Ab 16 Jahren. 16- und 17-Jährige sind komplett von Erwachsenen getrennt. Sie se
 
 Nein. Bei Tramimi geht es um Sport und gute Leute.
 
-## Wer sieht meinen Wohnort?
+## Wie kommt mein Verein in die App?
 
-Niemand. Andere sehen nur deine Stadt und eine ungefähre Entfernung. Deinen genauen Standort per GPS siehst nur du.
+Viele Vereine sind schon als öffentlicher Eintrag drin. Schreibt uns über das [Kontaktformular](../kontakt/?thema=org), dann richten wir eure Seite mit euch ein.
 
-## Sieht jemand, ob ich gerade online bin?
-
-Nein. Es gibt keinen grünen Punkt und keine Anzeige „zuletzt online“. Die App merkt sich nur, wann du sie zuletzt offen hattest. Daraus zählen wir, wie viele Menschen gleichzeitig da sind, damit die App auch bei vielen Leuten schnell bleibt. Unser Team sieht davon nur die Zahl, nie Namen.
-
-## Warum schlägt mir Tramimi bestimmte Leute vor?
-
-Wir schauen auf Sportart, Nähe, Zeiten und Niveau. Dazu kommt, ob ihr euch in der App schon begegnet seid, zum Beispiel in einer Gruppe, bei einem Spiel oder über Likes, und ob ihr gemeinsame Freunde habt. Habt ihr gemeinsame Freunde, steht „Befreundet mit …“ dabei. Ohne gemeinsame Begegnung stehen die Leute in deiner Nähe vorn. Die Reihenfolge ändert sich jeden Tag ein wenig. Hast du jemanden schon dreimal gesehen und nicht reagiert, rutscht diese Person für 2 Wochen nach hinten. So siehst du nicht immer dieselben. Öffnest du ein Profil, sagst Hallo oder schickst eine Freundschaftsanfrage, zählt es neu. Wer 3 Monate nicht in der App war, wird nicht mehr vorgeschlagen. Die Zahlen dahinter sieht niemand, auch du nicht.
-
-## Warum fragt Tramimi nach meinem Standort?
-
-Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein.
-
-## Wie lade ich Freunde zu einem Match ein?
-
-Öffne dein Match und tippe auf „Freund einladen“. Einladen kannst du Freunde und Leute, mit denen du schon trainiert hast. Sie bekommen die Einladung im Chat. Dort sagen sie zu oder ab. Wer zusagt, landet direkt im Match und sucht sich Team A oder B aus. Einladen kannst du, sobald du selbst mitspielst.
-
-## Landen meine Matches automatisch im Feed?
-
-Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung „Match abgeschlossen“. Das Match steht dann unter „Zuletzt gespielt“. In der Karte des Matches tippst du auf „Im Feed posten“, wenn du es teilen magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
-
-## Wann gilt eine Mitteilung als gelesen?
-
-Neue Mitteilungen sind fett und haben einen Punkt, wie ungelesene Mails. Erst wenn du eine antippst, ist sie gelesen und die Zahl an der Glocke wird kleiner. Jede Mitteilung bringt dich direkt dorthin, worum es geht. Tippst du eine Mitteilung auf dem Handy an, gilt sie auch als gelesen.
-
-## Was zeigen die Filter bei den Neuigkeiten?
-
-Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Sportart, die du auch machst. Region zeigt Beiträge aus deinem Umkreis, den du im Profil einstellst.
+<!-- gruppe: Leute und Gruppen finden -->
 
 ## Wie finde ich jemanden zum Trainieren?
 
 Unten auf „Entdecken“ und dann auf „Kennenlernen“ tippen. Dort siehst du Leute in deiner Nähe, die zu dir passen. Wer gerade jemanden sucht, trägt das Schild „Ich suche“. Tippst du jemanden an, kannst du mit fertigen Sätzen Hallo sagen oder auf ein Gesuch mit „Schreib etwas“ antworten. Nimmt die Person an, habt ihr sofort einen Chat. Mit „Lass dich finden“ gibst du selbst ein Gesuch auf und tippst an, wann du Zeit hast.
-
-## Wie ändere ich meine Gruppe?
-
-Öffne als Leitung deine Gruppe und tippe unten bei „Neue Leute“ auf „Gruppe bearbeiten“. Dort änderst du Name, Beschreibung, Sportart, Niveau, Treffpunkt, Größe und wer beitreten darf. Wichtige Änderungen stehen danach kurz im Gruppenchat, damit alle Bescheid wissen. Kleiner als die Zahl der Mitglieder geht die Gruppe nicht.
 
 ## Wie finde ich eine Gruppe, die neue Leute sucht?
 
@@ -70,21 +47,29 @@ Tipp in Entdecken bei Kennenlernen, Mitmachen oder Reinschnuppern die Sportart o
 
 Unten auf „Entdecken“ und dann auf „Ausprobieren“ tippen. Beantworte drei kurze Fragen: drinnen oder draußen, allein oder mit anderen, ruhig oder zum Auspowern. Dann bekommst du drei Ideen. Tippst du eine an, siehst du in ein paar Sätzen, was das ist, und darunter Gruppen, Vereine und Leute in deiner Nähe. Mit „Zu meinen Sportarten hinzufügen“ zeigt dir die App danach mehr dazu. Passt sie doch nicht, nimmst du sie dort mit „Aus meinen Sportarten entfernen“ wieder raus.
 
-## Was passiert, wenn ich kein Netz habe?
+## Warum schlägt mir Tramimi bestimmte Leute vor?
 
-Oben erscheint ein kleiner Hinweis. Du siehst weiter den letzten Stand. Sobald du wieder Netz hast, lädt die App von selbst neu.
+Wir schauen auf Sportart, Nähe, Zeiten und Niveau. Dazu kommt, ob ihr euch in der App schon begegnet seid, zum Beispiel in einer Gruppe, bei einem Spiel oder über Likes, und ob ihr gemeinsame Freunde habt.
 
-## Warum bekomme ich am Tag nach der Anmeldung eine Mitteilung?
+Habt ihr gemeinsame Freunde, steht „Befreundet mit …“ dabei. Ohne gemeinsame Begegnung stehen die Leute in deiner Nähe vorn. Die Reihenfolge ändert sich jeden Tag ein wenig.
 
-Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beigetreten, erinnern wir dich einmal an „Entdecken“. Danach kommt diese Mitteilung nie wieder. Abschalten kannst du sie in den Einstellungen unter Mitteilungen bei „Freunde, Kommentare und Likes“.
+Hast du jemanden schon dreimal gesehen und nicht reagiert, rutscht diese Person für 2 Wochen nach hinten. So siehst du nicht immer dieselben. Öffnest du ein Profil, sagst Hallo oder schickst eine Freundschaftsanfrage, zählt es neu.
 
-## Wie schicke ich euch eine Idee oder einen Fehler?
+Wer 3 Monate nicht in der App war, wird nicht mehr vorgeschlagen. Die Zahlen dahinter sieht niemand, auch du nicht.
 
-In der App unter Einstellungen auf „Rückmeldung geben“ tippen. Oder über das Kontaktformular auf tramimi.de/kontakt. Wir lesen alles.
+## Warum fragt Tramimi nach meinem Standort?
 
-## Ich habe aus Versehen etwas gelöscht. Was nun?
+Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein.
 
-Nach dem Löschen eines Beitrags, Kommentars, Chats oder Gesuchs steht oben ein paar Sekunden „Rückgängig“. Antippen, und alles bleibt, wie es war.
+<!-- gruppe: Sicherheit -->
+
+## Wer sieht meinen Wohnort?
+
+Niemand. Andere sehen nur deine Stadt und eine ungefähre Entfernung. Deinen genauen Standort per GPS siehst nur du.
+
+## Sieht jemand, ob ich gerade online bin?
+
+Nein. Es gibt keinen grünen Punkt und keine Anzeige „zuletzt online“. Die App merkt sich nur, wann du sie zuletzt offen hattest. Daraus zählen wir, wie viele Menschen gleichzeitig da sind, damit die App auch bei vielen Leuten schnell bleibt. Unser Team sieht davon nur die Zahl, nie Namen.
 
 ## Wie melde ich jemanden?
 
@@ -113,6 +98,46 @@ Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträ
 
 Unter Zahnrad, Konto, Entscheidungen zu deinem Konto siehst du jede Entscheidung mit Grund. Dort kannst du auch widersprechen. Über deinen Widerspruch entscheidet eine andere Person aus dem Team.
 
+<!-- gruppe: Bedienung -->
+
+## Wie lade ich Freunde zu einem Match ein?
+
+Öffne dein Match und tippe auf „Freund einladen“. Einladen kannst du Freunde und Leute, mit denen du schon trainiert hast. Sie bekommen die Einladung im Chat. Dort sagen sie zu oder ab. Wer zusagt, landet direkt im Match und sucht sich Team A oder B aus. Einladen kannst du, sobald du selbst mitspielst.
+
+## Landen meine Matches automatisch im Feed?
+
+Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung „Match abgeschlossen“. Das Match steht dann unter „Zuletzt gespielt“. In der Karte des Matches tippst du auf „Im Feed posten“, wenn du es teilen magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
+
+## Wie ändere ich meine Gruppe?
+
+Öffne als Leitung deine Gruppe und tippe unten bei „Neue Leute“ auf „Gruppe bearbeiten“. Dort änderst du Name, Beschreibung, Sportart, Niveau, Treffpunkt, Größe und wer beitreten darf. Wichtige Änderungen stehen danach kurz im Gruppenchat, damit alle Bescheid wissen. Kleiner als die Zahl der Mitglieder geht die Gruppe nicht.
+
+## Wann gilt eine Mitteilung als gelesen?
+
+Neue Mitteilungen sind fett und haben einen Punkt, wie ungelesene Mails. Erst wenn du eine antippst, ist sie gelesen und die Zahl an der Glocke wird kleiner. Jede Mitteilung bringt dich direkt dorthin, worum es geht. Tippst du eine Mitteilung auf dem Handy an, gilt sie auch als gelesen.
+
+## Was zeigen die Filter bei den Neuigkeiten?
+
+Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Sportart, die du auch machst. Region zeigt Beiträge aus deinem Umkreis, den du im Profil einstellst.
+
+## Warum bekomme ich am Tag nach der Anmeldung eine Mitteilung?
+
+Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beigetreten, erinnern wir dich einmal an „Entdecken“. Danach kommt diese Mitteilung nie wieder. Abschalten kannst du sie in den Einstellungen unter Mitteilungen bei „Freunde, Kommentare und Likes“.
+
+## Was passiert, wenn ich kein Netz habe?
+
+Oben erscheint ein kleiner Hinweis. Du siehst weiter den letzten Stand. Sobald du wieder Netz hast, lädt die App von selbst neu.
+
+## Ich habe aus Versehen etwas gelöscht. Was nun?
+
+Nach dem Löschen eines Beitrags, Kommentars, Chats oder Gesuchs steht oben ein paar Sekunden „Rückgängig“. Antippen, und alles bleibt, wie es war.
+
+## Wie schicke ich euch eine Idee oder einen Fehler?
+
+In der App unter Einstellungen auf „Rückmeldung geben“ tippen. Oder über unser [Kontaktformular](../kontakt/). Wir lesen alles.
+
+<!-- gruppe: Konto -->
+
 ## Ich habe mein Passwort vergessen. Was nun?
 
 Tipp bei der Anmeldung auf Passwort vergessen und gib deine Mail-Adresse ein. Wir schicken dir einen Code mit 6 Ziffern. Gib ihn in der App ein und such dir ein neues Passwort aus. Keine Mail da? Schau auch im Spam-Ordner nach.
@@ -128,11 +153,3 @@ In der App unter Zahnrad, Konto, Meine Daten herunterladen. Darin steht alles, w
 ## Wie lösche ich mein Konto?
 
 In der App unter Zahnrad, Konto, Konto löschen. Ohne App geht es auch, siehe [Konto löschen](../konto-loeschen/).
-
-## Wie kommt mein Verein in die App?
-
-Viele Vereine sind schon als öffentlicher Eintrag drin. Dort auf Seite übernehmen tippen. Sonst einfach geschäftlich registrieren und die Seite neu anlegen.
-
-## Wo gibt es die App? {nur-web}
-
-Bald im App Store und bei Google Play. Gerade testen wir sie mit einer kleinen Gruppe.

@@ -1,9 +1,10 @@
 ---
 import { href } from '../lib/nav';
 interface Schritt {
-  nr: string;
   titel: string;
   text: string;
+  /** optional: kurze Zeilen statt eines langen Textblocks */
+  zeilen?: string[];
   bild: string;
   alt: string;
 }
@@ -18,9 +19,15 @@ const { schritte } = Astro.props;
     {
       schritte.map((s, i) => (
         <li class:list={['schritt', { aktiv: i === 0 }]} data-i={i}>
-          <span class="nr">{s.nr}</span>
           <h2>{s.titel}</h2>
           <p>{s.text}</p>
+          {s.zeilen && (
+            <ul class="zeilen">
+              {s.zeilen.map((z) => (
+                <li>{z}</li>
+              ))}
+            </ul>
+          )}
           <img class="nur-handy" src={href(s.bild)} alt={s.alt} loading="lazy" width="900" height="1948" />
         </li>
       ))
@@ -35,6 +42,16 @@ const { schritte } = Astro.props;
 </div>
 
 <style>
+  .zeilen {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 0;
+  }
+  .zeilen li {
+    padding: 10px 0;
+    border-top: 1px solid var(--linie);
+    line-height: 1.45;
+  }
   .schritte {
     display: grid;
     gap: 40px;
@@ -48,12 +65,6 @@ const { schritte } = Astro.props;
     padding: 48px 0;
     border-top: 1px solid var(--grau);
     transition: opacity 0.4s ease;
-  }
-  .nr {
-    font-family: var(--font-head);
-    font-weight: 700;
-    color: var(--salbei);
-    font-size: 0.95rem;
   }
   .schritt h2 {
     margin-top: 8px;

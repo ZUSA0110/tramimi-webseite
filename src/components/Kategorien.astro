@@ -1,10 +1,10 @@
 ---
-/** „Entdecken“ aus der App (P-319): vier Karten untereinander bzw. im Raster, je Tunwort, kurzer Satz und was dahinter wartet. Dünner oranger Rand wie in der App (P-302). */
+/** „Entdecken“ aus der App (P-319): vier Karten ohne Link (23.12., sahen antippbar aus), darunter ein Link zur App-Seite; untereinander bzw. im Raster, je Tunwort, kurzer Satz und was dahinter wartet. Dünner oranger Rand wie in der App (P-302). */
 import { href } from '../lib/nav';
 const karten = [
   { titel: 'Kennenlernen', text: 'Leute in deiner Nähe, die Sport machen wie du.', leben: 'Mit fertigen Sätzen Hallo sagen' },
   { titel: 'Mitmachen', text: 'Gruppen, die sich regelmäßig treffen.', leben: 'Das nächste Treffen steht gleich vorne' },
-  { titel: 'Reinschnuppern', text: 'Vereine, Studios und Events zum Probieren.', leben: 'Viele freuen sich über ein Probetraining' },
+  { titel: 'Reinschnuppern', text: 'Vereine, Studios und Events zum Probieren.', leben: 'Bei manchen kannst du direkt ein Probetraining anfragen' },
   { titel: 'Ausprobieren', text: 'Finde einen Sport, den du noch nicht kennst.', leben: 'Drei Fragen, drei Ideen für dich' },
 ];
 ---
@@ -16,14 +16,15 @@ const karten = [
     <div class="raster">
       {
         karten.map((k, i) => (
-          <a class="karte reveal" href={href('/app/')} style={`--i:${i}`}>
+          <div class="karte reveal" style={`--i:${i}`}>
             <h3>{k.titel}</h3>
             <p>{k.text}</p>
             <span class="leben">{k.leben}</span>
-          </a>
+          </div>
         ))
       }
     </div>
+    <a class="mehr" href={href('/app/')}>So funktioniert die App</a>
   </div>
 </section>
 
@@ -41,7 +42,7 @@ const karten = [
   .raster {
     display: grid;
     gap: 14px;
-    margin-top: 36px;
+    margin: 36px 0 28px;
   }
   @media (min-width: 600px) {
     .raster {
@@ -58,10 +59,6 @@ const karten = [
     text-decoration: none;
     color: inherit;
     transition-delay: calc(var(--i) * 70ms);
-  }
-  .karte:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 18px 40px rgba(27, 30, 28, 0.08);
   }
   .karte.sichtbar {
     transition:

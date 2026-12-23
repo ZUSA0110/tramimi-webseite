@@ -6,3 +6,11 @@ import { Content } from '../../content/datenschutz.md';
 <Textseite title="Datenschutzerklärung" description="Welche Daten Tramimi speichert, wofür und wie lange. Server in Frankfurt, keine Werbung, keine Cookies. So nutzt du deine Rechte.">
   <div class="recht"><Content /></div>
 </Textseite>
+
+<script>
+  // Spaltennamen an jede Zelle schreiben, damit die Tabellen am Handy als Blöcke lesbar sind
+  document.querySelectorAll('.recht table').forEach((t) => {
+    const kopf = [...t.querySelectorAll('thead th')].map((th) => th.textContent?.trim() ?? '');
+    t.querySelectorAll('tbody tr').forEach((tr) => [...tr.children].forEach((td, i) => td.setAttribute('data-label', kopf[i] ?? '')));
+  });
+</script>

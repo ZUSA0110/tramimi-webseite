@@ -27,6 +27,8 @@ jobs:
         env:
           SITE_URL: https://tramimi.de
           ASTRO_TELEMETRY_DISABLED: 1
+      # Erst prüfen, dann veröffentlichen: fehlt ein Link oder Bild, geht nichts online
+      - run: npm run pruefen
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

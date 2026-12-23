@@ -6,8 +6,8 @@ import Laden from '../../components/Laden.astro';
 // Werte wie in der App: Grenzen in private.level_limit_at und LIMITS, Freigaben in private.perk_at und PERKS (P-265, Stand 11.12.)
 ---
 
-<Base title="Level und Founder" description="Bei Tramimi ist alles kostenlos. Wer mitmacht, steigt im Level und kann mehr. Founder unterstützen uns, ohne Extras.">
-  <Seitenkopf titel="Level und Founder" satz="Alles kostenlos. Mitmachen bringt mehr." unter="Bei Tramimi zahlst du nichts. Wer mitmacht, steigt im Level und kann dann mehr. Wer uns unterstützen will, wird Founder." />
+<Base title="Level und Founder: alles kostenlos" description="Bei Tramimi ist alles kostenlos. Wer mitmacht, steigt im Level und kann mehr. Founder unterstützen uns, ohne Extras.">
+  <Seitenkopf titel="Level und Founder" satz="Alles kostenlos. Mitmachen bringt mehr." unter="Bei Tramimi zahlst du nichts. Wer mitmacht, steigt im Level und kann dann mehr. Wer uns unterstützen will, kann später Founder werden." />
 
   <section class="block">
     <div class="wrap raster">
@@ -62,6 +62,39 @@ import Laden from '../../components/Laden.astro';
 </Base>
 
 <style>
+  /* Schmale Handys (23.12.): jede Zeile als Block, die vier Stufen nebeneinander mit eigener Beschriftung */
+  @media (max-width: 560px) {
+    .vergleich thead {
+      display: none;
+    }
+    .vergleich tr {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--grau-hell);
+    }
+    .vergleich tr.gruppe {
+      display: block;
+    }
+    .vergleich td {
+      border: 0;
+      padding: 4px 6px 12px;
+    }
+    .vergleich td:first-child {
+      grid-column: 1 / -1;
+      padding: 14px 16px 6px;
+      font-weight: 600;
+    }
+    .vergleich td:not(:first-child)::before {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--grau-text);
+      font-weight: 400;
+    }
+    .vergleich td:nth-child(2)::before { content: 'Level 1–2'; }
+    .vergleich td:nth-child(3)::before { content: 'Level 3–4'; }
+    .vergleich td:nth-child(4)::before { content: 'Level 5–6'; }
+    .vergleich td:nth-child(5)::before { content: 'ab 7'; }
+  }
   .liste {
     margin: 16px 0 0;
     padding-left: 1.2em;

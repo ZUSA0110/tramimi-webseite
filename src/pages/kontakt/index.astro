@@ -56,24 +56,16 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
       Wir speichern deine Nachricht auf unserem Server in Frankfurt, um dir zu antworten. Mehr dazu in der{' '}
       <a href={href('/datenschutz/#11-diese-webseite')}>Datenschutzerklärung</a>.
     </p>
-    <p class="fehler" role="alert" hidden></p>
+    <p class="fehler" id="formular-fehler" role="alert" hidden></p>
     <button type="submit" class="knopf">Nachricht senden</button>
   </form>
 
-  <div id="danke" class="hinweis" role="status" hidden>
+  <div id="danke" class="hinweis" role="status" tabindex="-1" hidden>
     <span class="danke-normal"><strong>Danke für deine Nachricht!</strong> Wir melden uns, meistens innerhalb von zwei Tagen.</span>
     <span class="danke-bescheid" hidden><strong>Danke!</strong> Wir sagen dir Bescheid, sobald die App da ist.</span>
   </div>
 
-  <h2>Hierfür kannst du uns schreiben</h2>
-  <ul>
-    <li>Fragen zur App oder ein Fehler gefunden</li>
-    <li>Bescheid bekommen, wenn die App da ist</li>
-    <li>Verein oder Firma, die mitmachen will</li>
-    <li>Fragen zum Datenschutz</li>
-    <li>Inhalte melden, auch ohne Konto (<a href={href('/hilfe/#melden-ohne-konto')}>so geht’s</a>)</li>
-    <li>Hinweise für Behörden nach dem Gesetz über digitale Dienste</li>
-  </ul>
+  <p class="unten">Inhalte melden geht auch ohne Konto, <a href={href('/hilfe/#melden-ohne-konto')}>so geht’s</a>. Behörden erreichen uns nach dem Gesetz über digitale Dienste über dieses Formular oder an info@tramimi.de.</p>
 </Textseite>
 
 <script>
@@ -104,10 +96,24 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
     zeigeMelden();
     thema.addEventListener('change', zeigeMelden);
 
-    const zeigeFehler = (text: string) => {
+    // Fehler: Text über dem Knopf, das betroffene Feld wird markiert und bekommt den Fokus (23.12.)
+    const zeigeFehler = (text: string, feld?: string) => {
       fehler.textContent = text;
       fehler.hidden = false;
+      const el = feld ? form.querySelector<HTMLElement>(`[name="${feld}"]`) : null;
+      if (el) {
+        el.setAttribute('aria-invalid', 'true');
+        el.setAttribute('aria-describedby', 'formular-fehler');
+        el.focus();
+      }
     };
+    form.addEventListener('input', (e) => {
+      const el = e.target as HTMLElement;
+      if (el.getAttribute('aria-invalid')) {
+        el.removeAttribute('aria-invalid');
+        el.removeAttribute('aria-describedby');
+      }
+    });
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -119,13 +125,13 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
       let message = wert('message');
       const melde = thema.value === 'report';
       const bescheid = thema.value === 'notify';
-      if (!name && !melde && !bescheid) return zeigeFehler('Bitte gib deinen Namen an.');
-      if ((email || !melde) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return zeigeFehler('Bitte gib eine gültige E-Mail-Adresse an.');
+      if (!name && !melde && !bescheid) return zeigeFehler('Bitte gib deinen Namen an.', 'name');
+      if ((email || !melde) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return zeigeFehler('Bitte gib eine gültige E-Mail-Adresse an.', 'email');
       if (bescheid) message = '';
-      else if (message.length < 10) return zeigeFehler('Schreib bitte ein paar Worte mehr.');
+      else if (message.length < 10) return zeigeFehler('Schreib bitte ein paar Worte mehr.', 'message');
       if (thema.value === 'report') {
-        if (!wert('link')) return zeigeFehler('Sag uns bitte, wo der Inhalt steht.');
-        if (!f.get('faith')) return zeigeFehler('Bitte bestätige, dass deine Angaben richtig sind.');
+        if (!wert('link')) return zeigeFehler('Sag uns bitte, wo der Inhalt steht.', 'link');
+        if (!f.get('faith')) return zeigeFehler('Bitte bestätige, dass deine Angaben richtig sind.', 'faith');
         message += '\n\n[Bestätigt: Angaben nach bestem Wissen richtig und vollständig]';
       }
 
@@ -158,6 +164,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../../lib/server';
         danke.querySelector<HTMLElement>('.danke-bescheid')!.hidden = !bescheid;
         danke.hidden = false;
         danke.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        danke.focus({ preventScroll: true });
       } catch (err) {
         const roh = err instanceof Error ? err.message : '';
         const text = roh && !/fetch|network/i.test(roh) ? roh.replace(/\.$/, '') : 'Das hat leider nicht geklappt';
