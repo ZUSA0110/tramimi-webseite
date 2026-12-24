@@ -84,11 +84,11 @@ Du hast zum Beispiel ein Bildschirmfoto aus Tramimi gesehen, das dich betrifft, 
 - Deinen Namen und deine E-Mail-Adresse, damit wir dir antworten können.
 - Dass deine Angaben nach bestem Wissen stimmen.
 
-Wir bestätigen dir den Eingang, schauen uns alles an und sagen dir, wie wir entschieden haben und warum. Geht es um eine Gefahr für Leib und Leben, ruf bitte sofort die 110.
+Wir bestätigen dir den Eingang, schauen uns alles an und sagen dir, wie wir entschieden haben und warum. Geht es um eine Gefahr für Leib und Leben, ruf bitte sofort die 110. Belastet dich etwas, hilft die Nummer gegen Kummer: 116 111, kostenlos und anonym.
 
 ## Wie blockiere ich jemanden?
 
-Auf dem Profil oder im Chat auf Blockieren tippen. Die Person sieht dich danach nirgends mehr und kann dir nicht schreiben.
+Auf dem Profil oben rechts auf die drei Punkte tippen oder im Chat auf Blockieren. Die Person sieht dich danach nirgends mehr und kann dir nicht schreiben.
 
 ## Was ist der Girls Mode?
 
@@ -96,7 +96,7 @@ Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträ
 
 ## Was passiert, wenn das Team etwas gegen mich entscheidet?
 
-Unter Zahnrad, Konto, Entscheidungen zu deinem Konto siehst du jede Entscheidung mit Grund. Dort kannst du auch widersprechen. Über deinen Widerspruch entscheidet eine andere Person aus dem Team.
+Unter Zahnrad, Konto, Meldungen und Entscheidungen siehst du jede Entscheidung mit Grund. Dort kannst du auch widersprechen. Über deinen Widerspruch entscheidet eine andere Person aus dem Team. Auf derselben Seite siehst du auch, was aus deinen eigenen Meldungen geworden ist.
 
 <!-- gruppe: Bedienung -->
 
