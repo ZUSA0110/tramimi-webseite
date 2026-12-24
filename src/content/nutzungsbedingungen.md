@@ -41,7 +41,7 @@ Mach nur Sport, der zu deiner Gesundheit passt. Wenn du unsicher bist, frag vorh
 
 ## 7. Deine Inhalte
 
-Was du hochlädst, gehört weiter dir. Damit wir es in der App zeigen können, erlaubst du uns, deine Inhalte in Tramimi zu speichern, anzuzeigen und für die Darstellung anzupassen, zum Beispiel zu verkleinern. Diese Erlaubnis gilt nur für den Betrieb der App, ist kostenlos und endet, wenn du den Inhalt oder dein Konto löschst. Inhalte, die andere schon in Chats bekommen haben, können wir dann nicht immer bei ihnen entfernen.
+Was du hochlädst, gehört weiter dir. Damit wir es in der App zeigen können, erlaubst du uns, deine Inhalte in Tramimi zu speichern, anzuzeigen und für die Darstellung anzupassen, zum Beispiel zu verkleinern. Diese Erlaubnis gilt nur für den Betrieb der App, ist kostenlos und endet, wenn du den Inhalt oder dein Konto löschst. Nachrichten, die du in Chats geschickt hast, bleiben für die anderen stehen, aber ohne deinen Namen.
 
 ## 8. Melden, Moderation und Widerspruch
 

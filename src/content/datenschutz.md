@@ -82,7 +82,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 
 ## 6. Wie lange wir Daten speichern
 
-- **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Nachrichten in gemeinsamen Chats werden dabei entfernt.
+- **Solange dein Konto besteht.** Löschst du dein Konto, löschen wir deine Daten. Deine Nachrichten in gemeinsamen Chats bleiben für die anderen sichtbar, aber ohne deinen Namen, damit ihre Gespräche verständlich bleiben. Fotos, die du im Chat geschickt hast, löschen wir innerhalb einer Woche.
 - **Mitteilungen** löschen wir automatisch nach 90 Tagen.
 - **Zuletzt in der App:** Es gibt nur einen Eintrag je Person, der immer überschrieben wird. Warst du 35 Tage nicht in der App, löschen wir ihn. Den Tag deiner letzten Nutzung behalten wir, solange dein Konto besteht.
 - **Begegnungen:** Die Zahl wird alle 90 Tage halb so groß. Ist sie fast ganz verblasst, etwa ein Jahr nach der letzten Begegnung, löschen wir sie. Wir behalten höchstens 100 je Person. Löschst du dein Konto, sind sie sofort weg.
