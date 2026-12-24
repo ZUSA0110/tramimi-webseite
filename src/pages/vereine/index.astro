@@ -89,7 +89,12 @@ const vorteile = [
         }
       </div>
       <p class="klein">Für Vereine und Firmen gelten dieselben Preise. Preise zzgl. MwSt. Monatlich kündbar. Bezahlt wird nicht in der App: Schreibt uns, wir melden uns und besprechen alles Weitere.</p>
-      <p class="klein">Gründungspartner in Kiel: Die ersten 15 Vereine und Firmen bekommen 3 Monate kostenlos und danach ein Jahr zum halben Preis.</p>
+      <div class="gruendung reveal">
+        <h3>Gründungspartner in Kiel</h3>
+        <p>Für die ersten 15 Vereine und Firmen im Jahresabo: 3 Monate kostenlos, danach 9 Monate für je 29 €.</p>
+        <p class="spar">Zusammen 261 € statt 588 € im ersten Jahr. Ihr spart 327 €, das sind 56 %.</p>
+        <p class="klein">Ab dem zweiten Jahr gilt der normale Jahrespreis von 490 €.</p>
+      </div>
     </div>
   </section>
 
@@ -176,6 +181,16 @@ const vorteile = [
     color: var(--grau-text);
     margin: 4px 0 16px;
     min-height: 1.6em;
+  }
+  .gruendung {
+    margin-top: 24px;
+    max-width: 880px;
+    background: var(--weiss);
+    border-radius: var(--radius);
+    padding: 28px;
+  }
+  .gruendung .spar {
+    margin: 8px 0;
   }
   .spar {
     color: var(--salbei);
