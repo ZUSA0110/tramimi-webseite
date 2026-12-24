@@ -14,15 +14,15 @@ const pakete = [
     jahr: 'oder 490 € im Jahr',
     spar: 'Ihr spart 98 €, zwei Monate geschenkt.',
     punkte: [
-      'Beliebig viele Angebote',
-      'Beliebig viele Termine und Schnuppertermine',
-      'Wie viele sich anmelden und wirklich kommen',
-      'Unter „Reinschnuppern“ als Partner gekennzeichnet',
+      // Reihenfolge und „erste 4 sichtbar“ vom Auftraggeber (24.12.), gleich wie in der App
+      'Beliebig viele Angebote, Termine und Schnuppertermine',
       'Nach dem Termin bitten wir eure Gäste um eine Google-Bewertung, wenn ihr euren Link eintragt',
+      'Neuigkeiten im Feed eurer Interessierten',
+      'Unter „Reinschnuppern“ als Partner gekennzeichnet',
+      'Wie viele sich anmelden und wirklich kommen',
       'Wie oft eure Seite angesehen wird, auch als Verlauf über 30 Tage',
       'Zahlen je Termin: angezeigt, geöffnet, zugesagt',
       'Weitere Standorte, zum Beispiel ein zweites Studio',
-      'Neuigkeiten im Feed eurer Interessierten',
       'Jeden Monat ein kurzer Bericht mit euren Zahlen',
     ],
     hervor: true,
@@ -80,10 +80,20 @@ const vorteile = [
               <p class="jahr">{p.jahr}</p>
               {p.spar ? <p class="spar">{p.spar}</p> : null}
               <ul>
-                {p.punkte.map((x) => (
+                {p.punkte.slice(0, 4).map((x) => (
                   <li>{x}</li>
                 ))}
               </ul>
+              {p.punkte.length > 4 ? (
+                <details class="mehr-vorteile">
+                  <summary>Alle Vorteile ansehen</summary>
+                  <ul>
+                    {p.punkte.slice(4).map((x) => (
+                      <li>{x}</li>
+                    ))}
+                  </ul>
+                </details>
+              ) : null}
             </div>
           ))
         }
@@ -181,6 +191,19 @@ const vorteile = [
     color: var(--grau-text);
     margin: 4px 0 16px;
     min-height: 1.6em;
+  }
+  .mehr-vorteile summary {
+    cursor: pointer;
+    color: var(--salbei);
+    font-weight: 700;
+    margin-top: 12px;
+    list-style: none;
+  }
+  .mehr-vorteile summary::-webkit-details-marker {
+    display: none;
+  }
+  .mehr-vorteile[open] summary {
+    display: none;
   }
   .gruendung {
     margin-top: 24px;
