@@ -106,7 +106,11 @@ Unter Zahnrad, Konto, Meldungen und Entscheidungen siehst du jede Entscheidung m
 
 ## Ich habe aus Versehen abgesagt. Was nun?
 
-Kein Problem. Matches, Events und Gruppentermine holst du auf derselben Seite zurück, auf der du sie abgesagt hast. Tippe dort auf den Knopf mit „findet doch statt“. Alle, die dabei waren, bleiben eingetragen und bekommen Bescheid. Das geht bis zum Termin.
+Kein Problem. Matches, Events und Gruppentermine holst du auf derselben Seite zurück, auf der du sie abgesagt hast. Tippe dort auf den Knopf mit „findet doch statt“. Alle, die dabei waren, bleiben eingetragen und bekommen Bescheid. Das geht bis zum Termin. Hast du einen regelmäßigen Gruppentermin beendet, kannst du ihn 7 Tage lang zurückholen.
+
+## Wie verlasse ich eine Gruppe, die ich leite?
+
+Tippe in der Gruppe ganz unten auf „Verlassen“. Leitest du sie allein, suchst du dort jemanden aus, der die Gruppe weiterführt. Oder du löst die Gruppe auf. Dann ist sie für alle weg, und alle Mitglieder bekommen Bescheid.
 
 ## Landen meine Matches automatisch im Feed?
 
