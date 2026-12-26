@@ -104,9 +104,9 @@ Unter Zahnrad, Konto, Meldungen und Entscheidungen siehst du jede Entscheidung m
 
 Öffne dein Match und tippe auf „Freund einladen“. Einladen kannst du Freunde und Leute, mit denen du schon trainiert hast. Sie bekommen die Einladung im Chat. Dort sagen sie zu oder ab. Wer zusagt, landet direkt im Match und sucht sich Team A oder B aus. Einladen kannst du, sobald du selbst mitspielst.
 
-## Ich habe mein Match aus Versehen abgesagt. Was nun?
+## Ich habe aus Versehen abgesagt. Was nun?
 
-Kein Problem. Gleich nach dem Absagen steht auf der Seite des Matches „Aus Versehen abgesagt?“. Tippe dort auf „Match findet doch statt“. Alle, die dabei waren, bekommen Bescheid und bleiben eingetragen. Das geht bis zum Termin und nur bei Matches, die du selbst gestartet hast.
+Kein Problem. Matches, Events und Gruppentermine holst du auf derselben Seite zurück, auf der du sie abgesagt hast. Tippe dort auf den Knopf mit „findet doch statt“. Alle, die dabei waren, bleiben eingetragen und bekommen Bescheid. Das geht bis zum Termin.
 
 ## Landen meine Matches automatisch im Feed?
 
