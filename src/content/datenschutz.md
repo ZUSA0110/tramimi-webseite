@@ -1,4 +1,4 @@
-Stand: 23. Dezember 2026
+Stand: 26. Dezember 2026
 
 ## 1. Das Wichtigste in Kürze
 
@@ -20,7 +20,7 @@ Stand: 23. Dezember 2026
 | Standort | GPS-Punkt deines Handys, wenn du es erlaubst. Sonst deine Postleitzahl. Für andere auf etwa 1 km gerundet. | Vorschläge in deiner Nähe. Andere sehen nur deine Stadt und eine ungefähre Entfernung. | Einwilligung (GPS, Art. 6 Abs. 1 a), Vertrag (Postleitzahl) |
 | Genauer Punkt | Der ungerundete GPS-Punkt | Genauere Entfernung zu Vereinen und Angeboten. Nur für dich, nie für andere. Wird gelöscht, wenn du stattdessen eine Postleitzahl angibst. | Einwilligung (Art. 6 Abs. 1 a) |
 | Ort im Profil (freiwillig) | Freier Text, zum Beispiel „Kiel“ | Nur zum Zeigen im Profil. | Vertrag |
-| Adressen von Gruppen, Events und Organisationen | Adresse, die du eingibst. Dein Handy wandelt sie über den Kartendienst von Apple oder Google in einen Punkt um. | Damit Leute in der Nähe den Ort finden. | Vertrag |
+| Adressen von Gruppen, Events und Organisationen | Adresse, die du eingibst, bei Events auf Wunsch auch eine Wegbeschreibung. Dein Handy sucht die Adresse über den Kartendienst von Apple oder Google, zeigt dir das Ergebnis zum Bestätigen und wandelt sie in einen Punkt um. | Damit Leute in der Nähe den Ort finden. | Vertrag |
 | Kontakte und Chats | Freundschaften, Anfragen, Nachrichten, Fotos im Chat, Reaktionen, Treffvorschläge | Miteinander schreiben und sich verabreden | Vertrag |
 | Gruppen und Events | Mitgliedschaften, Zusagen, Umfragen, Termine | Gemeinsam Sport machen | Vertrag |
 | Beiträge | Texte, Fotos, Kommentare, Likes, Pinnwand-Einträge | Dich zeigen und austauschen | Vertrag |

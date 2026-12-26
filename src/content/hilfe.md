@@ -59,7 +59,7 @@ Wer 3 Monate nicht in der App war, wird nicht mehr vorgeschlagen. Die Zahlen dah
 
 ## Warum fragt Tramimi nach meinem Standort?
 
-Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein.
+Damit wir dir Leute, Gruppen und Events in deiner Nähe zeigen. Willst du kein GPS, gib einfach deine Postleitzahl an. Beim nächsten Öffnen fragt die App noch einmal nach GPS. Orte für Gruppen und Events gibst du als Adresse ein. Die App zeigt dir, was sie gefunden hat, und du bestätigst es.
 
 <!-- gruppe: Sicherheit -->
 
