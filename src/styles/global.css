@@ -95,6 +95,8 @@ a {
 
 img {
   max-width: 100%;
+  /* Nie entfernen: Ohne das ziehen sich Bilder mit festen Maßen am Handy in die Länge */
+  height: auto;
   display: block;
 }
 

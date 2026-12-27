@@ -25,6 +25,9 @@ for (const seite of seiten) {
     if (!existsSync(pfad)) fehler.push(`${name}: Link oder Bild fehlt: ${ziel}`);
   }
 }
+// 27.12.: Bilder mit festen Maßen waren am Handy mehr als dreimal so hoch wie gedacht
+const css = [...seiten.map((x) => readFileSync(x, 'utf8')), ...readdirSync(join(root, '_astro')).filter((f) => f.endsWith('.css')).map((f) => readFileSync(join(root, '_astro', f), 'utf8'))].join('\n');
+if (!/[};]img\{[^}]*height:auto/.test(css)) fehler.push('global.css: Bei img fehlt „height: auto“, Bilder werden am Handy in die Länge gezogen');
 if (fehler.length) {
   console.error(`Prüfung fehlgeschlagen (${fehler.length}):\n` + [...new Set(fehler)].join('\n'));
   process.exit(1);
