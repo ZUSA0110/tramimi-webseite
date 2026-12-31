@@ -1,4 +1,4 @@
-Stand: 26. Dezember 2026
+Stand: 31. Dezember 2026
 
 ## 1. Das Wichtigste in Kürze
 
