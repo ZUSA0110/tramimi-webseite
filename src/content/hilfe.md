@@ -132,6 +132,10 @@ Freunde zeigt dir, was deine Freunde posten. Sport zeigt Beiträge mit einer Spo
 
 Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beigetreten, erinnern wir dich einmal an „Entdecken“. Danach kommt diese Mitteilung nie wieder. Abschalten kannst du sie in den Einstellungen unter Mitteilungen bei „Freunde, Kommentare und Likes“.
 
+## Wie finde ich eine Einstellung schnell? {nur-app}
+
+Öffne die Einstellungen und tippe in das Suchfeld über Tramimi Founder. Schreib einfach, was du suchst, zum Beispiel „Passwort“ oder „dunkel“. Tippe auf den Treffer, und du landest direkt an der richtigen Stelle.
+
 ## Was passiert, wenn ich kein Netz habe?
 
 Oben erscheint ein kleiner Hinweis. Du siehst weiter den letzten Stand. Sobald du wieder Netz hast, lädt die App von selbst neu.
