@@ -446,5 +446,21 @@
 {
 "name": "Bauch-Beine-Po",
 "farbe": "#B23A6B"
+},
+{
+"name": "Rollstuhlsport",
+"farbe": "#C2581E"
+},
+{
+"name": "Billard",
+"farbe": "#A8322B"
+},
+{
+"name": "Minigolf",
+"farbe": "#2E7D32"
+},
+{
+"name": "Völkerball",
+"farbe": "#1F5FA8"
 }
 ]
