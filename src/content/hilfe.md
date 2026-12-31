@@ -15,7 +15,7 @@ Nichts. Alles ist kostenlos. Wer mitmacht, steigt im Level und kann mehr. Wer un
 
 ## Ab wann darf ich mitmachen?
 
-Ab 16 Jahren. 16- und 17-Jährige sind komplett von Erwachsenen getrennt. Sie sehen sich nicht und können sich nicht schreiben.
+Ab 16 Jahren. 16- und 17-Jährige sind komplett von Erwachsenen getrennt. Sie sehen sich nicht und können sich nicht schreiben. Mit 16 und 17 findest du Leute über deine Gruppen und über Freunde von Freunden. Gesuche und Probetrainings gibt es ab 18.
 
 ## Ist Tramimi eine Dating-App?
 
@@ -23,7 +23,7 @@ Nein. Bei Tramimi geht es um Sport und gute Leute.
 
 ## Wie kommt mein Verein in die App?
 
-Viele Vereine sind schon als öffentlicher Eintrag drin. Schreibt uns über das [Kontaktformular](../kontakt/?thema=org), dann richten wir eure Seite mit euch ein.
+Viele Vereine sind schon als öffentlicher Eintrag drin. Gehörst du dazu, tippe dort auf „Seite übernehmen“. Fehlt euer Verein, geh in den Einstellungen auf „Verein oder Firma anlegen“. Oder schreib uns über das [Kontaktformular](../kontakt/?thema=org), dann richten wir die Seite mit euch ein.
 
 <!-- gruppe: Leute und Gruppen finden -->
 
@@ -41,7 +41,7 @@ Unten auf „Entdecken“ und dann auf „Mitmachen“ tippen. Dort stehen die G
 
 ## Wie finde ich Leute für eine bestimmte Sportart?
 
-Tipp in Entdecken bei Kennenlernen, Mitmachen oder Reinschnuppern die Sportart oben in die Suche, zum Beispiel „Laufen“. Auch andere Wörter klappen, „Joggen“ findet Laufen. Unter „So kannst du suchen“ stehen Beispiele zum Antippen. Mit „Filter“ daneben stellst du den Umkreis ein oder zeigst nur Einsteiger.
+Tipp in Entdecken bei Kennenlernen, Mitmachen oder Reinschnuppern die Sportart oben in die Suche, zum Beispiel „Laufen“. Auch andere Wörter klappen, „Joggen“ findet Laufen. Unter „So kannst du suchen“ stehen Beispiele zum Antippen. Mit „Filter“ daneben zeigst du nur Einsteiger. Bei Mitmachen stellst du dort auch den Umkreis ein.
 
 ## Ich weiß noch nicht, welcher Sport zu mir passt. Was mache ich?
 
@@ -69,7 +69,7 @@ Niemand. Andere sehen nur deine Stadt und eine ungefähre Entfernung. Deinen gen
 
 ## Sieht jemand, ob ich gerade online bin?
 
-Nein. Es gibt keinen grünen Punkt und keine Anzeige „zuletzt online“. Die App merkt sich nur, wann du sie zuletzt offen hattest. Daraus zählen wir, wie viele Menschen gleichzeitig da sind, damit die App auch bei vielen Leuten schnell bleibt. Unser Team sieht davon nur die Zahl, nie Namen.
+Nein. Es gibt keinen grünen Punkt und keine Anzeige „zuletzt online“. Die App merkt sich nur, wann du sie zuletzt offen hattest. Daraus zählen wir, wie viele Menschen gleichzeitig da sind, damit die App auch bei vielen Leuten schnell bleibt. Unser Team sieht davon nur die Zahl, nie Namen. Außerdem schlagen wir eher Leute vor, die in letzter Zeit da waren.
 
 ## Wie melde ich jemanden?
 
@@ -88,11 +88,11 @@ Wir bestätigen dir den Eingang, schauen uns alles an und sagen dir, wie wir ent
 
 ## Wie blockiere ich jemanden?
 
-Auf dem Profil oben rechts auf die drei Punkte tippen oder im Chat auf Blockieren. Die Person sieht dich danach nirgends mehr und kann dir nicht schreiben.
+Auf dem Profil oder im Chat oben rechts auf die drei Punkte tippen und dann auf Blockieren. Die Person findet dich danach nicht mehr und kann dir nicht schreiben. Seid ihr in derselben Gruppe, sieht sie dort nur, dass jemand sie blockiert hat, ohne Namen und Bild.
 
 ## Was ist der Girls Mode?
 
-Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren. Bei der Partnersuche siehst du nur Frauen. Feed, Gruppen und Events siehst du ganz normal. Du schaltest ihn beim Einstieg oder später unter Zahnrad, Privatsphäre und Sicherheit, Schutz ein. Mehr dazu auf tramimi.de/girls-mode.
+Im Girls Mode können dir nur Frauen direkt schreiben, dich anfragen oder deine Beiträge kommentieren. Bei der Partnersuche und bei offenen Matches siehst du nur Frauen. Feed, Gruppen und Events siehst du ganz normal, und in gemischten Gruppen schreiben weiter alle mit. Du schaltest ihn beim Einstieg oder später unter Zahnrad, Privatsphäre und Sicherheit, Schutz ein. Mehr dazu auf tramimi.de/girls-mode.
 
 ## Was passiert, wenn das Team etwas gegen mich entscheidet?
 
@@ -106,7 +106,7 @@ Unter Zahnrad, Konto, Meldungen und Entscheidungen siehst du jede Entscheidung m
 
 ## Ich habe aus Versehen abgesagt. Was nun?
 
-Kein Problem. Matches, Events und Gruppentermine holst du auf derselben Seite zurück, auf der du sie abgesagt hast. Tippe dort auf den Knopf mit „findet doch statt“. Alle, die dabei waren, bleiben eingetragen und bekommen Bescheid. Das geht bis zum Termin. Hast du einen regelmäßigen Gruppentermin beendet, kannst du ihn 7 Tage lang zurückholen.
+Kein Problem. Matches, Events und Gruppentermine holst du auf derselben Seite zurück, auf der du sie abgesagt hast. Tippe dort auf den Knopf mit „findet doch statt“. Alle, die dabei waren, bleiben eingetragen und bekommen Bescheid. Das geht bis zum Termin und höchstens dreimal. Hast du einen regelmäßigen Gruppentermin beendet, kannst du ihn 7 Tage lang zurückholen.
 
 ## Wie verlasse ich eine Gruppe, die ich leite?
 
@@ -114,7 +114,7 @@ Tippe in der Gruppe ganz unten auf „Verlassen“. Leitest du sie allein, suchs
 
 ## Landen meine Matches automatisch im Feed?
 
-Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung „Match abgeschlossen“. Das Match steht dann unter „Zuletzt gespielt“. In der Karte des Matches tippst du auf „Im Feed posten“, wenn du es teilen magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
+Nein. Einer trägt das Ergebnis ein, die andere Seite bestätigt es. Das Match steht dann unter „Zuletzt gespielt“. In der Karte des Matches tippst du auf „Im Feed posten“, wenn du es teilen magst. Sportart, Gegner und Ergebnis kommen automatisch dazu, deinen eigenen Text schreibst du selbst.
 
 ## Wie ändere ich meine Gruppe?
 
@@ -122,7 +122,7 @@ Nein. Sobald ihr beide das Ergebnis bestätigt habt, bekommst du die Mitteilung 
 
 ## Wann gilt eine Mitteilung als gelesen?
 
-Neue Mitteilungen sind fett und haben einen Punkt, wie ungelesene Mails. Erst wenn du eine antippst, ist sie gelesen und die Zahl an der Glocke wird kleiner. Jede Mitteilung bringt dich direkt dorthin, worum es geht. Tippst du eine Mitteilung auf dem Handy an, gilt sie auch als gelesen.
+Neue Mitteilungen sind fett und haben einen Punkt, wie ungelesene Mails. Erst wenn du eine antippst, ist sie gelesen und die Zahl an der Glocke wird kleiner. Jede Mitteilung bringt dich direkt dorthin, worum es geht. Tippst du eine Mitteilung auf dem Handy an, gilt sie auch als gelesen. Mitteilungen zu einem Termin verschwinden von selbst, sobald er beginnt.
 
 ## Was zeigen die Filter bei den Neuigkeiten?
 
@@ -134,7 +134,7 @@ Hast du nach einem Tag noch niemanden angeschrieben und bist keiner Gruppe beige
 
 ## Wie finde ich eine Einstellung schnell? {nur-app}
 
-Öffne die Einstellungen und tippe in das Suchfeld über Tramimi Founder. Schreib einfach, was du suchst, zum Beispiel „Passwort“ oder „dunkel“. Tippe auf den Treffer, und du landest direkt an der richtigen Stelle.
+Öffne die Einstellungen und tippe oben in das Suchfeld. Schreib einfach, was du suchst, zum Beispiel „Passwort“ oder „dunkel“. Tippe auf den Treffer, und du landest direkt an der richtigen Stelle.
 
 ## Was passiert, wenn ich kein Netz habe?
 

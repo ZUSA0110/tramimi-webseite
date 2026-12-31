@@ -6,9 +6,9 @@ import { href } from '../../lib/nav';
 
 // Nur was die App wirklich macht (P-058, P-316). Bei Änderungen am Girls Mode hier mitziehen.
 const punkte = [
-  { titel: 'Nur Frauen schreiben dir', text: 'Nachrichten, Anfragen und Kommentare unter deinen Beiträgen kommen nur noch von Frauen.' },
+  { titel: 'Nur Frauen schreiben dir', text: 'Im Chat zu zweit, bei Anfragen und unter deinen Beiträgen melden sich nur noch Frauen. In gemischten Gruppen schreiben weiter alle mit.' },
   { titel: 'Partnersuche nur mit Frauen', text: 'Wenn du jemanden zum Mitmachen suchst, zeigt dir die App nur Frauen.' },
-  { titel: 'Alles andere bleibt', text: 'Neuigkeiten, Gruppen und Events siehst du ganz normal. Du verpasst nichts.' },
+  { titel: 'Das bleibt', text: 'Neuigkeiten, Gruppen und Events siehst du ganz normal. Offene Matches siehst du nur von Frauen.' },
   { titel: 'Jederzeit änderbar', text: 'Du schaltest ihn ein und aus, wann du willst. Niemand muss dafür zustimmen.' },
 ];
 const schritte = [
@@ -18,14 +18,15 @@ const schritte = [
 ];
 const wissen = [
   { titel: 'Für wen?', text: 'Der Girls Mode ist für Frauen. Den Schalter siehst du, wenn du als Geschlecht „Frau“ angegeben hast.' },
-  { titel: 'Gruppen nur für Frauen', text: 'Wer eine Gruppe gründet, kann sie auf „Nur für Frauen“ stellen. Dann können nur Frauen beitreten.' },
+  { titel: 'Gruppen nur für Frauen', text: 'Gründest du als Frau eine Gruppe, kannst du sie auf „Nur für Frauen“ stellen. Dann können nur Frauen beitreten.' },
+  { titel: 'Er gilt in beide Richtungen', text: 'Solange er an ist, kannst du Männern auch nicht schreiben, auch nicht deinen Freunden. Bei deinen eigenen Events und Matches machen dann nur Frauen mit. Schaltest du ihn aus, geht alles weiter.' },
   { titel: 'Tramimi ist für alle', text: 'Die App ist für alle ab 16. Der Girls Mode ist ein Schalter für dich, kein eigener Bereich.' },
   { titel: 'Immer mit dabei', text: 'Jugendliche und Erwachsene bleiben getrennt. Melden und Blockieren geht überall, auch im Girls Mode.' },
 ];
 ---
 
-<Base title="Girls Mode: nur Frauen schreiben dir" description="Im Girls Mode können dir nur Frauen schreiben, dich anfragen oder kommentieren. Alles andere in Tramimi bleibt wie gewohnt.">
-  <Seitenkopf titel="Girls Mode" satz="Du entscheidest, wer dir schreibt." unter="Ein Schalter in deinen Einstellungen. Ist er an, können dir nur Frauen schreiben, dich anfragen oder deine Beiträge kommentieren." />
+<Base title="Girls Mode: nur Frauen schreiben dir" description="Im Girls Mode können dir nur Frauen direkt schreiben, dich anfragen oder kommentieren. Neuigkeiten, Gruppen und Events bleiben wie gewohnt.">
+  <Seitenkopf titel="Girls Mode" satz="Du entscheidest, wer dir schreibt." unter="Ein Schalter in deinen Einstellungen. Ist er an, können dir nur Frauen direkt schreiben, dich anfragen oder deine Beiträge kommentieren." />
 
   <section class="block">
     <div class="wrap">
