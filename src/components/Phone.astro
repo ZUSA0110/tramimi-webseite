@@ -41,7 +41,7 @@ const css = film
       .join('') +
     film.map((_, i) => (i ? `.film img:nth-child(${i + 1}){animation:film${i} ${dauer}s linear 3 forwards}` : '')).join('') +
     schritte.map((_, k) => `.schritte li:nth-child(${k + 1}){animation:schritt${k} ${dauer}s linear 3 forwards}`).join('') +
-    '@media (prefers-reduced-motion: reduce){.film img:not(:first-child){display:none}.schritte li{animation:none!important;opacity:1}}'
+    '@media (prefers-reduced-motion: reduce){.film img:not(:first-child){display:none}.schritte li{animation:none!important;opacity:1!important}}'
   : '';
 ---
 
@@ -79,7 +79,7 @@ const css = film
     text-align: center;
     font-size: 0.75rem;
     letter-spacing: 0.04em;
-    opacity: 0.55;
+    opacity: 0.72;
     margin: 14px 0 0;
   }
   .phone {
