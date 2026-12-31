@@ -90,6 +90,7 @@ Wir verkaufen keine Daten. Wir geben keine Daten an Werbepartner weiter.
 - **Absturzberichte** bewahrt Sentry in unserem Tarif 30 Tage auf.
 - **Versandprotokolle der E-Mails** (an wen und wann eine Mail ging) löscht Brevo nach 1 Monat. Den Inhalt der Mails speichert Brevo nicht.
 - **Meldungen und Entscheidungen des Moderationsteams** heben wir 1 Jahr nach Abschluss auf, damit wir Widersprüche bearbeiten und Missbrauch erkennen können.
+- **Gemeldete Bilder:** Wird ein Bild gemeldet, heben wir es für die Prüfung auf, auch wenn es danach gelöscht wird. Nur unser Moderationsteam kann es dann noch sehen. Wir löschen es 6 Monate nach der Entscheidung.
 - **Nachrichten aus dem Kontaktformular** löschen wir 6 Monate nach der Antwort, spätestens nach 12 Monaten.
 - **Vormerkungen für den Start** (nur E-Mail-Adresse, freiwillig der Name) löschen wir, sobald wir dir zum Start der App geschrieben haben.
 - **Sicherungskopien** werden nach 7 Tagen überschrieben.
