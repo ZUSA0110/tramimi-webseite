@@ -33,11 +33,11 @@ Unten auf „Entdecken“ und dann auf „Kennenlernen“ tippen. Dort siehst du
 
 ## Wie finde ich eine Gruppe, die neue Leute sucht?
 
-Unten auf „Entdecken“ und dann auf „Mitmachen“ tippen. Dort stehen die Gruppen in deiner Nähe, vorne mit dem nächsten Treffen. Gruppen, die gerade neue Leute suchen, tragen das Schild „Wir suchen“. Bei offenen Gruppen bist du mit „Beitreten“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an. Passt keine Gruppe, tippst du auf „Ich suche eine Gruppe“ und sagst kurz, was du suchst. Darunter zeigen wir dir Gruppen, die zu dir passen. Gruppen in deiner Nähe sehen dein Gesuch unter „Suchen eine Gruppe“ und können dich direkt einladen. Bist du dabei, fragt die App, ob dein Gesuch enden soll. Eine eigene Gruppe gründest du über das Plus unten.
+Unten auf „Entdecken“ und dann auf „Mitmachen“ tippen. Dort stehen die Gruppen in deiner Nähe, vorne mit dem nächsten Treffen. Gruppen, die gerade neue Leute suchen, tragen das Schild „Wir suchen“. Bei offenen Gruppen bist du mit „Mitmachen“ sofort dabei. Bei den anderen schickst du eine Anfrage. Je nach Gruppe nimmt die Leitung oder ein Mitglied sie an. Passt keine Gruppe, tippst du auf „Ich suche eine Gruppe“ und sagst kurz, was du suchst. Darunter zeigen wir dir Gruppen, die zu dir passen. Gruppen in deiner Nähe sehen dein Gesuch unter „Suchen eine Gruppe“ und können dich direkt einladen. Bist du dabei, fragt die App, ob dein Gesuch enden soll. Eine eigene Gruppe gründest du über das Plus unten.
 
 ## Wie findet meine Gruppe neue Leute?
 
-Öffne als Leitung deine Gruppe und schalte „Wir suchen gerade neue Leute“ ein. Dann trägt eure Gruppe in „Mitmachen“ das Schild „Wir suchen“. Bei Gruppen mit Anfrage stellst du ein, wer Anfragen annehmen darf: nur die Leitung oder alle Mitglieder.
+Öffne als Leitung oder Verwalter deine Gruppe, tippe oben rechts auf die drei Punkte und dann auf „Neue Leute finden“. Dort schaltest du „Wir suchen gerade neue Leute“ ein. Dann trägt eure Gruppe in „Mitmachen“ das Schild „Wir suchen“. Bei Gruppen mit Anfrage findest du offene Anfragen unter den drei Punkten bei „Anfragen“. Dort stellst du auch ein, wer sie annehmen darf: nur die Leitung oder alle Mitglieder.
 
 ## Wie finde ich Leute für eine bestimmte Sportart?
 
@@ -110,7 +110,7 @@ Kein Problem. Matches, Events und Gruppentermine holst du auf derselben Seite zu
 
 ## Wie verlasse ich eine Gruppe, die ich leite?
 
-Tippe in der Gruppe ganz unten auf „Verlassen“. Leitest du sie allein, suchst du dort jemanden aus, der die Gruppe weiterführt. Oder du löst die Gruppe auf. Dann ist sie für alle weg, und alle Mitglieder bekommen Bescheid.
+Tippe in der Gruppe oben rechts auf die drei Punkte und dann auf „Gruppe verlassen“. Leitest du sie allein, suchst du dort jemanden aus, der die Gruppe weiterführt. Oder du löst die Gruppe auf. Dann ist sie für alle weg, und alle Mitglieder bekommen Bescheid.
 
 ## Landen meine Matches automatisch im Feed?
 
@@ -118,7 +118,19 @@ Nein. Einer trägt das Ergebnis ein, die andere Seite bestätigt es. Das Match s
 
 ## Wie ändere ich meine Gruppe?
 
-Öffne als Leitung deine Gruppe und tippe unten bei „Neue Leute“ auf „Gruppe bearbeiten“. Dort änderst du Name, Beschreibung, Sportart, Niveau, Treffpunkt, Größe und wer beitreten darf. Wichtige Änderungen stehen danach kurz im Gruppenchat, damit alle Bescheid wissen. Kleiner als die Zahl der Mitglieder geht die Gruppe nicht.
+Öffne als Leitung oder Verwalter deine Gruppe, tippe oben rechts auf die drei Punkte und dann auf „Gruppe bearbeiten“. Dort änderst du Name, Beschreibung, Sportart, Niveau, Treffpunkt, Größe und wer beitreten darf. Wichtige Änderungen stehen danach kurz im Gruppenchat, damit alle Bescheid wissen. Kleiner als die Zahl der Mitglieder geht die Gruppe nicht.
+
+## Wer hilft mir, meine Gruppe zu leiten?
+
+Tippe in der Gruppe auf „Mitglieder“ und dann auf eine Person. Dort machst du sie zum Verwalter. Verwalter legen Termine an, bearbeiten die Gruppe, nehmen Anfragen an und erinnern alle, die noch nicht geantwortet haben. Neue Verwalter ernennen und Mitglieder entfernen kann nur die Leitung.
+
+## Was passiert, wenn ich jemanden aus der Gruppe entferne?
+
+Die Person ist sofort raus, auch aus dem Gruppenchat. Sie bekommt eine kurze Mitteilung ohne deinen Namen. Zurück kommt sie nur, wenn du sie neu einlädst. Das gilt auch bei offenen Gruppen.
+
+## Wer sieht, ob ich zum Treffen komme?
+
+Wie viele kommen, sehen alle, die den Termin sehen. Tippst du auf die Zahl, siehst du, wer dabei ist. Wer abgesagt hat, sehen nur Mitglieder. Wer noch nicht geantwortet hat, sehen nur Leitung und Verwalter. Die Leitung kann die Namen auch ganz ausblenden, dann sieht nur sie, wer kommt.
 
 ## Wann gilt eine Mitteilung als gelesen?
 
